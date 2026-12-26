@@ -93,14 +93,7 @@ public class DownedReviveManagerImpl {
         String killer = (killerColoredName != null && !killerColoredName.isEmpty()) ? killerColoredName : "\u00a72Zombie";
         killerNames.put(player.getUniqueId(), killer);
 
-        // Immobilize and hide real player while keeping them alive at downed spot
-        double safeHealth = Math.min(Math.max(1.0, player.getMaxHealth()), 2.0);
-        player.setHealth(safeHealth);
-        player.setWalkSpeed(0.0f);
-        player.addPotionEffect(new PotionEffect(PotionEffectType.INVISIBILITY, 600, 0, false, false), true);
-        player.addPotionEffect(new PotionEffect(PotionEffectType.SLOW, 600, 10, false, false), true);
-
-        // Spawn sleeping-bed corpse for all viewers via NmsBridge
+        // Spawn sleeping-bed corpse for all viewers BEFORE adding INVISIBILITY so DataWatcher is visible
         NmsBridge nms = context.getNms();
         if (nms != null && loc != null) {
             for (Player viewer : session.getOnlinePlayers()) {
@@ -109,6 +102,13 @@ public class DownedReviveManagerImpl {
                 }
             }
         }
+
+        // Immobilize and hide real player while keeping them alive at downed spot
+        double safeHealth = Math.min(Math.max(1.0, player.getMaxHealth()), 2.0);
+        player.setHealth(safeHealth);
+        player.setWalkSpeed(0.0f);
+        player.addPotionEffect(new PotionEffect(PotionEffectType.INVISIBILITY, 600, 0, false, false), true);
+        player.addPotionEffect(new PotionEffect(PotionEffectType.SLOW, 600, 10, false, false), true);
 
         // Spawn 3-line hologram above downed corpse
         UiService ui = context.getUi();

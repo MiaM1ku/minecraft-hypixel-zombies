@@ -272,12 +272,11 @@ public class MechanicsServiceImpl implements MechanicsService, Listener {
     @EventHandler(priority = EventPriority.NORMAL)
     public void onPlayerInteract(PlayerInteractEvent event) {
         Action action = event.getAction();
-        if (action != Action.RIGHT_CLICK_BLOCK && action != Action.RIGHT_CLICK_AIR) {
+        if (action != Action.RIGHT_CLICK_BLOCK) {
             return;
         }
         // Skip if an earlier listener (ShopListener at LOW) already handled and cancelled this click
-        if (event.useItemInHand() == Event.Result.DENY
-                || (action == Action.RIGHT_CLICK_BLOCK && event.isCancelled())) {
+        if (event.isCancelled() || event.useItemInHand() == Event.Result.DENY) {
             return;
         }
         Player player = event.getPlayer();
@@ -304,7 +303,11 @@ public class MechanicsServiceImpl implements MechanicsService, Listener {
         }
         Player player = (Player) entity;
         GameSession session = context.getSession();
-        if (session == null || session.getState() != GameState.IN_GAME || !session.isInMatch(player.getUniqueId())) {
+        if (session == null || !session.isInMatch(player.getUniqueId())) {
+            return;
+        }
+        if (session.getState() != GameState.IN_GAME) {
+            event.setCancelled(true);
             return;
         }
         PlayerSession ps = session.getPlayerSession(player.getUniqueId());
@@ -359,7 +362,7 @@ public class MechanicsServiceImpl implements MechanicsService, Listener {
         }
     }
 
-    @EventHandler
+    @EventHandler(priority = EventPriority.LOW)
     public void onPlayerQuit(PlayerQuitEvent event) {
         UUID playerId = event.getPlayer().getUniqueId();
         windowManager.onPlayerQuit(playerId);

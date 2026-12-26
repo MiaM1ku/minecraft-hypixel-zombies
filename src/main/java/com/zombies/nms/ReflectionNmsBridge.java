@@ -642,7 +642,7 @@ public class ReflectionNmsBridge implements NmsBridge {
             Object watcher = createWitherDataWatcher(text, healthPercent);
             Object packet = packetSpawnLivingNoArgCtor.newInstance();
             spawnLivingIdField.setInt(packet, entityId);
-            spawnLivingTypeField.setByte(packet, (byte) 64);
+            spawnLivingTypeField.setInt(packet, 64);
             spawnLivingXField.setInt(packet, (int) Math.floor(witherLocation.getX() * 32.0));
             spawnLivingYField.setInt(packet, (int) Math.floor(witherLocation.getY() * 32.0));
             spawnLivingZField.setInt(packet, (int) Math.floor(witherLocation.getZ() * 32.0));

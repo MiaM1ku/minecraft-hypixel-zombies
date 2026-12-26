@@ -24,11 +24,18 @@ import com.zombies.world.ArenaWorldManager;
 import com.zombies.world.MapDataLoader;
 import com.zombies.world.ZmapData;
 import com.zombies.world.ZmapLoader;
+import org.bukkit.World;
 import org.bukkit.command.CommandExecutor;
 import org.bukkit.command.PluginCommand;
 import org.bukkit.command.TabCompleter;
+import org.bukkit.entity.Player;
 import org.bukkit.event.EventHandler;
+import org.bukkit.event.EventPriority;
 import org.bukkit.event.Listener;
+import org.bukkit.event.block.BlockBreakEvent;
+import org.bukkit.event.block.BlockPlaceEvent;
+import org.bukkit.event.entity.FoodLevelChangeEvent;
+import org.bukkit.event.hanging.HangingBreakByEntityEvent;
 import org.bukkit.event.player.PlayerQuitEvent;
 import org.bukkit.plugin.java.JavaPlugin;
 import org.bukkit.scheduler.BukkitRunnable;
@@ -212,6 +219,49 @@ public class ZombiesPlugin extends JavaPlugin implements Listener {
         if (gameSession != null && gameSession.isInMatch(event.getPlayer().getUniqueId())) {
             gameSession.leavePlayer(event.getPlayer());
         }
+    }
+
+    @EventHandler(priority = EventPriority.HIGH, ignoreCancelled = true)
+    public void onBlockBreak(BlockBreakEvent event) {
+        Player player = event.getPlayer();
+        if (isProtectedArenaAction(player, event.getBlock() != null ? event.getBlock().getWorld() : null)) {
+            event.setCancelled(true);
+        }
+    }
+
+    @EventHandler(priority = EventPriority.HIGH, ignoreCancelled = true)
+    public void onBlockPlace(BlockPlaceEvent event) {
+        Player player = event.getPlayer();
+        if (isProtectedArenaAction(player, event.getBlock() != null ? event.getBlock().getWorld() : null)) {
+            event.setCancelled(true);
+        }
+    }
+
+    @EventHandler(priority = EventPriority.HIGH, ignoreCancelled = true)
+    public void onFoodLevelChange(FoodLevelChangeEvent event) {
+        if (event.getEntity() instanceof Player) {
+            Player player = (Player) event.getEntity();
+            if (gameSession != null && gameSession.isInMatch(player.getUniqueId())) {
+                event.setCancelled(true);
+                player.setFoodLevel(20);
+            }
+        }
+    }
+
+    @EventHandler(priority = EventPriority.HIGH, ignoreCancelled = true)
+    public void onHangingBreak(HangingBreakByEntityEvent event) {
+        World arenaWorld = gameContext != null ? gameContext.getArenaWorld() : null;
+        if (arenaWorld != null && event.getEntity() != null && arenaWorld.equals(event.getEntity().getWorld())) {
+            event.setCancelled(true);
+        }
+    }
+
+    private boolean isProtectedArenaAction(Player player, World world) {
+        if (gameSession != null && player != null && gameSession.isInMatch(player.getUniqueId())) {
+            return true;
+        }
+        World arenaWorld = gameContext != null ? gameContext.getArenaWorld() : null;
+        return arenaWorld != null && arenaWorld.equals(world);
     }
 
     public GameContextImpl getGameContext() {

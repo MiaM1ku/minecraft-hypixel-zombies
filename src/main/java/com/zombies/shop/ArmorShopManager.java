@@ -13,6 +13,7 @@ import org.bukkit.Location;
 import org.bukkit.Material;
 import org.bukkit.World;
 import org.bukkit.entity.ArmorStand;
+import org.bukkit.entity.Entity;
 import org.bukkit.entity.EntityType;
 import org.bukkit.entity.Player;
 import org.bukkit.inventory.ItemFlag;
@@ -70,6 +71,19 @@ public class ArmorShopManager {
                 ui.removeHologram(hologramId(def));
             }
         }
+    }
+
+    public boolean isDisplayStand(Entity entity) {
+        if (entity == null) {
+            return false;
+        }
+        for (ArmorStand stand : displayStands) {
+            if (stand == entity || (stand != null && stand.getUniqueId() != null
+                    && stand.getUniqueId().equals(entity.getUniqueId()))) {
+                return true;
+            }
+        }
+        return false;
     }
 
     public boolean handleInteract(Player player, PlayerSession session, ArmorShopDef def) {

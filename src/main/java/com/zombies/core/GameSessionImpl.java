@@ -238,7 +238,7 @@ public class GameSessionImpl implements GameSession {
         playerSessions.remove(player.getUniqueId());
         trackedPlayers.remove(player.getUniqueId());
 
-        removeHiddenMatchPotions(player);
+        resetPlayerVitalsAndInventory(player);
         if (context.getUi() != null) {
             context.getUi().onPlayerLeave(player);
             context.getUi().updateAllScoreboards();
@@ -538,10 +538,14 @@ public class GameSessionImpl implements GameSession {
                     player.teleport(spawnLoc);
                 }
                 player.setGameMode(GameMode.SURVIVAL);
+                player.setWalkSpeed(0.2f);
+                player.setFireTicks(0);
                 player.setMaxHealth(20.0);
                 player.setHealth(20.0);
                 player.setFoodLevel(20);
                 player.setSaturation(20.0f);
+                removeHiddenMatchPotions(player);
+                clearPlayerArmor(player);
                 applyHiddenMatchPotions(player);
                 if (context.getWeapons() != null) {
                     context.getWeapons().giveStarterLoadout(player);
@@ -658,12 +662,10 @@ public class GameSessionImpl implements GameSession {
         if (context.getWaves() != null) {
             context.getWaves().reset();
         }
+        if (context.getEnemies() != null) {
+            context.getEnemies().clearAllEnemies();
+        }
         if (context.getUi() != null) {
-            String title = victory ? "\u00a76\u00a7lVICTORY!" : "\u00a7cGame Over!";
-            context.getUi().broadcastTitle(title, "", 20, 100, 20);
-            for (Player player : getOnlinePlayers()) {
-                context.getUi().playSoundForPlayer(player, "mob.enderdragon.end", 50.0f, 0.492f);
-            }
             context.getUi().sendGameOverSummary(victory);
             context.getUi().updateAllScoreboards();
         }
@@ -691,12 +693,27 @@ public class GameSessionImpl implements GameSession {
         if (spawn != null) {
             player.teleport(spawn);
         }
+        resetPlayerVitalsAndInventory(player);
+    }
+
+    private void resetPlayerVitalsAndInventory(Player player) {
         player.setGameMode(GameMode.SURVIVAL);
+        player.setWalkSpeed(0.2f);
+        player.setFireTicks(0);
+        player.setLevel(0);
+        player.setExp(0.0f);
         player.setMaxHealth(20.0);
         player.setHealth(20.0);
         player.setFoodLevel(20);
         player.setSaturation(20.0f);
         removeHiddenMatchPotions(player);
+        clearPlayerArmor(player);
+    }
+
+    private void clearPlayerArmor(Player player) {
+        if (player != null && player.getInventory() != null) {
+            player.getInventory().setArmorContents(new org.bukkit.inventory.ItemStack[4]);
+        }
     }
 
     private void applyHiddenMatchPotions(Player player) {
@@ -713,6 +730,9 @@ public class GameSessionImpl implements GameSession {
             player.removePotionEffect(PotionEffectType.SLOW_DIGGING);
             player.removePotionEffect(PotionEffectType.REGENERATION);
             player.removePotionEffect(PotionEffectType.SPEED);
+            player.removePotionEffect(PotionEffectType.INVISIBILITY);
+            player.removePotionEffect(PotionEffectType.SLOW);
+            player.removePotionEffect(PotionEffectType.ABSORPTION);
         } catch (Throwable ignored) {
         }
     }

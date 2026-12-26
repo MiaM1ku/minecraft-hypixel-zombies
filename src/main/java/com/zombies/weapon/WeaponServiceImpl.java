@@ -16,6 +16,7 @@ import org.bukkit.Bukkit;
 import org.bukkit.Location;
 import org.bukkit.entity.LivingEntity;
 import org.bukkit.entity.Player;
+import org.bukkit.inventory.ItemStack;
 import org.bukkit.inventory.PlayerInventory;
 import org.bukkit.plugin.java.JavaPlugin;
 import org.bukkit.potion.PotionEffect;
@@ -95,6 +96,7 @@ public class WeaponServiceImpl implements WeaponService {
         PlayerInventory inv = player.getInventory();
         if (inv != null) {
             inv.clear();
+            inv.setArmorContents(new ItemStack[4]);
             inv.setItem(MELEE_HOTBAR_SLOT, WeaponItemFactory.createWeaponItem(knife));
             inv.setItem(GUN_1_HOTBAR_SLOT, WeaponItemFactory.createWeaponItem(pistol));
             inv.setItem(GUN_2_HOTBAR_SLOT, WeaponItemFactory.createEmptyGunSlotPlaceholder(2));
@@ -115,6 +117,7 @@ public class WeaponServiceImpl implements WeaponService {
         PlayerInventory inv = player.getInventory();
         if (inv != null) {
             inv.clear();
+            inv.setArmorContents(new ItemStack[4]);
             inv.setItem(MELEE_HOTBAR_SLOT, WeaponItemFactory.createWeaponItem(knife));
             inv.setItem(GUN_1_HOTBAR_SLOT, WeaponItemFactory.createPracticeGunItem());
             inv.setItem(8, WeaponItemFactory.createReturnLobbyBed());

@@ -145,13 +145,16 @@ public class BossAbilityController {
         List<Player> alivePlayers = getAlivePlayersSafe();
         double radiusSq = INFERNO_TRAIL_RADIUS * INFERNO_TRAIL_RADIUS;
 
-        Iterator<FireTrailZone> iterator = activeFireZones.iterator();
-        while (iterator.hasNext()) {
-            FireTrailZone zone = iterator.next();
+        List<FireTrailZone> snapshot = new ArrayList<FireTrailZone>(activeFireZones);
+        List<FireTrailZone> expired = new ArrayList<FireTrailZone>();
+        for (FireTrailZone zone : snapshot) {
+            if (!activeFireZones.contains(zone)) {
+                continue;
+            }
             zone.remainingTicks--;
             zone.ticksElapsed++;
             if (zone.remainingTicks <= 0) {
-                iterator.remove();
+                expired.add(zone);
                 continue;
             }
             if (ui != null && zone.ticksElapsed % 5 == 0) {
@@ -159,6 +162,9 @@ public class BossAbilityController {
             }
             if (zone.ticksElapsed % 20 == 1) {
                 for (Player player : alivePlayers) {
+                    if (activeFireZones.isEmpty()) {
+                        return;
+                    }
                     Location pLoc = player.getLocation();
                     if (isSameWorldAndWithinSq(zone.location, pLoc, radiusSq)) {
                         player.setFireTicks(Math.max(player.getFireTicks(), 40));
@@ -166,6 +172,9 @@ public class BossAbilityController {
                     }
                 }
             }
+        }
+        if (!expired.isEmpty()) {
+            activeFireZones.removeAll(expired);
         }
     }
 

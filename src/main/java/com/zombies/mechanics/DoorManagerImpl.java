@@ -161,18 +161,21 @@ public class DoorManagerImpl {
         }
 
         // Unlock connected areas
+        PlayerSession buyerSession = null;
         if (session != null) {
             for (AreaId area : door.getUnlocksAreas()) {
                 session.unlockArea(area);
             }
-            PlayerSession ps = session.getPlayerSession(player.getUniqueId());
-            if (ps != null) {
-                ps.incrementDoorsOpened();
+            buyerSession = session.getPlayerSession(player.getUniqueId());
+            if (buyerSession != null) {
+                buyerSession.incrementDoorsOpened();
             }
         }
 
-        // Grant Speed I for 5 seconds to buyer
-        player.addPotionEffect(new PotionEffect(PotionEffectType.SPEED, SPEED_DURATION_TICKS, 0, false, false), true);
+        // Grant Speed I for 5 seconds to buyer unless they already have permanent Speed perk
+        if (buyerSession == null || !buyerSession.hasPerk(com.zombies.model.PerkId.SPEED)) {
+            player.addPotionEffect(new PotionEffect(PotionEffectType.SPEED, SPEED_DURATION_TICKS, 0, false, false), true);
+        }
 
         // Broadcast audio, title, and chat
         if (ui != null) {
