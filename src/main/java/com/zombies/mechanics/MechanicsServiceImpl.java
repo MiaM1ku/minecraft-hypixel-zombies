@@ -21,6 +21,7 @@ import org.bukkit.block.Block;
 import org.bukkit.entity.Entity;
 import org.bukkit.entity.Player;
 import org.bukkit.entity.Projectile;
+import org.bukkit.event.Event;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.EventPriority;
 import org.bukkit.event.Listener;
@@ -268,10 +269,15 @@ public class MechanicsServiceImpl implements MechanicsService, Listener {
 
     // --- Bukkit Listeners ---
 
-    @EventHandler(priority = EventPriority.HIGH)
+    @EventHandler(priority = EventPriority.NORMAL)
     public void onPlayerInteract(PlayerInteractEvent event) {
         Action action = event.getAction();
         if (action != Action.RIGHT_CLICK_BLOCK && action != Action.RIGHT_CLICK_AIR) {
+            return;
+        }
+        // Skip if an earlier listener (ShopListener at LOW) already handled and cancelled this click
+        if (event.useItemInHand() == Event.Result.DENY
+                || (action == Action.RIGHT_CLICK_BLOCK && event.isCancelled())) {
             return;
         }
         Player player = event.getPlayer();

@@ -7,11 +7,18 @@ import com.zombies.api.UiService;
 import com.zombies.api.WaveService;
 import com.zombies.api.WeaponService;
 import com.zombies.api.ZombiesModule;
+import com.zombies.command.ZombiesCommand;
+import com.zombies.enemy.EnemyServiceImpl;
+import com.zombies.mechanics.MechanicsServiceImpl;
 import com.zombies.model.Difficulty;
 import com.zombies.model.map.DeadEndMapData;
 import com.zombies.nms.NmsBridge;
 import com.zombies.nms.NoOpNmsBridge;
 import com.zombies.nms.ReflectionNmsBridge;
+import com.zombies.shop.ShopServiceImpl;
+import com.zombies.ui.UiServiceImpl;
+import com.zombies.wave.WaveServiceImpl;
+import com.zombies.weapon.WeaponServiceImpl;
 import com.zombies.world.ArenaResetter;
 import com.zombies.world.ArenaWorldManager;
 import com.zombies.world.MapDataLoader;
@@ -177,10 +184,18 @@ public class ZombiesPlugin extends JavaPlugin implements Listener {
     }
 
     /**
-     * Phase 3 wiring point: instantiates concrete subsystem implementations once merged.
+     * Instantiates and wires all concrete Dead End subsystem modules and /zombies command.
      */
     protected void wireDefaultModules() {
-        // Wired in Phase 3 after weapons-shops, enemies-waves, and mechanics-ui merge to main.
+        WeaponServiceImpl weapons = new WeaponServiceImpl(gameContext);
+        ShopServiceImpl shops = new ShopServiceImpl(gameContext);
+        EnemyServiceImpl enemies = new EnemyServiceImpl(gameContext);
+        WaveServiceImpl waves = new WaveServiceImpl(gameContext);
+        MechanicsServiceImpl mechanics = new MechanicsServiceImpl(gameContext);
+        UiServiceImpl ui = new UiServiceImpl(gameContext);
+        ZombiesCommand command = new ZombiesCommand(gameContext);
+
+        wireModules(weapons, shops, enemies, waves, mechanics, ui, command);
     }
 
     private void registerModule(ZombiesModule module) {

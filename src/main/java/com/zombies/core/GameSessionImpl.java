@@ -218,8 +218,6 @@ public class GameSessionImpl implements GameSession {
         }
         if (context.getUi() != null) {
             context.getUi().onPlayerJoinLobby(player);
-            context.getUi().sendTablist(player);
-            context.getUi().sendTitle(player, "\u00a7cZombies", "\u00a77Be afraid.", 20, 100, 20);
             context.getUi().broadcastChat(
                     "\u00a77" + player.getName() + "\u00a7e has joined (\u00a7b"
                             + playerSessions.size() + "\u00a7e/\u00a7b" + maxPlayers + "\u00a7e)!\u00a7e");
@@ -393,7 +391,6 @@ public class GameSessionImpl implements GameSession {
         // Re-initialize lobby entities & return remaining players to lobby state
         if (context.getUi() != null) {
             context.getUi().initArenaUi();
-            context.getUi().spawnPracticeDummy();
         }
         if (context.getMechanics() != null) {
             context.getMechanics().initArenaMechanics();
