@@ -1,0 +1,5876 @@
+{
+  "map": "Dead End",
+  "mode": "ZOMBIES_DEAD_END",
+  "mc_version": "1.8.8",
+  "protocol": 47,
+  "player_spawn": {
+    "x": 13.5,
+    "y": 68.0,
+    "z": 19.5,
+    "yaw": -45.0,
+    "pitch": 0.0,
+    "area": "Alley"
+  },
+  "pregame_practice_dummy": {
+    "pos": [
+      20.5,
+      68.0,
+      26.5
+    ],
+    "hologram_lines_raw": [
+      "§e§lRIGHT-CLICK §7to shoot!",
+      "§cPractice Dummy"
+    ]
+  },
+  "map_bounds": {
+    "min": [
+      -54,
+      63,
+      -37
+    ],
+    "max": [
+      92,
+      121,
+      79
+    ]
+  },
+  "doors": [
+    {
+      "id": "door_alley_office",
+      "from_area": "Alley",
+      "to_area": "Office",
+      "unlocks_areas": [
+        "Office"
+      ],
+      "cost": 500,
+      "box_min": [
+        26,
+        68,
+        42
+      ],
+      "box_max": [
+        26,
+        71,
+        44
+      ],
+      "holograms": [
+        {
+          "pos": [
+            24.5,
+            70.0,
+            43.5
+          ],
+          "lines_raw": [
+            "§aOffice",
+            "§6500 Gold"
+          ],
+          "lines_plain": [
+            "Office",
+            "500 Gold"
+          ]
+        }
+      ],
+      "blocks": [
+        {
+          "pos": [
+            26,
+            68,
+            42
+          ],
+          "block_id": 155,
+          "data": 4
+        },
+        {
+          "pos": [
+            26,
+            68,
+            43
+          ],
+          "block_id": 155,
+          "data": 4
+        },
+        {
+          "pos": [
+            26,
+            68,
+            44
+          ],
+          "block_id": 155,
+          "data": 4
+        },
+        {
+          "pos": [
+            26,
+            69,
+            42
+          ],
+          "block_id": 160,
+          "data": 0
+        },
+        {
+          "pos": [
+            26,
+            69,
+            43
+          ],
+          "block_id": 160,
+          "data": 0
+        },
+        {
+          "pos": [
+            26,
+            69,
+            44
+          ],
+          "block_id": 160,
+          "data": 0
+        },
+        {
+          "pos": [
+            26,
+            70,
+            42
+          ],
+          "block_id": 155,
+          "data": 4
+        },
+        {
+          "pos": [
+            26,
+            70,
+            43
+          ],
+          "block_id": 155,
+          "data": 4
+        },
+        {
+          "pos": [
+            26,
+            70,
+            44
+          ],
+          "block_id": 155,
+          "data": 4
+        },
+        {
+          "pos": [
+            26,
+            71,
+            42
+          ],
+          "block_id": 155,
+          "data": 4
+        },
+        {
+          "pos": [
+            26,
+            71,
+            43
+          ],
+          "block_id": 155,
+          "data": 4
+        },
+        {
+          "pos": [
+            26,
+            71,
+            44
+          ],
+          "block_id": 155,
+          "data": 4
+        }
+      ]
+    },
+    {
+      "id": "door_alley_hotel",
+      "from_area": "Alley",
+      "to_area": "Hotel",
+      "unlocks_areas": [
+        "Hotel"
+      ],
+      "cost": 750,
+      "box_min": [
+        11,
+        68,
+        20
+      ],
+      "box_max": [
+        11,
+        71,
+        22
+      ],
+      "holograms": [
+        {
+          "pos": [
+            13.5,
+            70.0,
+            21.5
+          ],
+          "lines_raw": [
+            "§aHotel",
+            "§6750 Gold"
+          ],
+          "lines_plain": [
+            "Hotel",
+            "750 Gold"
+          ]
+        }
+      ],
+      "blocks": [
+        {
+          "pos": [
+            11,
+            68,
+            20
+          ],
+          "block_id": 155,
+          "data": 4
+        },
+        {
+          "pos": [
+            11,
+            68,
+            21
+          ],
+          "block_id": 155,
+          "data": 4
+        },
+        {
+          "pos": [
+            11,
+            68,
+            22
+          ],
+          "block_id": 155,
+          "data": 4
+        },
+        {
+          "pos": [
+            11,
+            69,
+            20
+          ],
+          "block_id": 160,
+          "data": 0
+        },
+        {
+          "pos": [
+            11,
+            69,
+            21
+          ],
+          "block_id": 160,
+          "data": 0
+        },
+        {
+          "pos": [
+            11,
+            69,
+            22
+          ],
+          "block_id": 160,
+          "data": 0
+        },
+        {
+          "pos": [
+            11,
+            70,
+            20
+          ],
+          "block_id": 155,
+          "data": 4
+        },
+        {
+          "pos": [
+            11,
+            70,
+            21
+          ],
+          "block_id": 155,
+          "data": 4
+        },
+        {
+          "pos": [
+            11,
+            70,
+            22
+          ],
+          "block_id": 155,
+          "data": 4
+        },
+        {
+          "pos": [
+            11,
+            71,
+            20
+          ],
+          "block_id": 155,
+          "data": 4
+        },
+        {
+          "pos": [
+            11,
+            71,
+            21
+          ],
+          "block_id": 155,
+          "data": 4
+        },
+        {
+          "pos": [
+            11,
+            71,
+            22
+          ],
+          "block_id": 155,
+          "data": 4
+        }
+      ]
+    },
+    {
+      "id": "door_office_gallery",
+      "from_area": "Office",
+      "to_area": "Gallery",
+      "unlocks_areas": [
+        "Gallery"
+      ],
+      "cost": 750,
+      "box_min": [
+        35,
+        75,
+        57
+      ],
+      "box_max": [
+        37,
+        78,
+        57
+      ],
+      "holograms": [
+        {
+          "pos": [
+            36.5,
+            77.0,
+            55.5
+          ],
+          "lines_raw": [
+            "§aGallery",
+            "§6750 Gold"
+          ],
+          "lines_plain": [
+            "Gallery",
+            "750 Gold"
+          ]
+        }
+      ],
+      "blocks": [
+        {
+          "pos": [
+            35,
+            75,
+            57
+          ],
+          "block_id": 155,
+          "data": 3
+        },
+        {
+          "pos": [
+            35,
+            76,
+            57
+          ],
+          "block_id": 160,
+          "data": 0
+        },
+        {
+          "pos": [
+            35,
+            77,
+            57
+          ],
+          "block_id": 155,
+          "data": 3
+        },
+        {
+          "pos": [
+            35,
+            78,
+            57
+          ],
+          "block_id": 155,
+          "data": 3
+        },
+        {
+          "pos": [
+            36,
+            75,
+            57
+          ],
+          "block_id": 155,
+          "data": 3
+        },
+        {
+          "pos": [
+            36,
+            76,
+            57
+          ],
+          "block_id": 160,
+          "data": 0
+        },
+        {
+          "pos": [
+            36,
+            77,
+            57
+          ],
+          "block_id": 155,
+          "data": 3
+        },
+        {
+          "pos": [
+            36,
+            78,
+            57
+          ],
+          "block_id": 155,
+          "data": 3
+        },
+        {
+          "pos": [
+            37,
+            75,
+            57
+          ],
+          "block_id": 155,
+          "data": 3
+        },
+        {
+          "pos": [
+            37,
+            76,
+            57
+          ],
+          "block_id": 160,
+          "data": 0
+        },
+        {
+          "pos": [
+            37,
+            77,
+            57
+          ],
+          "block_id": 155,
+          "data": 3
+        },
+        {
+          "pos": [
+            37,
+            78,
+            57
+          ],
+          "block_id": 155,
+          "data": 3
+        }
+      ]
+    },
+    {
+      "id": "door_gallery_power",
+      "from_area": "Gallery",
+      "to_area": "Power Station",
+      "unlocks_areas": [
+        "Gallery",
+        "Power Station"
+      ],
+      "bidirectional": true,
+      "cost": 1000,
+      "box_min": [
+        14,
+        75,
+        53
+      ],
+      "box_max": [
+        14,
+        79,
+        55
+      ],
+      "holograms": [
+        {
+          "pos": [
+            16.5,
+            77.0,
+            54.5
+          ],
+          "side": "Gallery",
+          "lines_raw": [
+            "§aPower Station",
+            "§61,000 Gold"
+          ],
+          "lines_plain": [
+            "Power Station",
+            "1,000 Gold"
+          ]
+        },
+        {
+          "pos": [
+            12.5,
+            79.0,
+            54.5
+          ],
+          "side": "Power Station",
+          "lines_raw": [
+            "§aGallery",
+            "§61,000 Gold"
+          ],
+          "lines_plain": [
+            "Gallery",
+            "1,000 Gold"
+          ]
+        }
+      ],
+      "blocks": [
+        {
+          "pos": [
+            14,
+            75,
+            53
+          ],
+          "block_id": 155,
+          "data": 1
+        },
+        {
+          "pos": [
+            14,
+            75,
+            54
+          ],
+          "block_id": 155,
+          "data": 1
+        },
+        {
+          "pos": [
+            14,
+            75,
+            55
+          ],
+          "block_id": 155,
+          "data": 1
+        },
+        {
+          "pos": [
+            14,
+            76,
+            53
+          ],
+          "block_id": 160,
+          "data": 0
+        },
+        {
+          "pos": [
+            14,
+            76,
+            54
+          ],
+          "block_id": 160,
+          "data": 0
+        },
+        {
+          "pos": [
+            14,
+            76,
+            55
+          ],
+          "block_id": 160,
+          "data": 0
+        },
+        {
+          "pos": [
+            14,
+            77,
+            53
+          ],
+          "block_id": 155,
+          "data": 1
+        },
+        {
+          "pos": [
+            14,
+            77,
+            54
+          ],
+          "block_id": 155,
+          "data": 1
+        },
+        {
+          "pos": [
+            14,
+            77,
+            55
+          ],
+          "block_id": 155,
+          "data": 1
+        },
+        {
+          "pos": [
+            14,
+            78,
+            53
+          ],
+          "block_id": 155,
+          "data": 1
+        },
+        {
+          "pos": [
+            14,
+            78,
+            54
+          ],
+          "block_id": 155,
+          "data": 1
+        },
+        {
+          "pos": [
+            14,
+            78,
+            55
+          ],
+          "block_id": 155,
+          "data": 1
+        },
+        {
+          "pos": [
+            14,
+            79,
+            53
+          ],
+          "block_id": 155,
+          "data": 1
+        },
+        {
+          "pos": [
+            14,
+            79,
+            54
+          ],
+          "block_id": 155,
+          "data": 1
+        },
+        {
+          "pos": [
+            14,
+            79,
+            55
+          ],
+          "block_id": 155,
+          "data": 1
+        }
+      ]
+    },
+    {
+      "id": "door_hotel_apartments",
+      "from_area": "Hotel",
+      "to_area": "Apartments",
+      "unlocks_areas": [
+        "Apartments"
+      ],
+      "cost": 750,
+      "box_min": [
+        6,
+        75,
+        3
+      ],
+      "box_max": [
+        8,
+        78,
+        3
+      ],
+      "holograms": [
+        {
+          "pos": [
+            7.5,
+            77.0,
+            1.5
+          ],
+          "lines_raw": [
+            "§aApartments",
+            "§6750 Gold"
+          ],
+          "lines_plain": [
+            "Apartments",
+            "750 Gold"
+          ]
+        }
+      ],
+      "blocks": [
+        {
+          "pos": [
+            6,
+            75,
+            3
+          ],
+          "block_id": 155,
+          "data": 3
+        },
+        {
+          "pos": [
+            6,
+            76,
+            3
+          ],
+          "block_id": 160,
+          "data": 0
+        },
+        {
+          "pos": [
+            6,
+            77,
+            3
+          ],
+          "block_id": 155,
+          "data": 3
+        },
+        {
+          "pos": [
+            6,
+            78,
+            3
+          ],
+          "block_id": 155,
+          "data": 3
+        },
+        {
+          "pos": [
+            7,
+            75,
+            3
+          ],
+          "block_id": 155,
+          "data": 3
+        },
+        {
+          "pos": [
+            7,
+            76,
+            3
+          ],
+          "block_id": 160,
+          "data": 0
+        },
+        {
+          "pos": [
+            7,
+            77,
+            3
+          ],
+          "block_id": 155,
+          "data": 3
+        },
+        {
+          "pos": [
+            7,
+            78,
+            3
+          ],
+          "block_id": 155,
+          "data": 3
+        },
+        {
+          "pos": [
+            8,
+            75,
+            3
+          ],
+          "block_id": 155,
+          "data": 3
+        },
+        {
+          "pos": [
+            8,
+            76,
+            3
+          ],
+          "block_id": 160,
+          "data": 0
+        },
+        {
+          "pos": [
+            8,
+            77,
+            3
+          ],
+          "block_id": 155,
+          "data": 3
+        },
+        {
+          "pos": [
+            8,
+            78,
+            3
+          ],
+          "block_id": 155,
+          "data": 3
+        }
+      ]
+    },
+    {
+      "id": "door_apartments_power",
+      "from_area": "Apartments",
+      "to_area": "Power Station",
+      "unlocks_areas": [
+        "Apartments",
+        "Power Station"
+      ],
+      "bidirectional": true,
+      "cost": 1000,
+      "box_min": [
+        -9,
+        76,
+        30
+      ],
+      "box_max": [
+        -7,
+        79,
+        30
+      ],
+      "holograms": [
+        {
+          "pos": [
+            -7.5,
+            78.0,
+            28.5
+          ],
+          "side": "Apartments",
+          "lines_raw": [
+            "§aPower Station",
+            "§61,000 Gold"
+          ],
+          "lines_plain": [
+            "Power Station",
+            "1,000 Gold"
+          ]
+        },
+        {
+          "pos": [
+            -7.5,
+            79.0,
+            32.5
+          ],
+          "side": "Power Station",
+          "lines_raw": [
+            "§aApartments",
+            "§61,000 Gold"
+          ],
+          "lines_plain": [
+            "Apartments",
+            "1,000 Gold"
+          ]
+        }
+      ],
+      "blocks": [
+        {
+          "pos": [
+            -9,
+            76,
+            30
+          ],
+          "block_id": 155,
+          "data": 3
+        },
+        {
+          "pos": [
+            -9,
+            77,
+            30
+          ],
+          "block_id": 160,
+          "data": 0
+        },
+        {
+          "pos": [
+            -9,
+            78,
+            30
+          ],
+          "block_id": 155,
+          "data": 3
+        },
+        {
+          "pos": [
+            -9,
+            79,
+            30
+          ],
+          "block_id": 155,
+          "data": 3
+        },
+        {
+          "pos": [
+            -8,
+            76,
+            30
+          ],
+          "block_id": 155,
+          "data": 3
+        },
+        {
+          "pos": [
+            -8,
+            77,
+            30
+          ],
+          "block_id": 160,
+          "data": 0
+        },
+        {
+          "pos": [
+            -8,
+            78,
+            30
+          ],
+          "block_id": 155,
+          "data": 3
+        },
+        {
+          "pos": [
+            -8,
+            79,
+            30
+          ],
+          "block_id": 155,
+          "data": 3
+        },
+        {
+          "pos": [
+            -7,
+            76,
+            30
+          ],
+          "block_id": 155,
+          "data": 3
+        },
+        {
+          "pos": [
+            -7,
+            77,
+            30
+          ],
+          "block_id": 160,
+          "data": 0
+        },
+        {
+          "pos": [
+            -7,
+            78,
+            30
+          ],
+          "block_id": 155,
+          "data": 3
+        },
+        {
+          "pos": [
+            -7,
+            79,
+            30
+          ],
+          "block_id": 155,
+          "data": 3
+        }
+      ]
+    },
+    {
+      "id": "door_hotel_garden",
+      "from_area": "Hotel",
+      "to_area": "Garden",
+      "unlocks_areas": [
+        "Garden"
+      ],
+      "cost": 750,
+      "box_min": [
+        16,
+        68,
+        -8
+      ],
+      "box_max": [
+        18,
+        71,
+        -8
+      ],
+      "holograms": [
+        {
+          "pos": [
+            17.5,
+            70.0,
+            -5.5
+          ],
+          "lines_raw": [
+            "§aGarden",
+            "§6750 Gold"
+          ],
+          "lines_plain": [
+            "Garden",
+            "750 Gold"
+          ]
+        }
+      ],
+      "blocks": [
+        {
+          "pos": [
+            16,
+            68,
+            -8
+          ],
+          "block_id": 155,
+          "data": 3
+        },
+        {
+          "pos": [
+            16,
+            69,
+            -8
+          ],
+          "block_id": 160,
+          "data": 0
+        },
+        {
+          "pos": [
+            16,
+            70,
+            -8
+          ],
+          "block_id": 155,
+          "data": 3
+        },
+        {
+          "pos": [
+            16,
+            71,
+            -8
+          ],
+          "block_id": 155,
+          "data": 3
+        },
+        {
+          "pos": [
+            17,
+            68,
+            -8
+          ],
+          "block_id": 155,
+          "data": 3
+        },
+        {
+          "pos": [
+            17,
+            69,
+            -8
+          ],
+          "block_id": 160,
+          "data": 0
+        },
+        {
+          "pos": [
+            17,
+            70,
+            -8
+          ],
+          "block_id": 155,
+          "data": 3
+        },
+        {
+          "pos": [
+            17,
+            71,
+            -8
+          ],
+          "block_id": 155,
+          "data": 3
+        },
+        {
+          "pos": [
+            18,
+            68,
+            -8
+          ],
+          "block_id": 155,
+          "data": 3
+        },
+        {
+          "pos": [
+            18,
+            69,
+            -8
+          ],
+          "block_id": 160,
+          "data": 0
+        },
+        {
+          "pos": [
+            18,
+            70,
+            -8
+          ],
+          "block_id": 155,
+          "data": 3
+        },
+        {
+          "pos": [
+            18,
+            71,
+            -8
+          ],
+          "block_id": 155,
+          "data": 3
+        }
+      ]
+    },
+    {
+      "id": "door_power_rooftop",
+      "from_area": "Power Station",
+      "to_area": "Roof Top",
+      "unlocks_areas": [
+        "Roof Top"
+      ],
+      "cost": 1250,
+      "box_min": [
+        -14,
+        82,
+        53
+      ],
+      "box_max": [
+        -14,
+        85,
+        55
+      ],
+      "holograms": [
+        {
+          "pos": [
+            -11.5,
+            84.0,
+            54.5
+          ],
+          "lines_raw": [
+            "§aRoof Top",
+            "§61,250 Gold"
+          ],
+          "lines_plain": [
+            "Roof Top",
+            "1,250 Gold"
+          ]
+        }
+      ],
+      "blocks": [
+        {
+          "pos": [
+            -14,
+            82,
+            53
+          ],
+          "block_id": 155,
+          "data": 4
+        },
+        {
+          "pos": [
+            -14,
+            82,
+            54
+          ],
+          "block_id": 155,
+          "data": 4
+        },
+        {
+          "pos": [
+            -14,
+            82,
+            55
+          ],
+          "block_id": 155,
+          "data": 4
+        },
+        {
+          "pos": [
+            -14,
+            83,
+            53
+          ],
+          "block_id": 160,
+          "data": 0
+        },
+        {
+          "pos": [
+            -14,
+            83,
+            54
+          ],
+          "block_id": 160,
+          "data": 0
+        },
+        {
+          "pos": [
+            -14,
+            83,
+            55
+          ],
+          "block_id": 160,
+          "data": 0
+        },
+        {
+          "pos": [
+            -14,
+            84,
+            53
+          ],
+          "block_id": 160,
+          "data": 0
+        },
+        {
+          "pos": [
+            -14,
+            84,
+            54
+          ],
+          "block_id": 160,
+          "data": 0
+        },
+        {
+          "pos": [
+            -14,
+            84,
+            55
+          ],
+          "block_id": 160,
+          "data": 0
+        },
+        {
+          "pos": [
+            -14,
+            85,
+            53
+          ],
+          "block_id": 155,
+          "data": 4
+        },
+        {
+          "pos": [
+            -14,
+            85,
+            54
+          ],
+          "block_id": 155,
+          "data": 4
+        },
+        {
+          "pos": [
+            -14,
+            85,
+            55
+          ],
+          "block_id": 155,
+          "data": 4
+        }
+      ]
+    }
+  ],
+  "windows": [
+    {
+      "id": "W01",
+      "area": "Roof Top",
+      "plank_count": 4,
+      "box_min": [
+        -46,
+        84,
+        32
+      ],
+      "box_max": [
+        -46,
+        85,
+        33
+      ],
+      "inside_target": [
+        -43.5,
+        82,
+        34.5
+      ],
+      "outside_spawn": [
+        -48.0,
+        83,
+        32.5
+      ],
+      "outward_normal": [
+        -1,
+        0,
+        0
+      ],
+      "blocks": [
+        {
+          "pos": [
+            -46,
+            84,
+            32
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            -46,
+            84,
+            33
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            -46,
+            85,
+            32
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            -46,
+            85,
+            33
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        }
+      ]
+    },
+    {
+      "id": "W02",
+      "area": "Roof Top",
+      "plank_count": 4,
+      "box_min": [
+        -33,
+        84,
+        29
+      ],
+      "box_max": [
+        -32,
+        85,
+        29
+      ],
+      "inside_target": [
+        -31.5,
+        82,
+        30.5
+      ],
+      "outside_spawn": [
+        -32.5,
+        83,
+        27.0
+      ],
+      "outward_normal": [
+        0,
+        0,
+        -1
+      ],
+      "blocks": [
+        {
+          "pos": [
+            -33,
+            84,
+            29
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            -33,
+            85,
+            29
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            -32,
+            84,
+            29
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            -32,
+            85,
+            29
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        }
+      ]
+    },
+    {
+      "id": "W03",
+      "area": "Roof Top",
+      "plank_count": 6,
+      "box_min": [
+        -21,
+        84,
+        58
+      ],
+      "box_max": [
+        -19,
+        85,
+        58
+      ],
+      "inside_target": [
+        -19.5,
+        82,
+        58.5
+      ],
+      "outside_spawn": [
+        -20.0,
+        83,
+        60.0
+      ],
+      "outward_normal": [
+        0,
+        0,
+        1
+      ],
+      "blocks": [
+        {
+          "pos": [
+            -21,
+            84,
+            58
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            -21,
+            85,
+            58
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            -20,
+            84,
+            58
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            -20,
+            85,
+            58
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            -19,
+            84,
+            58
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            -19,
+            85,
+            58
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        }
+      ]
+    },
+    {
+      "id": "W04",
+      "area": "Roof Top",
+      "plank_count": 4,
+      "box_min": [
+        -19,
+        84,
+        34
+      ],
+      "box_max": [
+        -18,
+        85,
+        34
+      ],
+      "inside_target": [
+        -17.5,
+        82,
+        36.5
+      ],
+      "outside_spawn": [
+        -18.5,
+        83,
+        32.0
+      ],
+      "outward_normal": [
+        0,
+        0,
+        -1
+      ],
+      "blocks": [
+        {
+          "pos": [
+            -19,
+            84,
+            34
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            -19,
+            85,
+            34
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            -18,
+            84,
+            34
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            -18,
+            85,
+            34
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        }
+      ]
+    },
+    {
+      "id": "W05",
+      "area": "Apartments",
+      "plank_count": 6,
+      "box_min": [
+        -12,
+        77,
+        20
+      ],
+      "box_max": [
+        -12,
+        78,
+        22
+      ],
+      "inside_target": [
+        -9.5,
+        75,
+        22.5
+      ],
+      "outside_spawn": [
+        -14.0,
+        76,
+        21.0
+      ],
+      "outward_normal": [
+        -1,
+        0,
+        0
+      ],
+      "blocks": [
+        {
+          "pos": [
+            -12,
+            77,
+            20
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            -12,
+            77,
+            21
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            -12,
+            77,
+            22
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            -12,
+            78,
+            20
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            -12,
+            78,
+            21
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            -12,
+            78,
+            22
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        }
+      ]
+    },
+    {
+      "id": "W06",
+      "area": "Power Station",
+      "plank_count": 6,
+      "box_min": [
+        -11,
+        84,
+        59
+      ],
+      "box_max": [
+        -9,
+        85,
+        59
+      ],
+      "inside_target": [
+        -10.0,
+        82.0,
+        57.5
+      ],
+      "outside_spawn": [
+        -10.0,
+        83,
+        61.0
+      ],
+      "outward_normal": [
+        0,
+        0,
+        1
+      ],
+      "blocks": [
+        {
+          "pos": [
+            -11,
+            84,
+            59
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            -11,
+            85,
+            59
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            -10,
+            84,
+            59
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            -10,
+            85,
+            59
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            -9,
+            84,
+            59
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            -9,
+            85,
+            59
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        }
+      ]
+    },
+    {
+      "id": "W07",
+      "area": "Apartments",
+      "plank_count": 6,
+      "box_min": [
+        -10,
+        77,
+        44
+      ],
+      "box_max": [
+        -10,
+        78,
+        46
+      ],
+      "inside_target": [
+        -7.5,
+        75,
+        46.5
+      ],
+      "outside_spawn": [
+        -12.0,
+        76,
+        45.0
+      ],
+      "outward_normal": [
+        -1,
+        0,
+        0
+      ],
+      "blocks": [
+        {
+          "pos": [
+            -10,
+            77,
+            44
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            -10,
+            77,
+            45
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            -10,
+            77,
+            46
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            -10,
+            78,
+            44
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            -10,
+            78,
+            45
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            -10,
+            78,
+            46
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        }
+      ]
+    },
+    {
+      "id": "W08",
+      "area": "Hotel",
+      "plank_count": 6,
+      "box_min": [
+        -8,
+        69,
+        18
+      ],
+      "box_max": [
+        -6,
+        70,
+        18
+      ],
+      "inside_target": [
+        -5.5,
+        67,
+        20.5
+      ],
+      "outside_spawn": [
+        -7.0,
+        68,
+        16.0
+      ],
+      "outward_normal": [
+        0,
+        0,
+        -1
+      ],
+      "blocks": [
+        {
+          "pos": [
+            -8,
+            69,
+            18
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            -8,
+            70,
+            18
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            -7,
+            69,
+            18
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            -7,
+            70,
+            18
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            -6,
+            69,
+            18
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            -6,
+            70,
+            18
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        }
+      ]
+    },
+    {
+      "id": "W09",
+      "area": "Hotel",
+      "plank_count": 6,
+      "box_min": [
+        -5,
+        69,
+        37
+      ],
+      "box_max": [
+        -3,
+        70,
+        37
+      ],
+      "inside_target": [
+        -3.5,
+        67,
+        36.5
+      ],
+      "outside_spawn": [
+        -4.0,
+        68,
+        39.0
+      ],
+      "outward_normal": [
+        0,
+        0,
+        1
+      ],
+      "blocks": [
+        {
+          "pos": [
+            -5,
+            69,
+            37
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            -5,
+            70,
+            37
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            -4,
+            69,
+            37
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            -4,
+            70,
+            37
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            -3,
+            69,
+            37
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            -3,
+            70,
+            37
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        }
+      ]
+    },
+    {
+      "id": "W10",
+      "area": "Power Station",
+      "plank_count": 6,
+      "box_min": [
+        -3,
+        84,
+        59
+      ],
+      "box_max": [
+        -1,
+        85,
+        59
+      ],
+      "inside_target": [
+        -1.5,
+        82,
+        58.5
+      ],
+      "outside_spawn": [
+        -2.0,
+        83,
+        61.0
+      ],
+      "outward_normal": [
+        0,
+        0,
+        1
+      ],
+      "blocks": [
+        {
+          "pos": [
+            -3,
+            84,
+            59
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            -3,
+            85,
+            59
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            -2,
+            84,
+            59
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            -2,
+            85,
+            59
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            -1,
+            84,
+            59
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            -1,
+            85,
+            59
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        }
+      ]
+    },
+    {
+      "id": "W11",
+      "area": "Hotel",
+      "plank_count": 6,
+      "box_min": [
+        -1,
+        77,
+        -16
+      ],
+      "box_max": [
+        1,
+        78,
+        -16
+      ],
+      "inside_target": [
+        0.5,
+        75,
+        -13.5
+      ],
+      "outside_spawn": [
+        0.0,
+        76,
+        -18.0
+      ],
+      "outward_normal": [
+        0,
+        0,
+        -1
+      ],
+      "blocks": [
+        {
+          "pos": [
+            -1,
+            77,
+            -16
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            -1,
+            78,
+            -16
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            0,
+            77,
+            -16
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            0,
+            78,
+            -16
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            1,
+            77,
+            -16
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            1,
+            78,
+            -16
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        }
+      ]
+    },
+    {
+      "id": "W12",
+      "area": "Apartments",
+      "plank_count": 6,
+      "box_min": [
+        1,
+        77,
+        59
+      ],
+      "box_max": [
+        3,
+        78,
+        59
+      ],
+      "inside_target": [
+        2.5,
+        75,
+        58.5
+      ],
+      "outside_spawn": [
+        2.0,
+        76,
+        61.0
+      ],
+      "outward_normal": [
+        0,
+        0,
+        1
+      ],
+      "blocks": [
+        {
+          "pos": [
+            1,
+            77,
+            59
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            1,
+            78,
+            59
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            2,
+            77,
+            59
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            2,
+            78,
+            59
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            3,
+            77,
+            59
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            3,
+            78,
+            59
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        }
+      ]
+    },
+    {
+      "id": "W13",
+      "area": "Power Station",
+      "plank_count": 6,
+      "box_min": [
+        1,
+        84,
+        36
+      ],
+      "box_max": [
+        3,
+        85,
+        36
+      ],
+      "inside_target": [
+        2.5,
+        82,
+        38.5
+      ],
+      "outside_spawn": [
+        2.0,
+        83,
+        34.0
+      ],
+      "outward_normal": [
+        0,
+        0,
+        -1
+      ],
+      "blocks": [
+        {
+          "pos": [
+            1,
+            84,
+            36
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            1,
+            85,
+            36
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            2,
+            84,
+            36
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            2,
+            85,
+            36
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            3,
+            84,
+            36
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            3,
+            85,
+            36
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        }
+      ]
+    },
+    {
+      "id": "W14",
+      "area": "Garden",
+      "plank_count": 6,
+      "box_min": [
+        4,
+        69,
+        -14
+      ],
+      "box_max": [
+        4,
+        70,
+        -12
+      ],
+      "inside_target": [
+        6.5,
+        67,
+        -11.5
+      ],
+      "outside_spawn": [
+        2.0,
+        68,
+        -13.0
+      ],
+      "outward_normal": [
+        -1,
+        0,
+        0
+      ],
+      "blocks": [
+        {
+          "pos": [
+            4,
+            69,
+            -14
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            4,
+            69,
+            -13
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            4,
+            69,
+            -12
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            4,
+            70,
+            -14
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            4,
+            70,
+            -13
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            4,
+            70,
+            -12
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        }
+      ]
+    },
+    {
+      "id": "W15",
+      "area": "Alley",
+      "plank_count": 6,
+      "box_min": [
+        10,
+        70,
+        26
+      ],
+      "box_max": [
+        10,
+        71,
+        28
+      ],
+      "inside_target": [
+        12.5,
+        68,
+        28.5
+      ],
+      "outside_spawn": [
+        8.0,
+        69,
+        27.0
+      ],
+      "outward_normal": [
+        -1,
+        0,
+        0
+      ],
+      "blocks": [
+        {
+          "pos": [
+            10,
+            70,
+            26
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            10,
+            70,
+            27
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            10,
+            70,
+            28
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            10,
+            71,
+            26
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            10,
+            71,
+            27
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            10,
+            71,
+            28
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        }
+      ]
+    },
+    {
+      "id": "W16",
+      "area": "Alley",
+      "plank_count": 6,
+      "box_min": [
+        10,
+        70,
+        38
+      ],
+      "box_max": [
+        10,
+        71,
+        40
+      ],
+      "inside_target": [
+        12.5,
+        68,
+        40.5
+      ],
+      "outside_spawn": [
+        8.0,
+        69,
+        39.0
+      ],
+      "outward_normal": [
+        -1,
+        0,
+        0
+      ],
+      "blocks": [
+        {
+          "pos": [
+            10,
+            70,
+            38
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            10,
+            70,
+            39
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            10,
+            70,
+            40
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            10,
+            71,
+            38
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            10,
+            71,
+            39
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            10,
+            71,
+            40
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        }
+      ]
+    },
+    {
+      "id": "W17",
+      "area": "Apartments",
+      "plank_count": 6,
+      "box_min": [
+        14,
+        77,
+        5
+      ],
+      "box_max": [
+        14,
+        78,
+        7
+      ],
+      "inside_target": [
+        14.5,
+        75,
+        6.5
+      ],
+      "outside_spawn": [
+        16.0,
+        76,
+        6.0
+      ],
+      "outward_normal": [
+        1,
+        0,
+        0
+      ],
+      "blocks": [
+        {
+          "pos": [
+            14,
+            77,
+            5
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            14,
+            77,
+            6
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            14,
+            77,
+            7
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            14,
+            78,
+            5
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            14,
+            78,
+            6
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            14,
+            78,
+            7
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        }
+      ]
+    },
+    {
+      "id": "W18",
+      "area": "Gallery",
+      "plank_count": 6,
+      "box_min": [
+        19,
+        77,
+        63
+      ],
+      "box_max": [
+        21,
+        78,
+        63
+      ],
+      "inside_target": [
+        20.5,
+        75,
+        62.5
+      ],
+      "outside_spawn": [
+        20.0,
+        76,
+        65.0
+      ],
+      "outward_normal": [
+        0,
+        0,
+        1
+      ],
+      "blocks": [
+        {
+          "pos": [
+            19,
+            77,
+            63
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            19,
+            78,
+            63
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            20,
+            77,
+            63
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            20,
+            78,
+            63
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            21,
+            77,
+            63
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            21,
+            78,
+            63
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        }
+      ]
+    },
+    {
+      "id": "W19",
+      "area": "Hotel",
+      "plank_count": 6,
+      "box_min": [
+        20,
+        77,
+        -2
+      ],
+      "box_max": [
+        20,
+        78,
+        0
+      ],
+      "inside_target": [
+        20.5,
+        75,
+        0.5
+      ],
+      "outside_spawn": [
+        22.0,
+        76,
+        -1.0
+      ],
+      "outward_normal": [
+        1,
+        0,
+        0
+      ],
+      "blocks": [
+        {
+          "pos": [
+            20,
+            77,
+            -2
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            20,
+            77,
+            -1
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            20,
+            77,
+            0
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            20,
+            78,
+            -2
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            20,
+            78,
+            -1
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            20,
+            78,
+            0
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        }
+      ]
+    },
+    {
+      "id": "W20",
+      "area": "Hotel",
+      "plank_count": 6,
+      "box_min": [
+        22,
+        70,
+        -2
+      ],
+      "box_max": [
+        22,
+        71,
+        0
+      ],
+      "inside_target": [
+        22.5,
+        68,
+        0.5
+      ],
+      "outside_spawn": [
+        24.0,
+        69,
+        -1.0
+      ],
+      "outward_normal": [
+        1,
+        0,
+        0
+      ],
+      "blocks": [
+        {
+          "pos": [
+            22,
+            70,
+            -2
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            22,
+            70,
+            -1
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            22,
+            70,
+            0
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            22,
+            71,
+            -2
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            22,
+            71,
+            -1
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            22,
+            71,
+            0
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        }
+      ]
+    },
+    {
+      "id": "W21",
+      "area": "Hotel",
+      "plank_count": 6,
+      "box_min": [
+        25,
+        70,
+        9
+      ],
+      "box_max": [
+        25,
+        71,
+        11
+      ],
+      "inside_target": [
+        24.5,
+        68,
+        10.5
+      ],
+      "outside_spawn": [
+        27.0,
+        69,
+        10.0
+      ],
+      "outward_normal": [
+        1,
+        0,
+        0
+      ],
+      "blocks": [
+        {
+          "pos": [
+            25,
+            70,
+            9
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            25,
+            70,
+            10
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            25,
+            70,
+            11
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            25,
+            71,
+            9
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            25,
+            71,
+            10
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            25,
+            71,
+            11
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        }
+      ]
+    },
+    {
+      "id": "W22",
+      "area": "Gallery",
+      "plank_count": 6,
+      "box_min": [
+        25,
+        77,
+        70
+      ],
+      "box_max": [
+        25,
+        78,
+        72
+      ],
+      "inside_target": [
+        26.5,
+        75,
+        72.5
+      ],
+      "outside_spawn": [
+        23.0,
+        76,
+        71.0
+      ],
+      "outward_normal": [
+        -1,
+        0,
+        0
+      ],
+      "blocks": [
+        {
+          "pos": [
+            25,
+            77,
+            70
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            25,
+            77,
+            71
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            25,
+            77,
+            72
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            25,
+            78,
+            70
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            25,
+            78,
+            71
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            25,
+            78,
+            72
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        }
+      ]
+    },
+    {
+      "id": "W23",
+      "area": "Garden",
+      "plank_count": 6,
+      "box_min": [
+        26,
+        69,
+        -29
+      ],
+      "box_max": [
+        28,
+        70,
+        -29
+      ],
+      "inside_target": [
+        28.5,
+        67,
+        -27.5
+      ],
+      "outside_spawn": [
+        27.0,
+        68,
+        -31.0
+      ],
+      "outward_normal": [
+        0,
+        0,
+        -1
+      ],
+      "blocks": [
+        {
+          "pos": [
+            26,
+            69,
+            -29
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            26,
+            70,
+            -29
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            27,
+            69,
+            -29
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            27,
+            70,
+            -29
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            28,
+            69,
+            -29
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            28,
+            70,
+            -29
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        }
+      ]
+    },
+    {
+      "id": "W24",
+      "area": "Gallery",
+      "plank_count": 6,
+      "box_min": [
+        27,
+        77,
+        49
+      ],
+      "box_max": [
+        27,
+        78,
+        51
+      ],
+      "inside_target": [
+        26.5,
+        75,
+        50.5
+      ],
+      "outside_spawn": [
+        29.0,
+        76,
+        50.0
+      ],
+      "outward_normal": [
+        1,
+        0,
+        0
+      ],
+      "blocks": [
+        {
+          "pos": [
+            27,
+            77,
+            49
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            27,
+            77,
+            50
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            27,
+            77,
+            51
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            27,
+            78,
+            49
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            27,
+            78,
+            50
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            27,
+            78,
+            51
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        }
+      ]
+    },
+    {
+      "id": "W25",
+      "area": "Garden",
+      "plank_count": 6,
+      "box_min": [
+        30,
+        69,
+        -14
+      ],
+      "box_max": [
+        30,
+        70,
+        -12
+      ],
+      "inside_target": [
+        30.5,
+        67,
+        -11.5
+      ],
+      "outside_spawn": [
+        32.0,
+        68,
+        -13.0
+      ],
+      "outward_normal": [
+        1,
+        0,
+        0
+      ],
+      "blocks": [
+        {
+          "pos": [
+            30,
+            69,
+            -14
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            30,
+            69,
+            -13
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            30,
+            69,
+            -12
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            30,
+            70,
+            -14
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            30,
+            70,
+            -13
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            30,
+            70,
+            -12
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        }
+      ]
+    },
+    {
+      "id": "W26",
+      "area": "Alley",
+      "plank_count": 6,
+      "box_min": [
+        35,
+        71,
+        14
+      ],
+      "box_max": [
+        37,
+        72,
+        14
+      ],
+      "inside_target": [
+        36.5,
+        69,
+        16.5
+      ],
+      "outside_spawn": [
+        36.0,
+        70,
+        12.0
+      ],
+      "outward_normal": [
+        0,
+        0,
+        -1
+      ],
+      "blocks": [
+        {
+          "pos": [
+            35,
+            71,
+            14
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            35,
+            72,
+            14
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            36,
+            71,
+            14
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            36,
+            72,
+            14
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            37,
+            71,
+            14
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            37,
+            72,
+            14
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        }
+      ]
+    },
+    {
+      "id": "W27",
+      "area": "Alley",
+      "plank_count": 6,
+      "box_min": [
+        37,
+        71,
+        24
+      ],
+      "box_max": [
+        37,
+        72,
+        26
+      ],
+      "inside_target": [
+        36.5,
+        69,
+        26.5
+      ],
+      "outside_spawn": [
+        39.0,
+        70,
+        25.0
+      ],
+      "outward_normal": [
+        1,
+        0,
+        0
+      ],
+      "blocks": [
+        {
+          "pos": [
+            37,
+            71,
+            24
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            37,
+            71,
+            25
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            37,
+            71,
+            26
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            37,
+            72,
+            24
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            37,
+            72,
+            25
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            37,
+            72,
+            26
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        }
+      ]
+    },
+    {
+      "id": "W28",
+      "area": "Office",
+      "plank_count": 6,
+      "box_min": [
+        39,
+        77,
+        34
+      ],
+      "box_max": [
+        41,
+        78,
+        34
+      ],
+      "inside_target": [
+        40.5,
+        75,
+        36.5
+      ],
+      "outside_spawn": [
+        40.0,
+        76,
+        32.0
+      ],
+      "outward_normal": [
+        0,
+        0,
+        -1
+      ],
+      "blocks": [
+        {
+          "pos": [
+            39,
+            77,
+            34
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            39,
+            78,
+            34
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            40,
+            77,
+            34
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            40,
+            78,
+            34
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            41,
+            77,
+            34
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            41,
+            78,
+            34
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        }
+      ]
+    },
+    {
+      "id": "W29",
+      "area": "Office",
+      "plank_count": 6,
+      "box_min": [
+        46,
+        77,
+        34
+      ],
+      "box_max": [
+        48,
+        78,
+        34
+      ],
+      "inside_target": [
+        48.5,
+        75,
+        36.5
+      ],
+      "outside_spawn": [
+        47.0,
+        76,
+        32.0
+      ],
+      "outward_normal": [
+        0,
+        0,
+        -1
+      ],
+      "blocks": [
+        {
+          "pos": [
+            46,
+            77,
+            34
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            46,
+            78,
+            34
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            47,
+            77,
+            34
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            47,
+            78,
+            34
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            48,
+            77,
+            34
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            48,
+            78,
+            34
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        }
+      ]
+    },
+    {
+      "id": "W30",
+      "area": "Office",
+      "plank_count": 6,
+      "box_min": [
+        51,
+        77,
+        58
+      ],
+      "box_max": [
+        53,
+        78,
+        58
+      ],
+      "inside_target": [
+        52.5,
+        75,
+        58.5
+      ],
+      "outside_spawn": [
+        52.0,
+        76,
+        60.0
+      ],
+      "outward_normal": [
+        0,
+        0,
+        1
+      ],
+      "blocks": [
+        {
+          "pos": [
+            51,
+            77,
+            58
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            51,
+            78,
+            58
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            52,
+            77,
+            58
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            52,
+            78,
+            58
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        },
+        {
+          "pos": [
+            53,
+            77,
+            58
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": false
+        },
+        {
+          "pos": [
+            53,
+            78,
+            58
+          ],
+          "block_id": 126,
+          "data": 0,
+          "is_top_row": true
+        }
+      ]
+    }
+  ],
+  "weapon_wall_buys": [
+    {
+      "id": "wall_shotgun",
+      "weapon": "Shotgun",
+      "area": "Office",
+      "cost": 500,
+      "ammo_refill_cost": 400,
+      "hologram_pos": [
+        56.5,
+        74.0,
+        41.5
+      ],
+      "lines_raw": [
+        "§aShotgun",
+        "§6500 Gold"
+      ],
+      "item_id": 292
+    },
+    {
+      "id": "wall_rifle",
+      "weapon": "Rifle",
+      "area": "Hotel",
+      "cost": 500,
+      "ammo_refill_cost": 400,
+      "hologram_pos": [
+        -10.5,
+        66.0,
+        30.5
+      ],
+      "lines_raw": [
+        "§aRifle",
+        "§6500 Gold"
+      ],
+      "ammo_lines_raw": [
+        "§aRifle Ammo",
+        "§6400 Gold"
+      ],
+      "item_id": 291
+    },
+    {
+      "id": "wall_sniper",
+      "weapon": "Sniper",
+      "area": "Apartments",
+      "cost": 700,
+      "ammo_refill_cost": 400,
+      "hologram_pos": [
+        1.5,
+        74.0,
+        24.5
+      ],
+      "lines_raw": [
+        "§aSniper",
+        "§6700 Gold"
+      ],
+      "ammo_lines_raw": [
+        "§aSniper Ammo",
+        "§6400 Gold"
+      ],
+      "item_id": 269
+    },
+    {
+      "id": "wall_rocket_launcher",
+      "weapon": "Rocket Launcher",
+      "area": "Power Station",
+      "cost": 900,
+      "ammo_refill_cost": 450,
+      "hologram_pos": [
+        3.5,
+        81.0,
+        58.5
+      ],
+      "lines_raw": [
+        "§aRocket Launcher",
+        "§6900 Gold"
+      ],
+      "item_id": 284,
+      "note": "Ammo refill cost 450g is wiki-derived; Rocket Launcher was not purchased in the replay."
+    }
+  ],
+  "armor_shops": [
+    {
+      "id": "armor_leather_lower",
+      "name": "Leather Leggings & Boots",
+      "area": "Office",
+      "cost": 75,
+      "hologram_pos": [
+        45.5,
+        74.0,
+        46.5
+      ],
+      "display_stand_pos": [
+        45.5,
+        76.5,
+        46.5
+      ],
+      "display_stand_yaw": -64,
+      "lines_raw": [
+        "§aLeather Leggings & Boots",
+        "§675 Gold"
+      ],
+      "items": [
+        300,
+        301
+      ]
+    },
+    {
+      "id": "armor_leather_upper",
+      "name": "Leather Helmet & Chestplate",
+      "area": "Hotel",
+      "cost": 50,
+      "hologram_pos": [
+        -2.5,
+        74.0,
+        -1.5
+      ],
+      "display_stand_pos": [
+        -2.5,
+        76.5,
+        -1.5
+      ],
+      "display_stand_yaw": -64,
+      "lines_raw": [
+        "§aLeather Helmet & Chestplate",
+        "§650 Gold"
+      ],
+      "items": [
+        298,
+        299
+      ]
+    },
+    {
+      "id": "armor_gold_upper",
+      "name": "Gold Helmet & Chestplate",
+      "area": "Gallery",
+      "cost": 500,
+      "hologram_pos": [
+        36.5,
+        74.0,
+        73.5
+      ],
+      "display_stand_pos": [
+        36.5,
+        76.5,
+        73.5
+      ],
+      "display_stand_yaw": -128,
+      "lines_raw": [
+        "§aGold Helmet & Chestplate",
+        "§6500 Gold"
+      ],
+      "items": [
+        314,
+        315
+      ],
+      "note": "Gold Helmet & Chestplate hologram only observed after Iron armor unlocked; 500g cost is wiki-derived."
+    },
+    {
+      "id": "armor_iron_lower",
+      "name": "Iron Leggings & Boots",
+      "area": "Power Station",
+      "cost": 700,
+      "hologram_pos": [
+        -4.5,
+        74.0,
+        58.5
+      ],
+      "display_stand_pos": [
+        -4.5,
+        76.5,
+        58.5
+      ],
+      "display_stand_yaw": -128,
+      "lines_raw": [
+        "§aIron Leggings & Boots",
+        "§6700 Gold"
+      ],
+      "items": [
+        308,
+        309
+      ]
+    },
+    {
+      "id": "armor_iron_upper",
+      "name": "Iron Helmet & Chestplate",
+      "area": "Roof Top",
+      "cost": 800,
+      "hologram_pos": [
+        -44.5,
+        81.0,
+        44.5
+      ],
+      "display_stand_pos": [
+        -44.5,
+        83.5,
+        44.5
+      ],
+      "display_stand_yaw": -64,
+      "lines_raw": [
+        "§aIron Helmet & Chestplate",
+        "§6800 Gold"
+      ],
+      "items": [
+        306,
+        307
+      ]
+    }
+  ],
+  "perk_machines": [
+    {
+      "id": "perk_fast_revive",
+      "name": "Fast Revive",
+      "area": "Alley",
+      "cost": 500,
+      "requires_power": true,
+      "hologram_pos": [
+        10.5,
+        68.75,
+        33.0
+      ],
+      "button_pos": [
+        11,
+        68,
+        33
+      ],
+      "item_id": 357,
+      "lines_raw": [
+        "§9§lFast Revive",
+        "§6500 Gold"
+      ],
+      "unpowered_line_raw": "§7§oRequires Power!"
+    },
+    {
+      "id": "perk_extra_weapon",
+      "name": "Extra Weapon",
+      "area": "Office",
+      "cost": 1500,
+      "requires_power": true,
+      "hologram_pos": [
+        41.5,
+        75.75,
+        46.0
+      ],
+      "item_id": 265,
+      "lines_raw": [
+        "§9§lExtra Weapon",
+        "§61,500 Gold"
+      ],
+      "unpowered_line_raw": "§7§oRequires Power!"
+    },
+    {
+      "id": "perk_speed",
+      "name": "Speed",
+      "area": "Gallery",
+      "cost": 500,
+      "requires_power": true,
+      "hologram_pos": [
+        15.5,
+        75.75,
+        48.0
+      ],
+      "item_id": 353,
+      "lines_raw": [
+        "§9§lSpeed",
+        "§6500 Gold"
+      ],
+      "unpowered_line_raw": "§7§oRequires Power!"
+    },
+    {
+      "id": "perk_quick_fire",
+      "name": "Quick Fire",
+      "area": "Apartments",
+      "cost": 1000,
+      "requires_power": true,
+      "hologram_pos": [
+        -3.5,
+        76.75,
+        35.0
+      ],
+      "button_pos": [
+        -4,
+        77,
+        35
+      ],
+      "item_id": 331,
+      "lines_raw": [
+        "§9§lQuick Fire",
+        "§61,000 Gold"
+      ],
+      "unpowered_line_raw": "§7§oRequires Power!"
+    },
+    {
+      "id": "perk_flame_bullets",
+      "name": "Flame Bullets",
+      "area": "Hotel",
+      "cost": 750,
+      "requires_power": true,
+      "hologram_pos": [
+        9.5,
+        68.75,
+        5.5
+      ],
+      "button_pos": [
+        9,
+        69,
+        5
+      ],
+      "item_id": 377,
+      "lines_raw": [
+        "§9§lFlame Bullets",
+        "§6750 Gold"
+      ],
+      "unpowered_line_raw": "§7§oRequires Power!"
+    },
+    {
+      "id": "perk_frozen_bullets",
+      "name": "Frozen Bullets",
+      "area": "Garden",
+      "cost": 1000,
+      "requires_power": true,
+      "hologram_pos": [
+        16.5,
+        75.75,
+        -11.5
+      ],
+      "item_id": 332,
+      "lines_raw": [
+        "§9§lFrozen Bullets",
+        "§61,000 Gold"
+      ],
+      "unpowered_line_raw": "§7§oRequires Power!"
+    },
+    {
+      "id": "perk_extra_health",
+      "name": "Extra Health",
+      "area": "Roof Top",
+      "cost": 1000,
+      "requires_power": true,
+      "hologram_pos": [
+        -15.5,
+        82.75,
+        45.5
+      ],
+      "button_pos": [
+        -16,
+        83,
+        45
+      ],
+      "item_id": 371,
+      "lines_raw": [
+        "§9§lExtra Health",
+        "§61,000 Gold"
+      ],
+      "unpowered_line_raw": "§7§oRequires Power!"
+    }
+  ],
+  "machines": {
+    "power_switch": {
+      "name": "Power Switch",
+      "area": "Power Station",
+      "cost": 1000,
+      "hologram_pos": [
+        6.5,
+        82.75,
+        43.5
+      ],
+      "lever_pos": [
+        6,
+        83,
+        43
+      ],
+      "lever_off_state": "69:2",
+      "lever_on_state": "69:10",
+      "lines_raw": [
+        "§6§lPower Switch",
+        "§61,000 Gold"
+      ],
+      "active_line_raw": "§aACTIVE"
+    },
+    "ultimate_machine": {
+      "name": "Ultimate Machine",
+      "area": "Garden",
+      "cost": 1500,
+      "requires_power": true,
+      "hologram_pos": [
+        17.5,
+        68.25,
+        -31.5
+      ],
+      "lines_raw": [
+        "§a§lUltimate Machine",
+        "§61,500 Gold"
+      ]
+    },
+    "team_machine": {
+      "name": "Team Machine",
+      "area": "Roof Top",
+      "requires_power": true,
+      "hologram_pos": [
+        -39.5,
+        82.75,
+        51.5
+      ],
+      "button_pos": [
+        -40,
+        83,
+        51
+      ],
+      "lines_raw": [
+        "§a§lTeam Machine",
+        "§eRIGHT-CLICK TO OPEN!"
+      ],
+      "gui_title": "Team Machine",
+      "gui_slots": 27,
+      "items": [
+        {
+          "slot": 11,
+          "id": 262,
+          "name": "Ammo Supply",
+          "cost": 1000
+        },
+        {
+          "slot": 13,
+          "id": 322,
+          "name": "Full Revive",
+          "cost": 2000
+        },
+        {
+          "slot": 15,
+          "id": 122,
+          "name": "Dragon's Wrath",
+          "cost": 3000
+        },
+        {
+          "slot": 22,
+          "id": 166,
+          "name": "Close"
+        }
+      ]
+    }
+  },
+  "lucky_chests": {
+    "cost": 1000,
+    "claim_timeout_seconds": 10,
+    "hologram_lines_raw": [
+      "§5Lucky Chest",
+      "§e§l1,000 Gold"
+    ],
+    "rolling_line_template": "§e§l<Player> is rolling...",
+    "claim_line_raw": "§eRIGHT-CLICK TO CLAIM",
+    "locations": [
+      {
+        "id": "lucky_chest_alley",
+        "area": "Alley",
+        "chest_blocks": [
+          [
+            16,
+            68,
+            17
+          ],
+          [
+            17,
+            68,
+            17
+          ]
+        ],
+        "chest_data": 3,
+        "hologram_pos": [
+          17.0,
+          68.5,
+          17.5
+        ],
+        "beacon_pos": [
+          16,
+          99,
+          17
+        ],
+        "stained_glass_pos": [
+          16,
+          100,
+          17
+        ],
+        "stained_glass_data": 10
+      },
+      {
+        "id": "lucky_chest_hotel",
+        "area": "Hotel",
+        "chest_blocks": [
+          [
+            -9,
+            67,
+            23
+          ],
+          [
+            -9,
+            67,
+            24
+          ]
+        ],
+        "chest_data": 5,
+        "hologram_pos": [
+          -8.5,
+          67.5,
+          24.0
+        ],
+        "beacon_pos": [
+          -9,
+          88,
+          24
+        ],
+        "stained_glass_pos": [
+          -9,
+          89,
+          24
+        ],
+        "stained_glass_data": 10
+      },
+      {
+        "id": "lucky_chest_apartments",
+        "area": "Apartments",
+        "chest_blocks": [
+          [
+            -8,
+            75,
+            48
+          ],
+          [
+            -8,
+            75,
+            49
+          ]
+        ],
+        "chest_data": 5,
+        "hologram_pos": [
+          -7.5,
+          75.5,
+          49.0
+        ],
+        "beacon_pos": [
+          -8,
+          94,
+          49
+        ],
+        "stained_glass_pos": [
+          -8,
+          95,
+          49
+        ],
+        "stained_glass_data": 10
+      },
+      {
+        "id": "lucky_chest_power_station",
+        "area": "Power Station",
+        "chest_blocks": [
+          [
+            5,
+            82,
+            49
+          ],
+          [
+            5,
+            82,
+            50
+          ]
+        ],
+        "chest_data": 4,
+        "hologram_pos": [
+          5.5,
+          82.5,
+          50.0
+        ],
+        "beacon_pos": [
+          5,
+          94,
+          49
+        ],
+        "stained_glass_pos": [
+          5,
+          95,
+          49
+        ],
+        "stained_glass_data": 10
+      },
+      {
+        "id": "lucky_chest_office",
+        "area": "Office",
+        "chest_blocks": [
+          [
+            33,
+            75,
+            53
+          ],
+          [
+            33,
+            75,
+            54
+          ]
+        ],
+        "chest_data": 5,
+        "hologram_pos": [
+          33.5,
+          75.5,
+          54.0
+        ],
+        "beacon_pos": [
+          33,
+          121,
+          54
+        ],
+        "stained_glass_pos": [
+          33,
+          122,
+          54
+        ],
+        "stained_glass_data": 10
+      },
+      {
+        "id": "lucky_chest_gallery",
+        "area": "Gallery",
+        "chest_blocks": [
+          [
+            39,
+            75,
+            65
+          ],
+          [
+            39,
+            75,
+            66
+          ]
+        ],
+        "chest_data": 5,
+        "hologram_pos": [
+          39.5,
+          75.5,
+          66.0
+        ],
+        "beacon_pos": [
+          39,
+          83,
+          65
+        ],
+        "stained_glass_pos": [
+          39,
+          84,
+          65
+        ],
+        "stained_glass_data": 10
+      }
+    ]
+  },
+  "signs": [
+    {
+      "pos": [
+        25,
+        70,
+        35
+      ],
+      "lines_raw": [
+        "",
+        "Armoured",
+        "Transport",
+        ""
+      ],
+      "lines_plain": [
+        "",
+        "Armoured",
+        "Transport",
+        ""
+      ],
+      "match": "match3_normal_r25"
+    },
+    {
+      "pos": [
+        43,
+        83,
+        2
+      ],
+      "lines_raw": [
+        "====",
+        "Extra-Health",
+        "PERK",
+        "===="
+      ],
+      "lines_plain": [
+        "====",
+        "Extra-Health",
+        "PERK",
+        "===="
+      ],
+      "match": "match3_normal_r25"
+    },
+    {
+      "pos": [
+        45,
+        81,
+        2
+      ],
+      "lines_raw": [
+        "ExtraHealth",
+        "PERK",
+        "",
+        ""
+      ],
+      "lines_plain": [
+        "ExtraHealth",
+        "PERK",
+        "",
+        ""
+      ],
+      "match": "match3_normal_r25"
+    },
+    {
+      "pos": [
+        25,
+        76,
+        56
+      ],
+      "lines_raw": [
+        "",
+        "\"Anger\"",
+        "",
+        ""
+      ],
+      "lines_plain": [
+        "",
+        "\"Anger\"",
+        "",
+        ""
+      ],
+      "match": "match3_normal_r25"
+    },
+    {
+      "pos": [
+        24,
+        76,
+        49
+      ],
+      "lines_raw": [
+        "",
+        "\"Stripe\"",
+        "",
+        ""
+      ],
+      "lines_plain": [
+        "",
+        "\"Stripe\"",
+        "",
+        ""
+      ],
+      "match": "match3_normal_r25"
+    },
+    {
+      "pos": [
+        31,
+        76,
+        59
+      ],
+      "lines_raw": [
+        "",
+        "\"Dark",
+        "surroundings\"",
+        ""
+      ],
+      "lines_plain": [
+        "",
+        "\"Dark",
+        "surroundings\"",
+        ""
+      ],
+      "match": "match3_normal_r25"
+    },
+    {
+      "pos": [
+        1,
+        77,
+        48
+      ],
+      "lines_raw": [
+        "\"Frostbite\"",
+        "provided by the",
+        "National Art",
+        "Gallery"
+      ],
+      "lines_plain": [
+        "\"Frostbite\"",
+        "provided by the",
+        "National Art",
+        "Gallery"
+      ],
+      "match": "match3_normal_r25"
+    },
+    {
+      "pos": [
+        15,
+        76,
+        58
+      ],
+      "lines_raw": [
+        "",
+        "\"Divide\"",
+        "",
+        ""
+      ],
+      "lines_plain": [
+        "",
+        "\"Divide\"",
+        "",
+        ""
+      ],
+      "match": "match3_normal_r25"
+    },
+    {
+      "pos": [
+        -3,
+        77,
+        53
+      ],
+      "lines_raw": [
+        "\"Dawn\"",
+        "provided by the",
+        "National Art",
+        "Gallery"
+      ],
+      "lines_plain": [
+        "\"Dawn\"",
+        "provided by the",
+        "National Art",
+        "Gallery"
+      ],
+      "match": "match3_normal_r25"
+    },
+    {
+      "pos": [
+        45,
+        81,
+        -13
+      ],
+      "lines_raw": [
+        "FlameBullets",
+        "PERK",
+        "",
+        ""
+      ],
+      "lines_plain": [
+        "FlameBullets",
+        "PERK",
+        "",
+        ""
+      ],
+      "match": "match3_normal_r25"
+    },
+    {
+      "pos": [
+        43,
+        83,
+        -3
+      ],
+      "lines_raw": [
+        "====",
+        "Extra-Weapon",
+        "PERK",
+        "===="
+      ],
+      "lines_plain": [
+        "====",
+        "Extra-Weapon",
+        "PERK",
+        "===="
+      ],
+      "match": "match3_normal_r25"
+    },
+    {
+      "pos": [
+        43,
+        82,
+        -8
+      ],
+      "lines_raw": [
+        "====",
+        "Fast-Revive",
+        "PERK",
+        "===="
+      ],
+      "lines_plain": [
+        "====",
+        "Fast-Revive",
+        "PERK",
+        "===="
+      ],
+      "match": "match3_normal_r25"
+    },
+    {
+      "pos": [
+        45,
+        81,
+        -8
+      ],
+      "lines_raw": [
+        "FastRevive",
+        "PERK",
+        "",
+        ""
+      ],
+      "lines_plain": [
+        "FastRevive",
+        "PERK",
+        "",
+        ""
+      ],
+      "match": "match3_normal_r25"
+    },
+    {
+      "pos": [
+        45,
+        81,
+        -3
+      ],
+      "lines_raw": [
+        "ExtraWeapon",
+        "PERK",
+        "",
+        ""
+      ],
+      "lines_plain": [
+        "ExtraWeapon",
+        "PERK",
+        "",
+        ""
+      ],
+      "match": "match3_normal_r25"
+    },
+    {
+      "pos": [
+        43,
+        83,
+        -13
+      ],
+      "lines_raw": [
+        "====",
+        "Flame-Bullets",
+        "PERK",
+        "===="
+      ],
+      "lines_plain": [
+        "====",
+        "Flame-Bullets",
+        "PERK",
+        "===="
+      ],
+      "match": "match3_normal_r25"
+    },
+    {
+      "pos": [
+        50,
+        81,
+        -3
+      ],
+      "lines_raw": [
+        "Pack-a-Punch",
+        "machine",
+        "\"Ultimate",
+        "Weapon\""
+      ],
+      "lines_plain": [
+        "Pack-a-Punch",
+        "machine",
+        "\"Ultimate",
+        "Weapon\""
+      ],
+      "match": "match3_normal_r25"
+    },
+    {
+      "pos": [
+        48,
+        83,
+        -8
+      ],
+      "lines_raw": [
+        "====",
+        "Power",
+        "Switch",
+        "===="
+      ],
+      "lines_plain": [
+        "====",
+        "Power",
+        "Switch",
+        "===="
+      ],
+      "match": "match3_normal_r25"
+    },
+    {
+      "pos": [
+        48,
+        83,
+        -3
+      ],
+      "lines_raw": [
+        "====",
+        "ULTIMATE WEAPON",
+        "MACHINE",
+        "===="
+      ],
+      "lines_plain": [
+        "====",
+        "ULTIMATE WEAPON",
+        "MACHINE",
+        "===="
+      ],
+      "match": "match3_normal_r25"
+    },
+    {
+      "pos": [
+        50,
+        81,
+        -8
+      ],
+      "lines_raw": [
+        "Power",
+        "Switch",
+        "",
+        ""
+      ],
+      "lines_plain": [
+        "Power",
+        "Switch",
+        "",
+        ""
+      ],
+      "match": "match3_normal_r25"
+    },
+    {
+      "pos": [
+        50,
+        81,
+        -13
+      ],
+      "lines_raw": [
+        "",
+        "Random",
+        "Box",
+        ""
+      ],
+      "lines_plain": [
+        "",
+        "Random",
+        "Box",
+        ""
+      ],
+      "match": "match3_normal_r25"
+    },
+    {
+      "pos": [
+        48,
+        83,
+        2
+      ],
+      "lines_raw": [
+        "====",
+        "Speed",
+        "PERK",
+        "===="
+      ],
+      "lines_plain": [
+        "====",
+        "Speed",
+        "PERK",
+        "===="
+      ],
+      "match": "match3_normal_r25"
+    },
+    {
+      "pos": [
+        50,
+        81,
+        2
+      ],
+      "lines_raw": [
+        "Speed",
+        "PERK",
+        "",
+        ""
+      ],
+      "lines_plain": [
+        "Speed",
+        "PERK",
+        "",
+        ""
+      ],
+      "match": "match3_normal_r25"
+    },
+    {
+      "pos": [
+        39,
+        76,
+        70
+      ],
+      "lines_raw": [
+        "",
+        "\"Rocky\"",
+        "",
+        ""
+      ],
+      "lines_plain": [
+        "",
+        "\"Rocky\"",
+        "",
+        ""
+      ],
+      "match": "match3_normal_r25"
+    },
+    {
+      "pos": [
+        31,
+        75,
+        66
+      ],
+      "lines_raw": [
+        "",
+        "\"Soulmates\"",
+        "",
+        ""
+      ],
+      "lines_plain": [
+        "",
+        "\"Soulmates\"",
+        "",
+        ""
+      ],
+      "match": "match3_normal_r25"
+    },
+    {
+      "pos": [
+        29,
+        76,
+        73
+      ],
+      "lines_raw": [
+        "",
+        "\"Brown\"",
+        "",
+        ""
+      ],
+      "lines_plain": [
+        "",
+        "\"Brown\"",
+        "",
+        ""
+      ],
+      "match": "match3_normal_r25"
+    },
+    {
+      "pos": [
+        25,
+        76,
+        64
+      ],
+      "lines_raw": [
+        "",
+        "\"Distance\"",
+        "",
+        ""
+      ],
+      "lines_plain": [
+        "",
+        "\"Distance\"",
+        "",
+        ""
+      ],
+      "match": "match3_normal_r25"
+    },
+    {
+      "pos": [
+        43,
+        83,
+        -18
+      ],
+      "lines_raw": [
+        "====",
+        "Frozen-Bullets",
+        "PERK",
+        "===="
+      ],
+      "lines_plain": [
+        "====",
+        "Frozen-Bullets",
+        "PERK",
+        "===="
+      ],
+      "match": "match3_normal_r25"
+    },
+    {
+      "pos": [
+        43,
+        83,
+        -23
+      ],
+      "lines_raw": [
+        "====",
+        "Quick-Fire",
+        "PERK",
+        "===="
+      ],
+      "lines_plain": [
+        "====",
+        "Quick-Fire",
+        "PERK",
+        "===="
+      ],
+      "match": "match3_normal_r25"
+    },
+    {
+      "pos": [
+        45,
+        81,
+        -23
+      ],
+      "lines_raw": [
+        "QuickFire",
+        "PERK",
+        "",
+        ""
+      ],
+      "lines_plain": [
+        "QuickFire",
+        "PERK",
+        "",
+        ""
+      ],
+      "match": "match3_normal_r25"
+    },
+    {
+      "pos": [
+        45,
+        81,
+        -18
+      ],
+      "lines_raw": [
+        "FrozenBullets",
+        "PERK",
+        "",
+        ""
+      ],
+      "lines_plain": [
+        "FrozenBullets",
+        "PERK",
+        "",
+        ""
+      ],
+      "match": "match3_normal_r25"
+    }
+  ],
+  "block_entities": [
+    {
+      "pos": [
+        3,
+        70,
+        16
+      ],
+      "action": 4,
+      "nbt": {
+        "Owner": {
+          "Id": "96e816b6-ef34-45a7-9ebe-c3b6526a0eee",
+          "Properties": {
+            "textures": [
+              {
+                "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTkzMGU2NTZiNDgzOGVjZWRiZDFkMWQzOTMxZWFkMGYyN2YxNjc5OGE1OTJmZWZkMWQxYjZmMTE2NzM0MTcifX19"
+              }
+            ]
+          }
+        },
+        "ExtraType": "",
+        "Rot": 4,
+        "x": 3,
+        "y": 70,
+        "z": 16,
+        "id": "Skull",
+        "SkullType": 3
+      },
+      "match": "match1_normal_r29"
+    },
+    {
+      "pos": [
+        0,
+        71,
+        31
+      ],
+      "action": 4,
+      "nbt": {
+        "Owner": {
+          "Id": "41b4ac57-9e2c-4dc6-8333-3a1bcc8fd55c",
+          "Properties": {
+            "textures": [
+              {
+                "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTQ0MjJhODJjODk5YTljMTQ1NDM4NGQzMmNjNTRjNGFlN2ExYzRkNzI0MzBlNmU0NDZkNTNiOGIzODVlMzMwIn19fQ=="
+              }
+            ]
+          }
+        },
+        "ExtraType": "",
+        "Rot": 14,
+        "x": 0,
+        "y": 71,
+        "z": 31,
+        "id": "Skull",
+        "SkullType": 3
+      },
+      "match": "match1_normal_r29"
+    },
+    {
+      "pos": [
+        27,
+        70,
+        31
+      ],
+      "action": 4,
+      "nbt": {
+        "Owner": {
+          "Id": "d9bf9a99-ba00-4b59-8284-0700b1519347",
+          "Properties": {
+            "textures": [
+              {
+                "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzZjMGQwNDU5YzY3ZjJiZTgyZmJlNTQwNmFiOGQxMzc4ZGExZjI4ZjdhM2Y4MmYxZGZjNDc2MTVhOTU1YTcifX19"
+              }
+            ]
+          }
+        },
+        "ExtraType": "",
+        "Rot": 14,
+        "x": 27,
+        "y": 70,
+        "z": 31,
+        "id": "Skull",
+        "SkullType": 3
+      },
+      "match": "match1_normal_r29"
+    },
+    {
+      "pos": [
+        11,
+        68,
+        32
+      ],
+      "action": 6,
+      "nbt": {
+        "x": 11,
+        "y": 68,
+        "z": 32,
+        "id": "Banner",
+        "Patterns": [],
+        "Base": 15
+      },
+      "match": "match1_normal_r29"
+    },
+    {
+      "pos": [
+        -13,
+        68,
+        26
+      ],
+      "action": 4,
+      "nbt": {
+        "Owner": {
+          "Id": "64b5b113-6c11-4f82-9e7f-90ad63f6d1df",
+          "Properties": {
+            "textures": [
+              {
+                "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjdlMzhiZTI4ZGZiM2Y3MDNmOTBhNDYwNzExOWZjZWY5NGJmM2UxYzgyNjIxYzI5MzA2ZjA1MzgyMTlkNGUxIn19fQ=="
+              }
+            ]
+          }
+        },
+        "ExtraType": "",
+        "Rot": 4,
+        "x": -13,
+        "y": 68,
+        "z": 26,
+        "id": "Skull",
+        "SkullType": 3
+      },
+      "match": "match1_normal_r29"
+    },
+    {
+      "pos": [
+        -13,
+        70,
+        23
+      ],
+      "action": 4,
+      "nbt": {
+        "Owner": {
+          "Id": "bb539bff-c740-476b-a42b-5fbf01e9e9c5",
+          "Properties": {
+            "textures": [
+              {
+                "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2JlYjRhNWViYzBkYTZhZGM5NmNjM2VjYjI3M2U2NTMzY2U2YTZjYWFlM2U3NDdlZWY5YThhYzFlNjgyZWI1In19fQ=="
+              }
+            ]
+          }
+        },
+        "ExtraType": "",
+        "Rot": 4,
+        "x": -13,
+        "y": 70,
+        "z": 23,
+        "id": "Skull",
+        "SkullType": 3
+      },
+      "match": "match1_normal_r29"
+    },
+    {
+      "pos": [
+        -13,
+        68,
+        23
+      ],
+      "action": 4,
+      "nbt": {
+        "Owner": {
+          "Id": "64b5b113-6c11-4f82-9e7f-90ad63f6d1df",
+          "Properties": {
+            "textures": [
+              {
+                "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjdlMzhiZTI4ZGZiM2Y3MDNmOTBhNDYwNzExOWZjZWY5NGJmM2UxYzgyNjIxYzI5MzA2ZjA1MzgyMTlkNGUxIn19fQ=="
+              }
+            ]
+          }
+        },
+        "ExtraType": "",
+        "Rot": 4,
+        "x": -13,
+        "y": 68,
+        "z": 23,
+        "id": "Skull",
+        "SkullType": 3
+      },
+      "match": "match1_normal_r29"
+    },
+    {
+      "pos": [
+        -13,
+        68,
+        24
+      ],
+      "action": 4,
+      "nbt": {
+        "Owner": {
+          "Id": "bb539bff-c740-476b-a42b-5fbf01e9e9c5",
+          "Properties": {
+            "textures": [
+              {
+                "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2JlYjRhNWViYzBkYTZhZGM5NmNjM2VjYjI3M2U2NTMzY2U2YTZjYWFlM2U3NDdlZWY5YThhYzFlNjgyZWI1In19fQ=="
+              }
+            ]
+          }
+        },
+        "ExtraType": "",
+        "Rot": 4,
+        "x": -13,
+        "y": 68,
+        "z": 24,
+        "id": "Skull",
+        "SkullType": 3
+      },
+      "match": "match1_normal_r29"
+    },
+    {
+      "pos": [
+        -13,
+        70,
+        26
+      ],
+      "action": 4,
+      "nbt": {
+        "Owner": {
+          "Id": "5db69b8e-50f4-4358-aa02-778c5bb48e81",
+          "Properties": {
+            "textures": [
+              {
+                "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTYxMjhlM2VjNDQwZDBjZmU1MjQxYTQyZjI3NjFmM2U1Yjg0NjZiOGY5MTM4YzRiZGQyYmQzN2E2Njg4MzY0NiJ9fX0="
+              }
+            ]
+          }
+        },
+        "ExtraType": "",
+        "Rot": 4,
+        "x": -13,
+        "y": 70,
+        "z": 26,
+        "id": "Skull",
+        "SkullType": 3
+      },
+      "match": "match1_normal_r29"
+    },
+    {
+      "pos": [
+        -13,
+        70,
+        25
+      ],
+      "action": 4,
+      "nbt": {
+        "Owner": {
+          "Id": "5db69b8e-50f4-4358-aa02-778c5bb48e81",
+          "Properties": {
+            "textures": [
+              {
+                "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTYxMjhlM2VjNDQwZDBjZmU1MjQxYTQyZjI3NjFmM2U1Yjg0NjZiOGY5MTM4YzRiZGQyYmQzN2E2Njg4MzY0NiJ9fX0="
+              }
+            ]
+          }
+        },
+        "ExtraType": "",
+        "Rot": 4,
+        "x": -13,
+        "y": 70,
+        "z": 25,
+        "id": "Skull",
+        "SkullType": 3
+      },
+      "match": "match1_normal_r29"
+    },
+    {
+      "pos": [
+        12,
+        72,
+        6
+      ],
+      "action": 4,
+      "nbt": {
+        "Owner": {
+          "Id": "41b4ac57-9e2c-4dc6-8333-3a1bcc8fd55c",
+          "Properties": {
+            "textures": [
+              {
+                "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTQ0MjJhODJjODk5YTljMTQ1NDM4NGQzMmNjNTRjNGFlN2ExYzRkNzI0MzBlNmU0NDZkNTNiOGIzODVlMzMwIn19fQ=="
+              }
+            ]
+          }
+        },
+        "ExtraType": "",
+        "Rot": 10,
+        "x": 12,
+        "y": 72,
+        "z": 6,
+        "id": "Skull",
+        "SkullType": 3
+      },
+      "match": "match1_normal_r29"
+    },
+    {
+      "pos": [
+        3,
+        70,
+        14
+      ],
+      "action": 4,
+      "nbt": {
+        "Owner": {
+          "Id": "96e816b6-ef34-45a7-9ebe-c3b6526a0eee",
+          "Properties": {
+            "textures": [
+              {
+                "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTkzMGU2NTZiNDgzOGVjZWRiZDFkMWQzOTMxZWFkMGYyN2YxNjc5OGE1OTJmZWZkMWQxYjZmMTE2NzM0MTcifX19"
+              }
+            ]
+          }
+        },
+        "ExtraType": "",
+        "Rot": 4,
+        "x": 3,
+        "y": 70,
+        "z": 14,
+        "id": "Skull",
+        "SkullType": 3
+      },
+      "match": "match1_normal_r29"
+    },
+    {
+      "pos": [
+        3,
+        70,
+        15
+      ],
+      "action": 4,
+      "nbt": {
+        "Owner": {
+          "Id": "96e816b6-ef34-45a7-9ebe-c3b6526a0eee",
+          "Properties": {
+            "textures": [
+              {
+                "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTkzMGU2NTZiNDgzOGVjZWRiZDFkMWQzOTMxZWFkMGYyN2YxNjc5OGE1OTJmZWZkMWQxYjZmMTE2NzM0MTcifX19"
+              }
+            ]
+          }
+        },
+        "ExtraType": "",
+        "Rot": 4,
+        "x": 3,
+        "y": 70,
+        "z": 15,
+        "id": "Skull",
+        "SkullType": 3
+      },
+      "match": "match1_normal_r29"
+    },
+    {
+      "pos": [
+        3,
+        70,
+        12
+      ],
+      "action": 4,
+      "nbt": {
+        "Owner": {
+          "Id": "96e816b6-ef34-45a7-9ebe-c3b6526a0eee",
+          "Properties": {
+            "textures": [
+              {
+                "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTkzMGU2NTZiNDgzOGVjZWRiZDFkMWQzOTMxZWFkMGYyN2YxNjc5OGE1OTJmZWZkMWQxYjZmMTE2NzM0MTcifX19"
+              }
+            ]
+          }
+        },
+        "ExtraType": "",
+        "Rot": 4,
+        "x": 3,
+        "y": 70,
+        "z": 12,
+        "id": "Skull",
+        "SkullType": 3
+      },
+      "match": "match1_normal_r29"
+    },
+    {
+      "pos": [
+        3,
+        70,
+        13
+      ],
+      "action": 4,
+      "nbt": {
+        "Owner": {
+          "Id": "96e816b6-ef34-45a7-9ebe-c3b6526a0eee",
+          "Properties": {
+            "textures": [
+              {
+                "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTkzMGU2NTZiNDgzOGVjZWRiZDFkMWQzOTMxZWFkMGYyN2YxNjc5OGE1OTJmZWZkMWQxYjZmMTE2NzM0MTcifX19"
+              }
+            ]
+          }
+        },
+        "ExtraType": "",
+        "Rot": 4,
+        "x": 3,
+        "y": 70,
+        "z": 13,
+        "id": "Skull",
+        "SkullType": 3
+      },
+      "match": "match1_normal_r29"
+    },
+    {
+      "pos": [
+        16,
+        72,
+        0
+      ],
+      "action": 4,
+      "nbt": {
+        "Owner": {
+          "Id": "41b4ac57-9e2c-4dc6-8333-3a1bcc8fd55c",
+          "Properties": {
+            "textures": [
+              {
+                "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTQ0MjJhODJjODk5YTljMTQ1NDM4NGQzMmNjNTRjNGFlN2ExYzRkNzI0MzBlNmU0NDZkNTNiOGIzODVlMzMwIn19fQ=="
+              }
+            ]
+          }
+        },
+        "ExtraType": "",
+        "Rot": 2,
+        "x": 16,
+        "y": 72,
+        "z": 0,
+        "id": "Skull",
+        "SkullType": 3
+      },
+      "match": "match1_normal_r29"
+    },
+    {
+      "pos": [
+        13,
+        78,
+        -14
+      ],
+      "action": 4,
+      "nbt": {
+        "Owner": {
+          "Id": "b75a6243-35d9-4ccc-ae6a-bb6e38d73f6d",
+          "Properties": {
+            "textures": [
+              {
+                "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzZjMGQwNDU5YzY3ZjJiZTgyZmJlNTQwNmFiOGQxMzc4ZGExZjI4ZjdhM2Y4MmYxZGZjNDc2MTVhOTU1YTcifX19"
+              }
+            ]
+          }
+        },
+        "ExtraType": "",
+        "Rot": 8,
+        "x": 13,
+        "y": 78,
+        "z": -14,
+        "id": "Skull",
+        "SkullType": 3
+      },
+      "match": "match1_normal_r29"
+    },
+    {
+      "pos": [
+        17,
+        76,
+        -4
+      ],
+      "action": 4,
+      "nbt": {
+        "Owner": {
+          "Id": "955bbd31-a2ea-4d3d-8f54-5204fca2c538",
+          "Properties": {
+            "textures": [
+              {
+                "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTU4MzNiNWE0NDg4NDNkZGUyNTZhMzIxMDYyZjMzODc5ZDU0YmVlODkxN2FhMTM4Njc0MzZkZjczM2EzZGI1In19fQ=="
+              }
+            ]
+          }
+        },
+        "ExtraType": "",
+        "Rot": 8,
+        "x": 17,
+        "y": 76,
+        "z": -4,
+        "id": "Skull",
+        "SkullType": 3
+      },
+      "match": "match1_normal_r29"
+    },
+    {
+      "pos": [
+        17,
+        78,
+        -4
+      ],
+      "action": 4,
+      "nbt": {
+        "Owner": {
+          "Id": "955bbd31-a2ea-4d3d-8f54-5204fca2c538",
+          "Properties": {
+            "textures": [
+              {
+                "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTU4MzNiNWE0NDg4NDNkZGUyNTZhMzIxMDYyZjMzODc5ZDU0YmVlODkxN2FhMTM4Njc0MzZkZjczM2EzZGI1In19fQ=="
+              }
+            ]
+          }
+        },
+        "ExtraType": "",
+        "Rot": 8,
+        "x": 17,
+        "y": 78,
+        "z": -4,
+        "id": "Skull",
+        "SkullType": 3
+      },
+      "match": "match1_normal_r29"
+    },
+    {
+      "pos": [
+        18,
+        78,
+        -3
+      ],
+      "action": 4,
+      "nbt": {
+        "Owner": {
+          "Id": "41b4ac57-9e2c-4dc6-8333-3a1bcc8fd55c",
+          "Properties": {
+            "textures": [
+              {
+                "Value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTQ0MjJhODJjODk5YTljMTQ1NDM4NGQzMmNjNTRjNGFlN2ExYzRkNzI0MzBlNmU0NDZkNTNiOGIzODVlMzMwIn19fQ=="
+              }
+            ]
+          }
+        },
+        "ExtraType": "",
+        "Rot": 11,
+        "x": 18,
+        "y": 78,
+        "z": -3,
+        "id": "Skull",
+        "SkullType": 3
+      },
+      "match": "match1_normal_r29"
+    },
+    {
+      "pos": [
+        44,
+        81,
+        -9
+      ],
+      "action": 6,
+      "nbt": {
+        "x": 44,
+        "y": 81,
+        "z": -9,
+        "id": "Banner",
+        "Patterns": [],
+        "Base": 15
+      },
+      "match": "match1_normal_r29"
+    },
+    {
+      "pos": [
+        29,
+        77,
+        67
+      ],
+      "action": 4,
+      "nbt": {
+        "Rot": 0,
+        "x": 29,
+        "y": 77,
+        "z": 67,
+        "id": "Skull",
+        "SkullType": 0
+      },
+      "match": "match1_normal_r29"
+    },
+    {
+      "pos": [
+        29,
+        76,
+        66
+      ],
+      "action": 4,
+      "nbt": {
+        "Rot": 0,
+        "x": 29,
+        "y": 76,
+        "z": 66,
+        "id": "Skull",
+        "SkullType": 1
+      },
+      "match": "match1_normal_r29"
+    },
+    {
+      "pos": [
+        -8,
+        94,
+        49
+      ],
+      "action": 3,
+      "nbt": {
+        "Secondary": 0,
+        "Primary": 0,
+        "x": -8,
+        "y": 94,
+        "Levels": -1,
+        "z": 49,
+        "id": "Beacon"
+      },
+      "match": "match1_normal_r29"
+    },
+    {
+      "pos": [
+        5,
+        94,
+        49
+      ],
+      "action": 3,
+      "nbt": {
+        "Secondary": 0,
+        "Primary": 0,
+        "x": 5,
+        "y": 94,
+        "Levels": -1,
+        "z": 49,
+        "id": "Beacon"
+      },
+      "match": "match2_hard_r14"
+    }
+  ],
+  "paintings": [
+    {
+      "pos": [
+        7,
+        70,
+        24
+      ],
+      "title": "Match",
+      "direction": 2,
+      "match": "match3_normal_r25"
+    }
+  ]
+}

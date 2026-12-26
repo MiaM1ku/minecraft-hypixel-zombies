@@ -1,0 +1,8 @@
+*.mcpr.zip
+target/
+*.iml
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+.DS_Store

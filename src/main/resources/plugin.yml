@@ -1,0 +1,19 @@
+name: HypixelZombies
+main: com.zombies.core.ZombiesPlugin
+version: 1.0.0-SNAPSHOT
+description: Standalone Hypixel Zombies (Dead End) plugin for Spigot 1.8.8
+author: HypixelZombiesTeam
+
+commands:
+  zombies:
+    description: Hypixel Zombies (Dead End) game and admin commands
+    aliases: [z, zombie]
+    usage: /<command> <join|leave|start|stop|reset|setup|round|gold|status>
+
+permissions:
+  zombies.play:
+    description: Allows joining and playing Hypixel Zombies matches
+    default: true
+  zombies.admin:
+    description: Allows administering and debugging Hypixel Zombies matches
+    default: op
