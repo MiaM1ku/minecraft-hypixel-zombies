@@ -444,7 +444,8 @@ class WeaponAndRaycasterTest {
         Block bottomSlab = mock(Block.class);
         when(bottomSlab.getType()).thenReturn(Material.WOOD_STEP);
         when(bottomSlab.getData()).thenReturn((byte) 0);
-        assertTrue(HitscanRaycaster.isBlockBlocking(bottomSlab, 68.25));
+        assertTrue(HitscanRaycaster.isIncompleteBlock(bottomSlab));
+        assertFalse(HitscanRaycaster.isBlockBlocking(bottomSlab, 68.25));
         assertFalse(HitscanRaycaster.isBlockBlocking(bottomSlab, 68.75));
 
         // Headshot thresholds: adult +1.35, baby +0.60, wolf +0.55
@@ -557,6 +558,51 @@ class WeaponAndRaycasterTest {
         weaponService.onPlayerShoot(player);
 
         verify(uiService).playSoundForPlayer(player, "random.successful_hit", 1.0F, 2.0F);
+        verify(uiService).playSound(any(Location.class), eq("mob.zombie.hurt"), eq(1.0F), eq(1.0F));
+        verify(uiService).sendActionBar(eq(player), contains("HEADSHOT"));
+
+        // Melee also hits Practice Dummy in lobby
+        weaponService.onPlayerMelee(player, dummy);
+        verify(uiService).sendActionBar(eq(player), contains("Melee Hit"));
+    }
+
+    @Test
+    void firstIncompleteBlockEnablesFullWallbangPenetration() {
+        Location eye = new Location(world, 0.5, 69.5, 0.5);
+        eye.setDirection(new Vector(0, 0, 1));
+
+        Block airBlock = mock(Block.class);
+        when(airBlock.getType()).thenReturn(Material.AIR);
+        Block slabBlock = mock(Block.class);
+        when(slabBlock.getType()).thenReturn(Material.WOOD_STEP);
+        Block stoneBlock = mock(Block.class);
+        when(stoneBlock.getType()).thenReturn(Material.STONE);
+
+        // Case 1: Slab at z=2 followed by solid Stone walls at z=3,4 -> penetrates entire ray and hits target at z=6
+        when(world.getBlockAt(anyInt(), anyInt(), anyInt())).thenAnswer(inv -> {
+            int z = inv.getArgument(2);
+            if (z == 2) return slabBlock;
+            if (z == 3 || z == 4) return stoneBlock;
+            return airBlock;
+        });
+
+        Zombie target = mockZombie(0.5, 68.0, 6.0, false);
+        when(enemyService.getAliveEnemies()).thenReturn(Collections.<LivingEntity>singletonList(target));
+        WeaponStats pistol = WeaponRegistry.getBaseStats(WeaponId.PISTOL);
+
+        HitscanRaycaster.RaycastResult wallbangResult = weaponService.getRaycaster().traceRay(eye, new Vector(0, 0, 1), pistol, false);
+        assertEquals(1, wallbangResult.getHits().size(), "Slab as first block must penetrate solid stone walls behind it");
+
+        // Case 2: Solid Stone wall at z=2 first -> stops bullet before reaching target at z=6
+        when(world.getBlockAt(anyInt(), anyInt(), anyInt())).thenAnswer(inv -> {
+            int z = inv.getArgument(2);
+            if (z == 2) return stoneBlock;
+            if (z == 3) return slabBlock;
+            return airBlock;
+        });
+
+        HitscanRaycaster.RaycastResult blockedResult = weaponService.getRaycaster().traceRay(eye, new Vector(0, 0, 1), pistol, false);
+        assertTrue(blockedResult.getHits().isEmpty(), "Solid full block as first block must stop bullet");
     }
 
     @Test

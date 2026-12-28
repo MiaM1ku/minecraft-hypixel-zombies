@@ -39,6 +39,7 @@ public class WeaponServiceImpl implements WeaponService {
     public static final int GUN_1_HOTBAR_SLOT = 1;
     public static final int GUN_2_HOTBAR_SLOT = 2;
     public static final int GUN_3_HOTBAR_SLOT = 3;
+    public static final int GUN_MAX_HOTBAR_SLOT = GUN_1_HOTBAR_SLOT + PlayerSession.MAX_GUN_SLOTS - 1;
     public static final int PERK_1_HOTBAR_SLOT = 6;
     public static final int PERK_2_HOTBAR_SLOT = 7;
     public static final int PERK_3_HOTBAR_SLOT = 8;
@@ -89,8 +90,9 @@ public class WeaponServiceImpl implements WeaponService {
         if (session != null) {
             session.setMeleeSlot(knife);
             session.setGunSlot(0, pistol);
-            session.setGunSlot(1, null);
-            session.setGunSlot(2, null);
+            for (int i = 1; i < PlayerSession.MAX_GUN_SLOTS; i++) {
+                session.setGunSlot(i, null);
+            }
         }
 
         PlayerInventory inv = player.getInventory();
@@ -99,8 +101,14 @@ public class WeaponServiceImpl implements WeaponService {
             inv.setArmorContents(new ItemStack[4]);
             inv.setItem(MELEE_HOTBAR_SLOT, WeaponItemFactory.createWeaponItem(knife));
             inv.setItem(GUN_1_HOTBAR_SLOT, WeaponItemFactory.createWeaponItem(pistol));
-            inv.setItem(GUN_2_HOTBAR_SLOT, WeaponItemFactory.createEmptyGunSlotPlaceholder(2));
-            inv.setItem(GUN_3_HOTBAR_SLOT, null);
+            int avail = session != null ? session.getAvailableGunSlotCount() : PlayerSession.BASE_GUN_SLOTS;
+            for (int i = 1; i < PlayerSession.MAX_GUN_SLOTS; i++) {
+                if (i < avail) {
+                    inv.setItem(GUN_1_HOTBAR_SLOT + i, WeaponItemFactory.createEmptyGunSlotPlaceholder(i + 1));
+                } else {
+                    inv.setItem(GUN_1_HOTBAR_SLOT + i, null);
+                }
+            }
             inv.setHeldItemSlot(GUN_1_HOTBAR_SLOT);
         }
 
@@ -285,10 +293,13 @@ public class WeaponServiceImpl implements WeaponService {
             return;
         }
         PlayerSession session = getPlayerSession(player);
-        if (session != null) {
-            session.setGunSlot(2, null);
+        int keepCount = session != null ? session.getAvailableGunSlotCount() : PlayerSession.BASE_GUN_SLOTS;
+        for (int i = keepCount; i < PlayerSession.MAX_GUN_SLOTS; i++) {
+            if (session != null) {
+                session.setGunSlot(i, null);
+            }
+            setHotbarItem(player, GUN_1_HOTBAR_SLOT + i, null);
         }
-        setHotbarItem(player, GUN_3_HOTBAR_SLOT, null);
         refreshPlayerHud(player);
     }
 
@@ -313,14 +324,19 @@ public class WeaponServiceImpl implements WeaponService {
             }
         }
 
-        // Extra Weapon 3rd gun slot placeholder
-        if (session.hasPerk(PerkId.EXTRA_WEAPON)) {
-            if (session.getGunSlot(2) == null) {
-                setHotbarItem(player, GUN_3_HOTBAR_SLOT, WeaponItemFactory.createEmptyGunSlotPlaceholder(3));
-            }
-        } else {
-            if (session.getGunSlot(2) == null) {
-                setHotbarItem(player, GUN_3_HOTBAR_SLOT, null);
+        // Sync active gun slot placeholders (slots 1..MAX_GUN_SLOTS) and trim excess slots if lowered
+        int availableGunSlots = session.getAvailableGunSlotCount();
+        for (int i = 0; i < PlayerSession.MAX_GUN_SLOTS; i++) {
+            int hotbarSlot = GUN_1_HOTBAR_SLOT + i;
+            if (i < availableGunSlots) {
+                if (session.getGunSlot(i) == null) {
+                    setHotbarItem(player, hotbarSlot, WeaponItemFactory.createEmptyGunSlotPlaceholder(i + 1));
+                }
+            } else {
+                if (session.getGunSlot(i) != null) {
+                    session.setGunSlot(i, null);
+                }
+                setHotbarItem(player, hotbarSlot, null);
             }
         }
 
@@ -512,7 +528,21 @@ public class WeaponServiceImpl implements WeaponService {
             return;
         }
         GameSession gameSession = context.getSession();
-        if (gameSession == null || gameSession.getState() != GameState.IN_GAME) {
+        if (gameSession == null) {
+            return;
+        }
+        // Lobby Practice Dummy melee feedback
+        if (gameSession.getState() == GameState.LOBBY || gameSession.getState() == GameState.COUNTDOWN) {
+            UiService ui = context.getUi();
+            if (ui != null && directTarget != null && ui.isPracticeDummy(directTarget)) {
+                ui.playSoundForPlayer(player, "random.successful_hit", 1.0F, 1.492F);
+                ui.playSound(directTarget.getLocation(), "mob.zombie.hurt", 1.0F, 1.0F);
+                ui.spawnParticle(directTarget.getLocation().clone().add(0.0, 1.2, 0.0), "CRIT", 0.25F, 0.25F, 0.25F, 0.1F, 8);
+                ui.sendActionBar(player, "\u00a7cPractice Dummy \u00a77- \u00a7aMelee Hit!");
+            }
+            return;
+        }
+        if (gameSession.getState() != GameState.IN_GAME) {
             return;
         }
         PlayerSession session = gameSession.getPlayerSession(player.getUniqueId());

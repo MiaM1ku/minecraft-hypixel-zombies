@@ -549,6 +549,30 @@ class EnemyAiAndBossTest {
         return entity;
     }
 
+    @Test
+    void enemiesDespawnAfterFiveMinutesMaxLifetimeAndClearRound() {
+        Location spawnLoc = new Location(world, 15.0, 68.0, 20.0);
+        when(waves.isRoundSpawningComplete()).thenReturn(true);
+
+        LivingEntity zmb = enemyService.spawnEnemy(EnemyType.NORMAL_ZOMBIE, spawnLoc, 1, Difficulty.NORMAL, null);
+        TrackedEnemy tracked = enemyService.getTrackedEnemy(zmb.getUniqueId());
+        assertEquals(TrackedEnemy.DEFAULT_MAX_LIFETIME_TICKS, tracked.getMaxLifetimeTicks());
+        assertEquals(6000, tracked.getMaxLifetimeTicks());
+
+        // Fast-forward to 5999 ticks alive -> still alive
+        for (int i = 0; i < 5999; i++) {
+            tracked.incrementTicksAlive();
+        }
+        enemyService.tickEnemies(); // becomes 6000 after tick
+        assertEquals(1, enemyService.getAliveEnemyCount());
+
+        // Next tick sees ticksAlive >= 6000 -> despawns and clears round
+        enemyService.tickEnemies();
+        assertEquals(0, enemyService.getAliveEnemyCount());
+        verify(zmb).remove();
+        verify(session).onAllEnemiesCleared();
+    }
+
     private static WindowDef createWindow(String id, AreaId area, Vec3 inside, Vec3 outside) {
         BlockPos p = new BlockPos((int) inside.getX(), (int) inside.getY(), (int) inside.getZ());
         return new WindowDef(

@@ -32,6 +32,10 @@ public interface GameSession {
 
     int getMaxPlayers();
 
+    int getBaseGunSlots();
+
+    void setBaseGunSlots(int baseGunSlots);
+
     boolean isPowerActive();
 
     void setPowerActive(boolean active);

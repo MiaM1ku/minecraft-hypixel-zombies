@@ -63,6 +63,7 @@ public class GameSessionImpl implements GameSession {
     private int postGameTicksRemaining;
     private boolean inIntermission;
     private boolean powerActive;
+    private int baseGunSlots = PlayerSession.BASE_GUN_SLOTS;
 
     public GameSessionImpl(
             GameContext context,
@@ -126,6 +127,26 @@ public class GameSessionImpl implements GameSession {
     @Override
     public int getMaxPlayers() {
         return maxPlayers;
+    }
+
+    @Override
+    public int getBaseGunSlots() {
+        return baseGunSlots;
+    }
+
+    @Override
+    public void setBaseGunSlots(int count) {
+        this.baseGunSlots = Math.max(1, Math.min(PlayerSession.MAX_GUN_SLOTS, count));
+        for (PlayerSession ps : playerSessions.values()) {
+            ps.setBaseGunSlots(this.baseGunSlots);
+        }
+        if (state == GameState.IN_GAME && context.getWeapons() != null) {
+            for (Player player : getOnlinePlayers()) {
+                if (player != null) {
+                    context.getWeapons().applyPerkLoadoutChange(player);
+                }
+            }
+        }
     }
 
     @Override
@@ -208,6 +229,7 @@ public class GameSessionImpl implements GameSession {
         }
 
         PlayerSession ps = new PlayerSession(player.getUniqueId(), player.getName());
+        ps.setBaseGunSlots(baseGunSlots);
         playerSessions.put(player.getUniqueId(), ps);
         trackedPlayers.put(player.getUniqueId(), player);
 

@@ -1,0 +1,7080 @@
+{
+  "decorations": [
+    {
+      "pos": [
+        11.7812,
+        66.0938,
+        31.0938
+      ],
+      "yaw": -78.75,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -180.0,
+          0.0,
+          0.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "hand": {
+          "id": 358,
+          "damage": 189
+        }
+      }
+    },
+    {
+      "pos": [
+        11.5,
+        66.0938,
+        30.7812
+      ],
+      "yaw": 97.03,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -180.0,
+          0.0,
+          0.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "hand": {
+          "id": 339,
+          "damage": 0
+        }
+      }
+    },
+    {
+      "pos": [
+        12.5,
+        66.0938,
+        31.5
+      ],
+      "yaw": 45.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -180.0,
+          0.0,
+          0.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "hand": {
+          "id": 339,
+          "damage": 0
+        }
+      }
+    },
+    {
+      "pos": [
+        10.7812,
+        66.0,
+        30.875
+      ],
+      "yaw": -135.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWRjMzA2MGNmNzUyNGFlM2ViNGRmZDJiNTg5ODAzOTVkMjNmN2UzNjk1NTE0MTU0YjFlNGE4MGQyOWM5ZjNmIn19fQ=="
+        }
+      }
+    },
+    {
+      "pos": [
+        0.5,
+        65.1875,
+        25.5
+      ],
+      "yaw": 84.38,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -180.0,
+          0.0,
+          0.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "hand": {
+          "id": 358,
+          "damage": 189
+        }
+      }
+    },
+    {
+      "pos": [
+        0.5,
+        66.0938,
+        30.5
+      ],
+      "yaw": 29.53,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -180.0,
+          0.0,
+          0.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "hand": {
+          "id": 339,
+          "damage": 0
+        }
+      }
+    },
+    {
+      "pos": [
+        14.5938,
+        66.0938,
+        30.5
+      ],
+      "yaw": -90.0,
+      "visible": true,
+      "small": true,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          -20.0,
+          -3.0,
+          -3.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 2
+        }
+      }
+    },
+    {
+      "pos": [
+        25.7812,
+        66.5,
+        17.375
+      ],
+      "yaw": 45.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjAxMDE4YzExZGY2YzNkZTczY2E5OWNkMTgxZmNiNWFlMDlhN2QwYWY3M2NiNWMxMGY5ZTY4MzE0MzM3NTFlIn19fQ=="
+        }
+      }
+    },
+    {
+      "pos": [
+        28.5,
+        67.6875,
+        17.2812
+      ],
+      "yaw": 0.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          -30.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 171,
+          "damage": 7
+        }
+      }
+    },
+    {
+      "pos": [
+        26.5,
+        67.6875,
+        17.2812
+      ],
+      "yaw": 0.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          -30.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 171,
+          "damage": 7
+        }
+      }
+    },
+    {
+      "pos": [
+        25.6875,
+        67.5938,
+        31.5938
+      ],
+      "yaw": -180.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWQ5YmZlNWYyYmM1YTY0MDI0Zjc1OTFiMjRmOTUxMTI1MDhkN2Q2NmFkYzk5OGJmZDNjZTVhZmRmMTQ5YWU0ZiJ9fX0="
+        }
+      }
+    },
+    {
+      "pos": [
+        27.5,
+        67.5,
+        30.6875
+      ],
+      "yaw": -180.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          15.0,
+          42.0,
+          12.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjIyZTUzNGI3NmZjZDNhMGNiN2UzNTllMmVlZTU5NWE3ZDdjNDAxMDIwYWMxMzMxZmI0M2FmY2NiMWQ1NTYzIn19fQ=="
+        }
+      }
+    },
+    {
+      "pos": [
+        27.0,
+        67.6875,
+        30.7812
+      ],
+      "yaw": 45.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          45.0,
+          12.0,
+          -48.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjIyZTUzNGI3NmZjZDNhMGNiN2UzNTllMmVlZTU5NWE3ZDdjNDAxMDIwYWMxMzMxZmI0M2FmY2NiMWQ1NTYzIn19fQ=="
+        }
+      }
+    },
+    {
+      "pos": [
+        25.7812,
+        67.5938,
+        31.0
+      ],
+      "yaw": -180.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          60.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjIyZTUzNGI3NmZjZDNhMGNiN2UzNTllMmVlZTU5NWE3ZDdjNDAxMDIwYWMxMzMxZmI0M2FmY2NiMWQ1NTYzIn19fQ=="
+        }
+      }
+    },
+    {
+      "pos": [
+        27.0938,
+        67.6875,
+        31.0938
+      ],
+      "yaw": -180.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          60.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjIyZTUzNGI3NmZjZDNhMGNiN2UzNTllMmVlZTU5NWE3ZDdjNDAxMDIwYWMxMzMxZmI0M2FmY2NiMWQ1NTYzIn19fQ=="
+        }
+      }
+    },
+    {
+      "pos": [
+        27.5,
+        66.5,
+        28.7812
+      ],
+      "yaw": -180.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          -20.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDIyNzY4ZGI2NTczNjUxNjI2NTUyYmIyNjQ0MjYwOWE3Mjc5Yzc4NDNjYjY5YjhlNjAzZDJjMWRiNjQ1ZDAifX19"
+        }
+      }
+    },
+    {
+      "pos": [
+        27.5,
+        67.0938,
+        28.7812
+      ],
+      "yaw": -180.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          -20.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDIyNzY4ZGI2NTczNjUxNjI2NTUyYmIyNjQ0MjYwOWE3Mjc5Yzc4NDNjYjY5YjhlNjAzZDJjMWRiNjQ1ZDAifX19"
+        }
+      }
+    },
+    {
+      "pos": [
+        27.5,
+        66.7812,
+        28.2812
+      ],
+      "yaw": -180.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          80.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 171,
+          "damage": 7
+        }
+      }
+    },
+    {
+      "pos": [
+        26.5,
+        68.375,
+        31.6875
+      ],
+      "yaw": -180.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          10.0,
+          68.0,
+          1.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjAxMDE4YzExZGY2YzNkZTczY2E5OWNkMTgxZmNiNWFlMDlhN2QwYWY3M2NiNWMxMGY5ZTY4MzE0MzM3NTFlIn19fQ=="
+        }
+      }
+    },
+    {
+      "pos": [
+        25.5,
+        67.8438,
+        29.1875
+      ],
+      "yaw": -180.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          35.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 171,
+          "damage": 7
+        }
+      }
+    },
+    {
+      "pos": [
+        27.0,
+        67.6875,
+        17.2812
+      ],
+      "yaw": 0.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          -30.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 171,
+          "damage": 7
+        }
+      }
+    },
+    {
+      "pos": [
+        27.5,
+        67.6875,
+        17.2812
+      ],
+      "yaw": 0.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          -30.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 171,
+          "damage": 7
+        }
+      }
+    },
+    {
+      "pos": [
+        28.0,
+        67.6875,
+        17.2812
+      ],
+      "yaw": 0.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          -30.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 171,
+          "damage": 7
+        }
+      }
+    },
+    {
+      "pos": [
+        26.5,
+        67.0,
+        17.5
+      ],
+      "yaw": 0.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 173,
+          "damage": 0
+        }
+      }
+    },
+    {
+      "pos": [
+        27.0,
+        67.0,
+        17.5
+      ],
+      "yaw": 0.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 173,
+          "damage": 0
+        }
+      }
+    },
+    {
+      "pos": [
+        28.0,
+        67.0,
+        17.5
+      ],
+      "yaw": 0.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 173,
+          "damage": 0
+        }
+      }
+    },
+    {
+      "pos": [
+        27.5,
+        67.0,
+        17.5
+      ],
+      "yaw": 0.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 173,
+          "damage": 0
+        }
+      }
+    },
+    {
+      "pos": [
+        28.5,
+        67.0,
+        17.5
+      ],
+      "yaw": 0.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 173,
+          "damage": 0
+        }
+      }
+    },
+    {
+      "pos": [
+        27.5,
+        66.0938,
+        18.5
+      ],
+      "yaw": 45.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -180.0,
+          0.0,
+          0.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "hand": {
+          "id": 358,
+          "damage": 189
+        }
+      }
+    },
+    {
+      "pos": [
+        24.5,
+        66.0938,
+        17.5
+      ],
+      "yaw": -45.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -180.0,
+          0.0,
+          0.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "hand": {
+          "id": 395,
+          "damage": 0
+        }
+      }
+    },
+    {
+      "pos": [
+        26.5,
+        66.0938,
+        19.5
+      ],
+      "yaw": 97.03,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -180.0,
+          0.0,
+          0.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "hand": {
+          "id": 339,
+          "damage": 0
+        }
+      }
+    },
+    {
+      "pos": [
+        27.5,
+        66.0938,
+        19.875
+      ],
+      "yaw": 11.25,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -180.0,
+          0.0,
+          0.0
+        ],
+        "right_arm": [
+          -180.0,
+          0.0,
+          0.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "hand": {
+          "id": 395,
+          "damage": 0
+        }
+      }
+    },
+    {
+      "pos": [
+        25.5,
+        66.5938,
+        29.1875
+      ],
+      "yaw": 33.75,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDIyNzY4ZGI2NTczNjUxNjI2NTUyYmIyNjQ0MjYwOWE3Mjc5Yzc4NDNjYjY5YjhlNjAzZDJjMWRiNjQ1ZDAifX19"
+        }
+      }
+    },
+    {
+      "pos": [
+        25.5,
+        67.1875,
+        29.1875
+      ],
+      "yaw": 33.75,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDIyNzY4ZGI2NTczNjUxNjI2NTUyYmIyNjQ0MjYwOWE3Mjc5Yzc4NDNjYjY5YjhlNjAzZDJjMWRiNjQ1ZDAifX19"
+        }
+      }
+    },
+    {
+      "pos": [
+        26.5,
+        67.1875,
+        29.6875
+      ],
+      "yaw": -180.0,
+      "visible": true,
+      "small": false,
+      "arms": true,
+      "no_base_plate": true,
+      "marker": false,
+      "poses": {
+        "head": [
+          55.0,
+          10.0,
+          14.0
+        ],
+        "body": [
+          20.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -30.0,
+          0.0,
+          0.0
+        ],
+        "right_arm": [
+          -30.0,
+          0.0,
+          0.0
+        ],
+        "left_leg": [
+          -82.0,
+          -20.0,
+          20.0
+        ],
+        "right_leg": [
+          -82.0,
+          20.0,
+          -20.0
+        ]
+      },
+      "equipment": {
+        "leggings": {
+          "id": 300,
+          "damage": 0
+        },
+        "chestplate": {
+          "id": 299,
+          "damage": 0
+        },
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0aW1lc3RhbXAiOjE0OTczODc0MzE4NDIsInByb2ZpbGVJZCI6IjAyYjBlODZkYzg2YTRhZTdiYzQxMDE1ZDIxZjgwYzFjIiwicHJvZmlsZU5hbWUiOiJab21iaWUiLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzc2NzY0YmZlYmIzZjEzMmI1OGFlNmYyOGU4OTNjYzJlOTk2ODU2Yjg0NDgzMDEzMjUxNzVhYzZkMWVmOSJ9fX0="
+        }
+      }
+    },
+    {
+      "pos": [
+        26.5,
+        67.1875,
+        29.2812
+      ],
+      "yaw": -180.0,
+      "visible": false,
+      "small": true,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          12.0,
+          45.0,
+          12.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDFhNmE0MTFiODAyYjIyZTUzMjQ3OTVjZTM0ZTNjYWU0YTgzNzk2YTE4ZDkyMzMyNjY2Y2JmMjE0ODhjMCJ9fX0="
+        }
+      }
+    },
+    {
+      "pos": [
+        23.5,
+        80.0,
+        18.0
+      ],
+      "yaw": 0.0,
+      "visible": true,
+      "small": false,
+      "arms": true,
+      "no_base_plate": true,
+      "marker": false,
+      "poses": {
+        "head": [
+          45.0,
+          10.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -55.0,
+          0.0,
+          0.0
+        ],
+        "right_arm": [
+          -55.0,
+          0.0,
+          0.0
+        ],
+        "left_leg": [
+          -10.0,
+          -20.0,
+          0.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "boots": {
+          "id": 309,
+          "damage": 0
+        },
+        "leggings": {
+          "id": 300,
+          "damage": 0
+        },
+        "chestplate": {
+          "id": 299,
+          "damage": 0,
+          "leather_color": 15636616
+        },
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0aW1lc3RhbXAiOjE0OTczODc5NDQxODQsInByb2ZpbGVJZCI6ImY4NGUxNjBlNjVkMTQ5ZGU5ZGRjZWI0ZDY4OTZkM2VmIiwicHJvZmlsZU5hbWUiOiJXaW50ZXJzTG9ja2UiLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2Y2ZWRkOGYxMTQ4Y2MxMjM5Yjg3OGQ2OGQ0YjkzNThiNmZiYzkyZmQ2ZDY3Y2JlYjFlNjAyYmE2YWU5OWNjMTcifSwiQ0FQRSI6eyJ1cmwiOiJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzVjM2NhN2VlMmE0OThmMWI1ZDI1OGQ1ZmE5MjdlNjNlNDMzMTQzYWRkNTUzOGNmNjNiNmE5Yjc4YWU3MzUifX19"
+        }
+      }
+    },
+    {
+      "pos": [
+        23.5,
+        67.2812,
+        46.5
+      ],
+      "yaw": -180.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          -20.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0aW1lc3RhbXAiOjE0OTczODc4NzQ3NjEsInByb2ZpbGVJZCI6IjU5N2ZiNzZjNjVkNTQ2ZGY5ZmY4Y2RmMmM5YTQyNzkxIiwicHJvZmlsZU5hbWUiOiJQbHVtbWVsIiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9jMTFiODY1ZTE4ZGYxNDZkMzQwZDlhZGI3NjM5ODU4ZTg5YjQxODE3OWRjY2EyM2E4NmY1NDQ5MDkyNzAifX19"
+        }
+      }
+    },
+    {
+      "pos": [
+        33.5,
+        69.5,
+        31.6875
+      ],
+      "yaw": 0.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          -100.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 167,
+          "damage": 0
+        }
+      }
+    },
+    {
+      "pos": [
+        42.8125,
+        79.9688,
+        2.1562
+      ],
+      "yaw": -90.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -90.0,
+          0.0,
+          0.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "hand": {
+          "id": 373,
+          "damage": 8261
+        }
+      }
+    },
+    {
+      "pos": [
+        43.0,
+        80.0,
+        2.5
+      ],
+      "yaw": -90.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 159,
+          "damage": 14
+        }
+      }
+    },
+    {
+      "pos": [
+        43.2188,
+        80.6875,
+        2.5
+      ],
+      "yaw": -90.0,
+      "visible": false,
+      "small": true,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 95,
+          "damage": 0
+        }
+      }
+    },
+    {
+      "pos": [
+        9.5,
+        67.5,
+        34.0
+      ],
+      "yaw": 0.0,
+      "visible": false,
+      "small": true,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzUxOTQ0YjQ4OGUxMWNkYTY1MTc3ZDU5MTFkNjUxMjgyYjMwMTI2NjVlNjNiODkyOWUxYjZhNDc0NGI3Y2E4In19fQ=="
+        }
+      }
+    },
+    {
+      "pos": [
+        10.0938,
+        67.1875,
+        32.5
+      ],
+      "yaw": -90.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          20.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWY4ZTE2MWQ1ZTM3YWRiMzFmODc1YzQzYTVkYmFmNzRhOTNlMWJjOTMwNTRiMzYxZjRjZTBiNTRhNjc0NCJ9fX0="
+        }
+      }
+    },
+    {
+      "pos": [
+        15.0,
+        75.0,
+        47.5625
+      ],
+      "yaw": -90.0,
+      "visible": false,
+      "small": true,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjJmM2EyZGZjZTBjM2RhYjdlZTEwZGIzODVlNTIyOWYxYTM5NTM0YThiYTI2NDYxNzhlMzdjNGZhOTNiIn19fQ=="
+        }
+      }
+    },
+    {
+      "pos": [
+        0.5,
+        66.0938,
+        34.5
+      ],
+      "yaw": -33.75,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -180.0,
+          0.0,
+          0.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "hand": {
+          "id": 395,
+          "damage": 0
+        }
+      }
+    },
+    {
+      "pos": [
+        15.0,
+        75.0,
+        47.1875
+      ],
+      "yaw": -90.0,
+      "visible": false,
+      "small": true,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjJmM2EyZGZjZTBjM2RhYjdlZTEwZGIzODVlNTIyOWYxYTM5NTM0YThiYTI2NDYxNzhlMzdjNGZhOTNiIn19fQ=="
+        }
+      }
+    },
+    {
+      "pos": [
+        7.0938,
+        83.0938,
+        43.4688
+      ],
+      "yaw": 90.0,
+      "visible": false,
+      "small": true,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODU2OTI0NTM3MWVkZmY2M2EyNjkxM2E5NzJmMmM0NGZiZTQxZjc1ZTQyNjY4YTcyNTk5NzU5Y2Y0NTJmM2EifX19"
+        }
+      }
+    },
+    {
+      "pos": [
+        6.875,
+        82.0,
+        43.7812
+      ],
+      "yaw": 90.0,
+      "visible": false,
+      "small": true,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2RiNTE4MmY3ZDE5YTAzMjg1NjEwYzQ2MDg4OTU5Y2EyZTA3NzU1ZWI3MmIwYWQ0ZGYyOWY4NmY5NTk4ODhlIn19fQ=="
+        }
+      }
+    },
+    {
+      "pos": [
+        -3.5625,
+        75.8438,
+        35.5
+      ],
+      "yaw": -90.0,
+      "visible": false,
+      "small": true,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          -50.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 95,
+          "damage": 0
+        }
+      }
+    },
+    {
+      "pos": [
+        -3.5,
+        65.0938,
+        35.5
+      ],
+      "yaw": -78.75,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -180.0,
+          0.0,
+          0.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "hand": {
+          "id": 339,
+          "damage": 0
+        }
+      }
+    },
+    {
+      "pos": [
+        -4.5,
+        65.0938,
+        34.5
+      ],
+      "yaw": -149.06,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -180.0,
+          0.0,
+          0.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "hand": {
+          "id": 395,
+          "damage": 0
+        }
+      }
+    },
+    {
+      "pos": [
+        -7.5,
+        65.0938,
+        33.5
+      ],
+      "yaw": 39.38,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -180.0,
+          0.0,
+          0.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "hand": {
+          "id": 395,
+          "damage": 0
+        }
+      }
+    },
+    {
+      "pos": [
+        -8.5,
+        65.0938,
+        33.5
+      ],
+      "yaw": 14.06,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -180.0,
+          0.0,
+          0.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "hand": {
+          "id": 395,
+          "damage": 0
+        }
+      }
+    },
+    {
+      "pos": [
+        -8.5,
+        65.0938,
+        32.2812
+      ],
+      "yaw": -109.69,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -180.0,
+          0.0,
+          0.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "hand": {
+          "id": 395,
+          "damage": 0
+        }
+      }
+    },
+    {
+      "pos": [
+        -4.0,
+        75.0312,
+        35.5
+      ],
+      "yaw": -90.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 42,
+          "damage": 0
+        }
+      }
+    },
+    {
+      "pos": [
+        -4.2188,
+        75.0938,
+        35.1875
+      ],
+      "yaw": -90.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -90.0,
+          0.0,
+          0.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "hand": {
+          "id": 373,
+          "damage": 16386
+        }
+      }
+    },
+    {
+      "pos": [
+        -15.125,
+        81.1875,
+        45.5
+      ],
+      "yaw": 90.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 95,
+          "damage": 0
+        }
+      }
+    },
+    {
+      "pos": [
+        -15.125,
+        81.875,
+        45.5
+      ],
+      "yaw": 90.0,
+      "visible": false,
+      "small": true,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDFhNmE0MTFiODAyYjIyZTUzMjQ3OTVjZTM0ZTNjYWU0YTgzNzk2YTE4ZDkyMzMyNjY2Y2JmMjE0ODhjMCJ9fX0="
+        }
+      }
+    },
+    {
+      "pos": [
+        -15.125,
+        81.4375,
+        45.5
+      ],
+      "yaw": 90.0,
+      "visible": false,
+      "small": true,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 95,
+          "damage": 0
+        }
+      }
+    },
+    {
+      "pos": [
+        4.0938,
+        75.0312,
+        -5.7188
+      ],
+      "yaw": -135.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": true,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDA1M2UyNjg2N2JiNTc1MzhlOTc4OTEzN2RiYmI1Mzc3NGUxOGVkYTZmZWY1MWNiMmVkZjQyNmIzNzI2NCJ9fX0="
+        }
+      }
+    },
+    {
+      "pos": [
+        11.5938,
+        75.75,
+        -13.7188
+      ],
+      "yaw": 45.0,
+      "visible": false,
+      "small": true,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTNiMDFmYjJmNmJhNDdjOWQ3NjM4NDkxZjM3Y2Q4NTgyYTkzNzczMTE4NmRmNGQxZWNjZDU5YjY1YmYzNyJ9fX0="
+        }
+      }
+    },
+    {
+      "pos": [
+        12.5,
+        75.9375,
+        -13.5
+      ],
+      "yaw": 164.53,
+      "visible": false,
+      "small": true,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          -90.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTExZjdkYTg0Y2NjMTY4OTM0MzJmZjkwZDIxYzI3ZDQ0YzZkOWE0NTUzNDVmNzE2ZmZkMGMxODI0OGExODc2YSJ9fX0="
+        }
+      }
+    },
+    {
+      "pos": [
+        12.7812,
+        74.5,
+        -12.8125
+      ],
+      "yaw": 45.0,
+      "visible": false,
+      "small": true,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          90.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTNiMDFmYjJmNmJhNDdjOWQ3NjM4NDkxZjM3Y2Q4NTgyYTkzNzczMTE4NmRmNGQxZWNjZDU5YjY1YmYzNyJ9fX0="
+        }
+      }
+    },
+    {
+      "pos": [
+        15.5938,
+        75.0938,
+        -13.3125
+      ],
+      "yaw": 19.69,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTZiY2QxODBiMWM4ZmM0Y2EzOWNmNDY3YzM0NWFlODNjYzE2YjYzY2IyNTU3MDM0NjAxMDNhM2VlYmE0NTcifX19"
+        }
+      }
+    },
+    {
+      "pos": [
+        14.5,
+        75.0938,
+        -5.5
+      ],
+      "yaw": 135.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDA1M2UyNjg2N2JiNTc1MzhlOTc4OTEzN2RiYmI1Mzc3NGUxOGVkYTZmZWY1MWNiMmVkZjQyNmIzNzI2NCJ9fX0="
+        }
+      }
+    },
+    {
+      "pos": [
+        -1.5,
+        65.0938,
+        28.5
+      ],
+      "yaw": -78.75,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -180.0,
+          0.0,
+          0.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "hand": {
+          "id": 339,
+          "damage": 0
+        }
+      }
+    },
+    {
+      "pos": [
+        -2.5,
+        65.0938,
+        29.5
+      ],
+      "yaw": 45.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -180.0,
+          0.0,
+          0.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "hand": {
+          "id": 395,
+          "damage": 0
+        }
+      }
+    },
+    {
+      "pos": [
+        -1.5,
+        65.0938,
+        30.5
+      ],
+      "yaw": 19.69,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -180.0,
+          0.0,
+          0.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "hand": {
+          "id": 358,
+          "damage": 189
+        }
+      }
+    },
+    {
+      "pos": [
+        -1.5,
+        65.0938,
+        29.5
+      ],
+      "yaw": 9.84,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -180.0,
+          0.0,
+          0.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "hand": {
+          "id": 395,
+          "damage": 0
+        }
+      }
+    },
+    {
+      "pos": [
+        -6.3125,
+        65.0938,
+        31.5
+      ],
+      "yaw": -78.75,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -180.0,
+          0.0,
+          0.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "hand": {
+          "id": 395,
+          "damage": 0
+        }
+      }
+    },
+    {
+      "pos": [
+        -9.5,
+        65.0938,
+        31.5
+      ],
+      "yaw": 109.69,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -180.0,
+          0.0,
+          0.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "hand": {
+          "id": 358,
+          "damage": 189
+        }
+      }
+    },
+    {
+      "pos": [
+        -7.5,
+        65.0938,
+        26.5
+      ],
+      "yaw": -78.75,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -180.0,
+          0.0,
+          0.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "hand": {
+          "id": 358,
+          "damage": 189
+        }
+      }
+    },
+    {
+      "pos": [
+        -0.5,
+        66.0938,
+        29.5
+      ],
+      "yaw": 119.53,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -180.0,
+          0.0,
+          0.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "hand": {
+          "id": 358,
+          "damage": 189
+        }
+      }
+    },
+    {
+      "pos": [
+        -0.5,
+        66.0938,
+        30.5
+      ],
+      "yaw": 49.22,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -180.0,
+          0.0,
+          0.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "hand": {
+          "id": 358,
+          "damage": 189
+        }
+      }
+    },
+    {
+      "pos": [
+        17.5,
+        74.0,
+        -12.125
+      ],
+      "yaw": -180.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzUxOTQ0YjQ4OGUxMWNkYTY1MTc3ZDU5MTFkNjUxMjgyYjMwMTI2NjVlNjNiODkyOWUxYjZhNDc0NGI3Y2E4In19fQ=="
+        }
+      }
+    },
+    {
+      "pos": [
+        17.5,
+        75.0,
+        -10.7188
+      ],
+      "yaw": 90.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 35,
+          "damage": 3
+        }
+      }
+    },
+    {
+      "pos": [
+        17.5,
+        75.7812,
+        -10.625
+      ],
+      "yaw": 90.0,
+      "visible": false,
+      "small": true,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          -180.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDIyNzY4ZGI2NTczNjUxNjI2NTUyYmIyNjQ0MjYwOWE3Mjc5Yzc4NDNjYjY5YjhlNjAzZDJjMWRiNjQ1ZDAifX19"
+        }
+      }
+    },
+    {
+      "pos": [
+        16.2812,
+        75.75,
+        -13.3125
+      ],
+      "yaw": -45.0,
+      "visible": false,
+      "small": true,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDdhYjYyZmI3NzE4OTM1MjU0MWRkOTVhOGVlN2UzNjMxZjdjMTY1OGY0NjNmNjYxNjgwYzI4MzQ5M2Q4YSJ9fX0="
+        }
+      }
+    },
+    {
+      "pos": [
+        17.5,
+        75.0,
+        -3.5
+      ],
+      "yaw": 0.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTU4MzNiNWE0NDg4NDNkZGUyNTZhMzIxMDYyZjMzODc5ZDU0YmVlODkxN2FhMTM4Njc0MzZkZjczM2EzZGI1In19fQ=="
+        }
+      }
+    },
+    {
+      "pos": [
+        17.5,
+        75.5,
+        -3.5
+      ],
+      "yaw": 0.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTU4MzNiNWE0NDg4NDNkZGUyNTZhMzIxMDYyZjMzODc5ZDU0YmVlODkxN2FhMTM4Njc0MzZkZjczM2EzZGI1In19fQ=="
+        }
+      }
+    },
+    {
+      "pos": [
+        18.5,
+        67.875,
+        -32.0
+      ],
+      "yaw": 0.0,
+      "visible": false,
+      "small": true,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzY4NjdkMjY2ZTJlYjI1Y2U3NDVkNTcwMzcyZDEyZjJiNjhjNjAzOWJkZDEzODVkZGM5MzZkMDVkZDJlYTNlIn19fQ"
+        }
+      }
+    },
+    {
+      "pos": [
+        17.5,
+        66.375,
+        -31.2188
+      ],
+      "yaw": 0.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          40.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDIyNzY4ZGI2NTczNjUxNjI2NTUyYmIyNjQ0MjYwOWE3Mjc5Yzc4NDNjYjY5YjhlNjAzZDJjMWRiNjQ1ZDAifX19"
+        }
+      }
+    },
+    {
+      "pos": [
+        17.5,
+        66.6875,
+        -31.5
+      ],
+      "yaw": 0.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 116,
+          "damage": 0
+        }
+      }
+    },
+    {
+      "pos": [
+        42.5,
+        80.0,
+        -17.0
+      ],
+      "yaw": 0.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzUxOTQ0YjQ4OGUxMWNkYTY1MTc3ZDU5MTFkNjUxMjgyYjMwMTI2NjVlNjNiODkyOWUxYjZhNDc0NGI3Y2E4In19fQ=="
+        }
+      }
+    },
+    {
+      "pos": [
+        42.5,
+        81.0,
+        -18.3125
+      ],
+      "yaw": -90.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjFhZjQ2ZmViZDQ1YzBmNGQ4MWU4ZmExYjY2YjI3NWQ4OWUyNzJiMmFkNTVjOTc4NTUzYTk5YzczM2UxZmYifX19"
+        }
+      }
+    },
+    {
+      "pos": [
+        42.2812,
+        81.7812,
+        -18.4375
+      ],
+      "yaw": -90.0,
+      "visible": false,
+      "small": true,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          90.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmNhZjQ0NzMzNzIzNjQ0MjY0NDRlNDk2NzZmNmUzMzcyNDM4YWZhM2E2ZWIwNGEzOGFmOGU0MTI5NjVjMWI4In19fQ=="
+        }
+      }
+    },
+    {
+      "pos": [
+        43.0,
+        80.0,
+        -22.5
+      ],
+      "yaw": -90.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 42,
+          "damage": 0
+        }
+      }
+    },
+    {
+      "pos": [
+        43.2812,
+        81.0,
+        -22.5
+      ],
+      "yaw": -90.0,
+      "visible": false,
+      "small": true,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 95,
+          "damage": 0
+        }
+      }
+    },
+    {
+      "pos": [
+        43.0938,
+        80.875,
+        -22.5625
+      ],
+      "yaw": -90.0,
+      "visible": false,
+      "small": true,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -115.0,
+          0.0,
+          0.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "hand": {
+          "id": 373,
+          "damage": 16418
+        }
+      }
+    },
+    {
+      "pos": [
+        43.0938,
+        80.875,
+        -22.7188
+      ],
+      "yaw": -90.0,
+      "visible": false,
+      "small": true,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -115.0,
+          0.0,
+          0.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "hand": {
+          "id": 373,
+          "damage": 16418
+        }
+      }
+    },
+    {
+      "pos": [
+        47.0938,
+        80.2812,
+        -18.7188
+      ],
+      "yaw": -90.0,
+      "visible": true,
+      "small": false,
+      "arms": true,
+      "no_base_plate": true,
+      "marker": false,
+      "poses": {
+        "head": [
+          -5.0,
+          10.0,
+          10.0
+        ],
+        "body": [
+          15.0,
+          -5.0,
+          0.0
+        ],
+        "left_arm": [
+          10.0,
+          -10.0,
+          0.0
+        ],
+        "right_arm": [
+          -90.0,
+          90.0,
+          0.0
+        ],
+        "left_leg": [
+          -90.0,
+          -20.0,
+          0.0
+        ],
+        "right_leg": [
+          -90.0,
+          45.0,
+          0.0
+        ]
+      },
+      "equipment": {
+        "boots": {
+          "id": 301,
+          "damage": 0
+        },
+        "leggings": {
+          "id": 300,
+          "damage": 0
+        },
+        "chestplate": {
+          "id": 299,
+          "damage": 0
+        },
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0aW1lc3RhbXAiOjE0OTcyOTI1MjMwODksInByb2ZpbGVJZCI6IjAyYjBlODZkYzg2YTRhZTdiYzQxMDE1ZDIxZjgwYzFjIiwicHJvZmlsZU5hbWUiOiJab21iaWUiLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzc2NzY0YmZlYmIzZjEzMmI1OGFlNmYyOGU4OTNjYzJlOTk2ODU2Yjg0NDgzMDEzMjUxNzVhYzZkMWVmOSJ9fX0="
+        }
+      }
+    },
+    {
+      "pos": [
+        47.2812,
+        80.7812,
+        -22.5
+      ],
+      "yaw": -90.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          -40.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 171,
+          "damage": 7
+        }
+      }
+    },
+    {
+      "pos": [
+        47.5938,
+        80.0,
+        -22.625
+      ],
+      "yaw": -90.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          -20.0,
+          0.0,
+          -20.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjIyZTUzNGI3NmZjZDNhMGNiN2UzNTllMmVlZTU5NWE3ZDdjNDAxMDIwYWMxMzMxZmI0M2FmY2NiMWQ1NTYzIn19fQ=="
+        }
+      }
+    },
+    {
+      "pos": [
+        15.0,
+        75.0,
+        48.0
+      ],
+      "yaw": -90.0,
+      "visible": false,
+      "small": true,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjJmM2EyZGZjZTBjM2RhYjdlZTEwZGIzODVlNTIyOWYxYTM5NTM0YThiYTI2NDYxNzhlMzdjNGZhOTNiIn19fQ=="
+        }
+      }
+    },
+    {
+      "pos": [
+        8.6875,
+        68.7812,
+        4.5938
+      ],
+      "yaw": 0.0,
+      "visible": false,
+      "small": true,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          120.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTRhMWY4NzBmN2ZmNjQyNjEzZGI3MzVjOGNkNWUzYmRmOGZkZmEzMjgwODc0OGU0MzRiMWFkZWI2YTk2MjU2In19fQ=="
+        }
+      }
+    },
+    {
+      "pos": [
+        8.6875,
+        67.875,
+        4.5
+      ],
+      "yaw": 0.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 87,
+          "damage": 0
+        }
+      }
+    },
+    {
+      "pos": [
+        8.875,
+        68.875,
+        4.5
+      ],
+      "yaw": 0.0,
+      "visible": false,
+      "small": true,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          50.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 87,
+          "damage": 0
+        }
+      }
+    },
+    {
+      "pos": [
+        13.5,
+        74.4375,
+        2.2812
+      ],
+      "yaw": 45.0,
+      "visible": false,
+      "small": true,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          -90.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDdhYjYyZmI3NzE4OTM1MjU0MWRkOTVhOGVlN2UzNjMxZjdjMTY1OGY0NjNmNjYxNjgwYzI4MzQ5M2Q4YSJ9fX0="
+        }
+      }
+    },
+    {
+      "pos": [
+        2.6875,
+        74.4375,
+        10.2812
+      ],
+      "yaw": 135.0,
+      "visible": false,
+      "small": true,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          90.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTNiMDFmYjJmNmJhNDdjOWQ3NjM4NDkxZjM3Y2Q4NTgyYTkzNzczMTE4NmRmNGQxZWNjZDU5YjY1YmYzNyJ9fX0="
+        }
+      }
+    },
+    {
+      "pos": [
+        2.5,
+        74.25,
+        10.7812
+      ],
+      "yaw": 33.75,
+      "visible": false,
+      "small": true,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTExZjdkYTg0Y2NjMTY4OTM0MzJmZjkwZDIxYzI3ZDQ0YzZkOWE0NTUzNDVmNzE2ZmZkMGMxODI0OGExODc2YSJ9fX0="
+        }
+      }
+    },
+    {
+      "pos": [
+        11.5,
+        66.0938,
+        4.5
+      ],
+      "yaw": -78.75,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -180.0,
+          0.0,
+          0.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "hand": {
+          "id": 339,
+          "damage": 0
+        }
+      }
+    },
+    {
+      "pos": [
+        12.5,
+        66.0938,
+        5.5
+      ],
+      "yaw": 59.06,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -180.0,
+          0.0,
+          0.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "hand": {
+          "id": 395,
+          "damage": 0
+        }
+      }
+    },
+    {
+      "pos": [
+        33.5,
+        69.7812,
+        32.2812
+      ],
+      "yaw": -180.0,
+      "visible": true,
+      "small": false,
+      "arms": true,
+      "no_base_plate": true,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          -10.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -75.0,
+          0.0,
+          0.0
+        ],
+        "right_arm": [
+          -75.0,
+          0.0,
+          0.0
+        ],
+        "left_leg": [
+          -80.0,
+          -10.0,
+          0.0
+        ],
+        "right_leg": [
+          -80.0,
+          10.0,
+          0.0
+        ]
+      },
+      "equipment": {
+        "boots": {
+          "id": 301,
+          "damage": 0,
+          "leather_color": 1644825
+        },
+        "leggings": {
+          "id": 300,
+          "damage": 0
+        },
+        "chestplate": {
+          "id": 299,
+          "damage": 0,
+          "leather_color": 1644825
+        },
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0aW1lc3RhbXAiOjE0OTczODg0OTQxOTUsInByb2ZpbGVJZCI6ImMwY2Y3ZjU4NjFhZTQxYThiMzk5OWY4MWEzYjViODE0IiwicHJvZmlsZU5hbWUiOiJUaGVHcmVhdGVyR29kIiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS80MTMxNGM1ZGQwZjNkNjRiMjdmNTRmYTRhZWY4M2EwMjk4MDUxMjUwMzdhZjIyYzQ1OWU1ZmJjZmFlNTAifX19"
+        }
+      }
+    },
+    {
+      "pos": [
+        41.875,
+        74.0,
+        45.5
+      ],
+      "yaw": 90.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 20,
+          "damage": 0
+        }
+      }
+    },
+    {
+      "pos": [
+        41.875,
+        74.6875,
+        45.5
+      ],
+      "yaw": 90.0,
+      "visible": false,
+      "small": true,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTcxZDg5NzljMTg3OGEwNTk4N2E3ZmFmMjFiNTZkMWI3NDRmOWQwNjhjNzRjZmZjZGUxZWExZWRhZDU4NTIifX19"
+        }
+      }
+    },
+    {
+      "pos": [
+        53.5,
+        70.1875,
+        19.375
+      ],
+      "yaw": 0.0,
+      "visible": true,
+      "small": false,
+      "arms": true,
+      "no_base_plate": true,
+      "marker": false,
+      "poses": {
+        "head": [
+          -30.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -125.0,
+          0.0,
+          0.0
+        ],
+        "right_arm": [
+          -75.0,
+          0.0,
+          0.0
+        ],
+        "left_leg": [
+          -20.0,
+          0.0,
+          0.0
+        ],
+        "right_leg": [
+          -65.0,
+          0.0,
+          0.0
+        ]
+      },
+      "equipment": {
+        "boots": {
+          "id": 301,
+          "damage": 0
+        },
+        "leggings": {
+          "id": 300,
+          "damage": 0
+        },
+        "chestplate": {
+          "id": 299,
+          "damage": 0
+        },
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0aW1lc3RhbXAiOjE0OTczODgxODU2NzYsInByb2ZpbGVJZCI6ImZiMTc4Yzk1ZDE1MjQ1OWViOGRjZWZkMTI3ODk0ZTM4IiwicHJvZmlsZU5hbWUiOiJKYXlhdmFybWVuIiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8yMjMyMzgzZDQ2YTU1YjNmYTM4YTMyMTRiZWE5ZTk2YjYzNzdmMzllZjA2NjEzYjBkODFhYjNhODZjNTBjODY5In19fQ=="
+        }
+      }
+    },
+    {
+      "pos": [
+        53.5,
+        69.0,
+        18.5
+      ],
+      "yaw": 45.0,
+      "visible": true,
+      "small": false,
+      "arms": true,
+      "no_base_plate": true,
+      "marker": false,
+      "poses": {
+        "head": [
+          -10.0,
+          45.0,
+          0.0
+        ],
+        "body": [
+          5.0,
+          12.0,
+          0.0
+        ],
+        "left_arm": [
+          -35.0,
+          0.0,
+          0.0
+        ],
+        "right_arm": [
+          15.0,
+          0.0,
+          0.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "boots": {
+          "id": 301,
+          "damage": 0
+        },
+        "leggings": {
+          "id": 300,
+          "damage": 0
+        },
+        "chestplate": {
+          "id": 299,
+          "damage": 0
+        },
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0aW1lc3RhbXAiOjE0OTczODgyODE3OTcsInByb2ZpbGVJZCI6Ijc3YzBkYjE3MDQzNzRiODNhNDE5OGQ0Y2QzMmYwYjg3IiwicHJvZmlsZU5hbWUiOiJhUHVuY2giLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzg5NjNiMWQ0MDI5N2ViYzQ2N2E0NGQ5YmI1YTkyMWExNmM3NGRjZTE1ZDVlYjgwOGY5NWIwOGFjOGE4NGQyOCJ9fX0="
+        }
+      }
+    },
+    {
+      "pos": [
+        48.0,
+        81.0,
+        2.0
+      ],
+      "yaw": -90.0,
+      "visible": false,
+      "small": true,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjJmM2EyZGZjZTBjM2RhYjdlZTEwZGIzODVlNTIyOWYxYTM5NTM0YThiYTI2NDYxNzhlMzdjNGZhOTNiIn19fQ=="
+        }
+      }
+    },
+    {
+      "pos": [
+        48.0,
+        81.0,
+        1.5938
+      ],
+      "yaw": -90.0,
+      "visible": false,
+      "small": true,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjJmM2EyZGZjZTBjM2RhYjdlZTEwZGIzODVlNTIyOWYxYTM5NTM0YThiYTI2NDYxNzhlMzdjNGZhOTNiIn19fQ=="
+        }
+      }
+    },
+    {
+      "pos": [
+        48.0,
+        81.0,
+        1.1875
+      ],
+      "yaw": -90.0,
+      "visible": false,
+      "small": true,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjJmM2EyZGZjZTBjM2RhYjdlZTEwZGIzODVlNTIyOWYxYTM5NTM0YThiYTI2NDYxNzhlMzdjNGZhOTNiIn19fQ=="
+        }
+      }
+    },
+    {
+      "pos": [
+        48.0,
+        80.1875,
+        2.5
+      ],
+      "yaw": -90.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWVkNmZmNGQwZjJmZDkxODQ3YTgzNmU0NzZhY2Y4ZDRhZmJhZGY0ZDg0MWUwY2Q0ODc0NmY3MzQ3Y2Y0MiJ9fX0="
+        }
+      }
+    },
+    {
+      "pos": [
+        43.0,
+        80.0,
+        -2.5
+      ],
+      "yaw": -90.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 159,
+          "damage": 13
+        }
+      }
+    },
+    {
+      "pos": [
+        43.2812,
+        80.7812,
+        -2.5
+      ],
+      "yaw": -90.0,
+      "visible": false,
+      "small": true,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 95,
+          "damage": 0
+        }
+      }
+    },
+    {
+      "pos": [
+        43.5,
+        80.7812,
+        -3.0
+      ],
+      "yaw": -90.0,
+      "visible": false,
+      "small": true,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -1100.0,
+          100.0,
+          50.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "hand": {
+          "id": 290,
+          "damage": 0
+        }
+      }
+    },
+    {
+      "pos": [
+        43.0938,
+        80.1875,
+        -8.5
+      ],
+      "yaw": -90.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          20.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWY4ZTE2MWQ1ZTM3YWRiMzFmODc1YzQzYTVkYmFmNzRhOTNlMWJjOTMwNTRiMzYxZjRjZTBiNTRhNjc0NCJ9fX0="
+        }
+      }
+    },
+    {
+      "pos": [
+        42.5,
+        80.5,
+        -7.0
+      ],
+      "yaw": 0.0,
+      "visible": false,
+      "small": true,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzUxOTQ0YjQ4OGUxMWNkYTY1MTc3ZDU5MTFkNjUxMjgyYjMwMTI2NjVlNjNiODkyOWUxYjZhNDc0NGI3Y2E4In19fQ=="
+        }
+      }
+    },
+    {
+      "pos": [
+        42.5938,
+        80.875,
+        -11.8125
+      ],
+      "yaw": -90.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 87,
+          "damage": 0
+        }
+      }
+    },
+    {
+      "pos": [
+        42.375,
+        81.5,
+        -11.7188
+      ],
+      "yaw": -90.0,
+      "visible": false,
+      "small": true,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          90.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmNhZjQ0NzMzNzIzNjQ0MjY0NDRlNDk2NzZmNmUzMzcyNDM4YWZhM2E2ZWIwNGEzOGFmOGU0MTI5NjVjMWI4In19fQ=="
+        }
+      }
+    },
+    {
+      "pos": [
+        42.5938,
+        81.875,
+        -11.8125
+      ],
+      "yaw": -90.0,
+      "visible": false,
+      "small": true,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          54.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 87,
+          "damage": 0
+        }
+      }
+    },
+    {
+      "pos": [
+        43.0,
+        80.0,
+        -12.5
+      ],
+      "yaw": -90.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjQ3ZTJlNWQ1NWI2ZDA0OTQzNTE5YmVkMjU1N2M2MzI5ZTMzYjYwYjkwOWRlZTg5MjNjZDg4YjExNTIxMCJ9fX0="
+        }
+      }
+    },
+    {
+      "pos": [
+        47.875,
+        82.0938,
+        -7.5
+      ],
+      "yaw": -90.0,
+      "visible": false,
+      "small": true,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODU2OTI0NTM3MWVkZmY2M2EyNjkxM2E5NzJmMmM0NGZiZTQxZjc1ZTQyNjY4YTcyNTk5NzU5Y2Y0NTJmM2EifX19"
+        }
+      }
+    },
+    {
+      "pos": [
+        47.5938,
+        80.375,
+        -12.125
+      ],
+      "yaw": -90.0,
+      "visible": false,
+      "small": true,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjYzYTM5NTljMjU5NjcxZjJkYjMzZTU1NDIyY2I5ZDM2NmZiYjRhMjQyOTFlNWZlZTVlYzUzZmRiMTVmNDNmZSJ9fX0="
+        }
+      }
+    },
+    {
+      "pos": [
+        -40.0,
+        81.75,
+        51.5
+      ],
+      "yaw": 90.0,
+      "visible": false,
+      "small": true,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjBiZmMyNTc3ZjZlMjZjNmM2ZjczNjVjMmM0MDc2YmNjZWU2NTMxMjQ5ODkzODJjZTkzYmNhNGZjOWUzOWIifX19"
+        }
+      }
+    },
+    {
+      "pos": [
+        -40.0,
+        81.0,
+        51.5
+      ],
+      "yaw": 90.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 95,
+          "damage": 0
+        }
+      }
+    },
+    {
+      "pos": [
+        -40.5,
+        81.5,
+        50.875
+      ],
+      "yaw": -180.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGEzZjQ3NmFiN2RmZjkyMjU0MjZkZjgxZTU0NDk4M2NlMTk4MTJjOGQ3ZWJiZTU2OTkwMDQ1ZmM5YTgzNjUifX19"
+        }
+      }
+    },
+    {
+      "pos": [
+        -40.125,
+        82.5,
+        51.5
+      ],
+      "yaw": -90.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTBiOGViMzMzNjIyYWU3ZGU5YjUzYjM2MDJmNDFmNjNkYjljMjUyOGI1YmUyMzFhYzk2NTE2NjExZmIxYSJ9fX0="
+        }
+      }
+    },
+    {
+      "pos": [
+        48.0,
+        79.7188,
+        -13.0
+      ],
+      "yaw": -90.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDdjMWZhMzYxNjE1ZDhkYjM3MTgzYTUyNWFkOWJjZWY1NWUxMWU0NjVmNGRiZTE5YTcxOTYwYWQzNjY5NGUifX19"
+        }
+      }
+    },
+    {
+      "pos": [
+        48.5,
+        80.5,
+        -2.5
+      ],
+      "yaw": -90.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTc2MmExNWIwNDY5MmEyZTRiM2ZiMzY2M2JkNGI3ODQzNGRjZTE3MzJiOGViMWM3YTlmN2MwZmJmNmYifX19"
+        }
+      }
+    },
+    {
+      "pos": [
+        48.7812,
+        80.2812,
+        -2.5
+      ],
+      "yaw": -90.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          45.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWY4ZTE2MWQ1ZTM3YWRiMzFmODc1YzQzYTVkYmFmNzRhOTNlMWJjOTMwNTRiMzYxZjRjZTBiNTRhNjc0NCJ9fX0="
+        }
+      }
+    },
+    {
+      "pos": [
+        48.0,
+        81.875,
+        -3.5
+      ],
+      "yaw": -90.0,
+      "visible": false,
+      "small": true,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzY4NjdkMjY2ZTJlYjI1Y2U3NDVkNTcwMzcyZDEyZjJiNjhjNjAzOWJkZDEzODVkZGM5MzZkMDVkZDJlYTNlIn19fQ"
+        }
+      }
+    },
+    {
+      "pos": [
+        48.0,
+        81.0,
+        -7.8125
+      ],
+      "yaw": -90.0,
+      "visible": false,
+      "small": true,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2RiNTE4MmY3ZDE5YTAzMjg1NjEwYzQ2MDg4OTU5Y2EyZTA3NzU1ZWI3MmIwYWQ0ZGYyOWY4NmY5NTk4ODhlIn19fQ=="
+        }
+      }
+    },
+    {
+      "pos": [
+        48.0,
+        80.5938,
+        -7.8125
+      ],
+      "yaw": -90.0,
+      "visible": false,
+      "small": true,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          -15.0,
+          0.0,
+          10.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "helmet": {
+          "id": 397,
+          "damage": 3,
+          "skull_texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmNhZjQ0NzMzNzIzNjQ0MjY0NDRlNDk2NzZmNmUzMzcyNDM4YWZhM2E2ZWIwNGEzOGFmOGU0MTI5NjVjMWI4In19fQ=="
+        }
+      }
+    },
+    {
+      "pos": [
+        48.0,
+        80.1875,
+        -22.0
+      ],
+      "yaw": -90.0,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "hand": {
+          "id": 339,
+          "damage": 0
+        }
+      }
+    },
+    {
+      "pos": [
+        48.5938,
+        80.1875,
+        -21.7188
+      ],
+      "yaw": 84.38,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "hand": {
+          "id": 358,
+          "damage": 189
+        }
+      }
+    },
+    {
+      "pos": [
+        49.0,
+        80.1875,
+        -22.5
+      ],
+      "yaw": 9.84,
+      "visible": false,
+      "small": false,
+      "arms": true,
+      "no_base_plate": false,
+      "marker": false,
+      "poses": {
+        "head": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_arm": [
+          -10.0,
+          0.0,
+          -10.0
+        ],
+        "right_arm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "left_leg": [
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "right_leg": [
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "equipment": {
+        "hand": {
+          "id": 395,
+          "damage": 0
+        }
+      }
+    }
+  ]
+}

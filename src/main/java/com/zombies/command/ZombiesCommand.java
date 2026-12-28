@@ -39,10 +39,11 @@ public class ZombiesCommand implements CommandExecutor, TabCompleter {
     private static final String MSG_PLAYERS_ONLY = "\u00a7cOnly players can use this subcommand.";
 
     private static final List<String> PLAY_SUBCOMMANDS = Arrays.asList("join", "leave");
-    private static final List<String> ADMIN_SUBCOMMANDS = Arrays.asList("start", "stop", "reset", "setup", "round", "gold", "status");
+    private static final List<String> ADMIN_SUBCOMMANDS = Arrays.asList("start", "stop", "reset", "setup", "round", "gold", "guns", "status");
     private static final List<String> DIFFICULTY_OPTIONS = Arrays.asList("normal", "hard", "rip");
     private static final List<String> ROUND_SUGGESTIONS = Arrays.asList("1", "5", "10", "15", "20", "25", "30");
     private static final List<String> GOLD_SUGGESTIONS = Arrays.asList("500", "1000", "5000", "10000");
+    private static final List<String> GUNS_SUGGESTIONS = Arrays.asList("1", "2", "3", "4", "5");
 
     private final GameContext context;
 
@@ -81,6 +82,9 @@ public class ZombiesCommand implements CommandExecutor, TabCompleter {
         }
         if ("gold".equals(sub)) {
             return handleGold(sender, args);
+        }
+        if ("guns".equals(sub) || "maxguns".equals(sub)) {
+            return handleGuns(sender, args);
         }
         if ("status".equals(sub)) {
             return handleStatus(sender);
@@ -294,6 +298,43 @@ public class ZombiesCommand implements CommandExecutor, TabCompleter {
         return true;
     }
 
+    private boolean handleGuns(CommandSender sender, String[] args) {
+        if (!sender.hasPermission(PERM_ADMIN)) {
+            sender.sendMessage(MSG_NO_PERMISSION);
+            return true;
+        }
+        GameSession session = context.getSession();
+        if (session == null) {
+            sender.sendMessage("\u00a7cGame session is not initialized.");
+            return true;
+        }
+        if (args.length < 2) {
+            int current = session.getBaseGunSlots();
+            int withPerk = Math.min(PlayerSession.MAX_GUN_SLOTS, current + 1);
+            sender.sendMessage("\u00a7eCurrent base gun slots: \u00a7a" + current
+                    + " \u00a77(with Extra Weapon: \u00a7a" + withPerk
+                    + "\u00a77, max \u00a7a" + PlayerSession.MAX_GUN_SLOTS + "\u00a77)");
+            sender.sendMessage("\u00a77Usage: \u00a76/zombies guns <1-" + PlayerSession.MAX_GUN_SLOTS + ">");
+            return true;
+        }
+        int count;
+        try {
+            count = Integer.parseInt(args[1]);
+        } catch (NumberFormatException e) {
+            sender.sendMessage("\u00a7cInvalid gun count '" + args[1] + "'. Must be an integer from 1 to " + PlayerSession.MAX_GUN_SLOTS + ".");
+            return true;
+        }
+        if (count < 1 || count > PlayerSession.MAX_GUN_SLOTS) {
+            sender.sendMessage("\u00a7cGun count must be between 1 and " + PlayerSession.MAX_GUN_SLOTS + ".");
+            return true;
+        }
+        session.setBaseGunSlots(count);
+        int withPerk = Math.min(PlayerSession.MAX_GUN_SLOTS, count + 1);
+        sender.sendMessage("\u00a7aSet base gun slots to \u00a7e" + count
+                + " \u00a77(with Extra Weapon perk: \u00a7e" + withPerk + "\u00a77).");
+        return true;
+    }
+
     private boolean handleStatus(CommandSender sender) {
         if (!sender.hasPermission(PERM_ADMIN)) {
             sender.sendMessage(MSG_NO_PERMISSION);
@@ -327,7 +368,8 @@ public class ZombiesCommand implements CommandExecutor, TabCompleter {
                 + " \u00a77| Time: \u00a7a" + UiMessages.formatTime(session.getElapsedSeconds())
                 + " \u00a77| Power: " + (session.isPowerActive() ? "\u00a7aON" : "\u00a7cOFF"));
         sender.sendMessage("\u00a77Players: \u00a7a" + session.getPlayers().size() + "/" + session.getMaxPlayers()
-                + " \u00a77| Alive Enemies: \u00a7c" + aliveEnemies);
+                + " \u00a77| Alive Enemies: \u00a7c" + aliveEnemies
+                + " \u00a77| Gun Slots: \u00a7e" + session.getBaseGunSlots());
         sender.sendMessage("\u00a77Unlocked Areas: \u00a7a" + areaNames);
         return true;
     }
@@ -355,6 +397,9 @@ public class ZombiesCommand implements CommandExecutor, TabCompleter {
             }
             if ("round".equals(sub) && sender.hasPermission(PERM_ADMIN)) {
                 return filterPrefix(ROUND_SUGGESTIONS, args[1]);
+            }
+            if (("guns".equals(sub) || "maxguns".equals(sub)) && sender.hasPermission(PERM_ADMIN)) {
+                return filterPrefix(GUNS_SUGGESTIONS, args[1]);
             }
             if ("gold".equals(sub) && sender.hasPermission(PERM_ADMIN)) {
                 List<String> names = new ArrayList<String>();
@@ -412,6 +457,7 @@ public class ZombiesCommand implements CommandExecutor, TabCompleter {
             sender.sendMessage("\u00a76/" + label + " setup \u00a77- Verify/regenerate Dead End world");
             sender.sendMessage("\u00a76/" + label + " round <1-30> \u00a77- Jump to round");
             sender.sendMessage("\u00a76/" + label + " gold <player> <amount> \u00a77- Grant or set player gold");
+            sender.sendMessage("\u00a76/" + label + " guns <1-" + PlayerSession.MAX_GUN_SLOTS + "> \u00a77- Set allowed base gun slots");
             sender.sendMessage("\u00a76/" + label + " status \u00a77- Show match status");
         }
     }

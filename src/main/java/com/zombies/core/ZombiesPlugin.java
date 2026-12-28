@@ -34,8 +34,12 @@ import org.bukkit.event.EventPriority;
 import org.bukkit.event.Listener;
 import org.bukkit.event.block.BlockBreakEvent;
 import org.bukkit.event.block.BlockPlaceEvent;
+import org.bukkit.event.entity.EntityDamageEvent;
 import org.bukkit.event.entity.FoodLevelChangeEvent;
+import org.bukkit.event.entity.ItemDespawnEvent;
 import org.bukkit.event.hanging.HangingBreakByEntityEvent;
+import org.bukkit.event.player.PlayerArmorStandManipulateEvent;
+import org.bukkit.event.player.PlayerPickupItemEvent;
 import org.bukkit.event.player.PlayerQuitEvent;
 import org.bukkit.plugin.java.JavaPlugin;
 import org.bukkit.scheduler.BukkitRunnable;
@@ -110,6 +114,7 @@ public class ZombiesPlugin extends JavaPlugin implements Listener {
                 maxPlayers,
                 countdownSeconds,
                 defaultDifficulty);
+        this.gameSession.setBaseGunSlots(getConfig().getInt("base-gun-slots", com.zombies.model.PlayerSession.BASE_GUN_SLOTS));
 
         this.gameContext.setEconomy(economyService);
         this.gameContext.setSession(gameSession);
@@ -252,6 +257,40 @@ public class ZombiesPlugin extends JavaPlugin implements Listener {
     public void onHangingBreak(HangingBreakByEntityEvent event) {
         World arenaWorld = gameContext != null ? gameContext.getArenaWorld() : null;
         if (arenaWorld != null && event.getEntity() != null && arenaWorld.equals(event.getEntity().getWorld())) {
+            event.setCancelled(true);
+        }
+    }
+
+    @EventHandler(priority = EventPriority.HIGH, ignoreCancelled = true)
+    public void onArenaArmorStandManipulate(PlayerArmorStandManipulateEvent event) {
+        World arenaWorld = gameContext != null ? gameContext.getArenaWorld() : null;
+        if (arenaWorld != null && event.getRightClicked() != null && arenaWorld.equals(event.getRightClicked().getWorld())) {
+            event.setCancelled(true);
+        }
+    }
+
+    @EventHandler(priority = EventPriority.HIGH, ignoreCancelled = true)
+    public void onArenaArmorStandDamage(EntityDamageEvent event) {
+        World arenaWorld = gameContext != null ? gameContext.getArenaWorld() : null;
+        if (arenaWorld != null
+                && event.getEntity() instanceof org.bukkit.entity.ArmorStand
+                && arenaWorld.equals(event.getEntity().getWorld())) {
+            event.setCancelled(true);
+        }
+    }
+
+    @EventHandler(priority = EventPriority.HIGH, ignoreCancelled = true)
+    public void onArenaItemDespawn(ItemDespawnEvent event) {
+        World arenaWorld = gameContext != null ? gameContext.getArenaWorld() : null;
+        if (arenaWorld != null && event.getEntity() != null && arenaWorld.equals(event.getEntity().getWorld())) {
+            event.setCancelled(true);
+        }
+    }
+
+    @EventHandler(priority = EventPriority.HIGH, ignoreCancelled = true)
+    public void onArenaItemPickup(PlayerPickupItemEvent event) {
+        World arenaWorld = gameContext != null ? gameContext.getArenaWorld() : null;
+        if (arenaWorld != null && event.getItem() != null && arenaWorld.equals(event.getItem().getWorld())) {
             event.setCancelled(true);
         }
     }

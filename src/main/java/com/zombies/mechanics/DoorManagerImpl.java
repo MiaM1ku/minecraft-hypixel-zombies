@@ -69,7 +69,7 @@ public class DoorManagerImpl {
                     HologramDef holo = holograms.get(i);
                     ui.createHologram(
                             hologramId(door.getId(), i),
-                            holo.getPos().toLocation(world),
+                            holo.getPos().toLocation(world).add(0.0, com.zombies.ui.HologramManager.STATIC_HOLOGRAM_Y_OFFSET, 0.0),
                             holo.getLinesRaw());
                 }
             }
@@ -217,7 +217,12 @@ public class DoorManagerImpl {
 
     private boolean isNearDoor(DoorDef door, Location loc) {
         for (HologramDef holo : door.getHolograms()) {
-            if (holo.getPos().distanceSquared(loc) <= INTERACT_RADIUS_SQUARED) {
+            Vec3 pos = holo.getPos();
+            if (pos.distanceSquared(loc) <= INTERACT_RADIUS_SQUARED) {
+                return true;
+            }
+            Vec3 visualPos = new Vec3(pos.getX(), pos.getY() + com.zombies.ui.HologramManager.STATIC_HOLOGRAM_Y_OFFSET, pos.getZ());
+            if (visualPos.distanceSquared(loc) <= INTERACT_RADIUS_SQUARED) {
                 return true;
             }
         }

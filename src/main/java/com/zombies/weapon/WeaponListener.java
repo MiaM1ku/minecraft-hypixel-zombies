@@ -14,6 +14,8 @@ import org.bukkit.event.block.Action;
 import org.bukkit.event.entity.EntityDamageByEntityEvent;
 import org.bukkit.event.inventory.InventoryClickEvent;
 import org.bukkit.event.player.PlayerDropItemEvent;
+import org.bukkit.event.player.PlayerInteractAtEntityEvent;
+import org.bukkit.event.player.PlayerInteractEntityEvent;
 import org.bukkit.event.player.PlayerInteractEvent;
 import org.bukkit.event.player.PlayerItemHeldEvent;
 
@@ -41,9 +43,10 @@ public class WeaponListener implements Listener {
         int heldSlot = player.getInventory().getHeldItemSlot();
 
         if (action == Action.RIGHT_CLICK_AIR || action == Action.RIGHT_CLICK_BLOCK) {
-            // If an earlier listener (shop/door/machine) already cancelled this right-click, do not shoot
-            if (event.useItemInHand() == Event.Result.DENY
-                    || (action == Action.RIGHT_CLICK_BLOCK && event.isCancelled())) {
+            // Only skip shooting if an earlier listener (shop/door/machine) cancelled a block click.
+            // Note: CraftBukkit 1.8.8 marks RIGHT_CLICK_AIR useInteractedBlock=DENY (isCancelled=true) by default!
+            if (action == Action.RIGHT_CLICK_BLOCK
+                    && (event.isCancelled() || event.useItemInHand() == Event.Result.DENY)) {
                 return;
             }
 
@@ -57,8 +60,7 @@ public class WeaponListener implements Listener {
                 return;
             }
 
-            if (heldSlot >= WeaponServiceImpl.GUN_1_HOTBAR_SLOT
-                    && heldSlot <= WeaponServiceImpl.GUN_3_HOTBAR_SLOT) {
+            if (isGunHotbarSlot(heldSlot)) {
                 event.setCancelled(true);
                 weaponService.onPlayerShoot(player);
             }
@@ -66,8 +68,7 @@ public class WeaponListener implements Listener {
         }
 
         if (action == Action.LEFT_CLICK_AIR || action == Action.LEFT_CLICK_BLOCK) {
-            if (heldSlot >= WeaponServiceImpl.GUN_1_HOTBAR_SLOT
-                    && heldSlot <= WeaponServiceImpl.GUN_3_HOTBAR_SLOT) {
+            if (isGunHotbarSlot(heldSlot)) {
                 event.setCancelled(true);
                 weaponService.onPlayerReload(player);
             } else if (heldSlot == WeaponServiceImpl.MELEE_HOTBAR_SLOT) {
@@ -77,7 +78,39 @@ public class WeaponListener implements Listener {
         }
     }
 
-    @EventHandler(priority = EventPriority.HIGH, ignoreCancelled = true)
+    @EventHandler(priority = EventPriority.HIGH)
+    public void onPlayerInteractAtEntity(PlayerInteractAtEntityEvent event) {
+        if (event.isCancelled()) {
+            return;
+        }
+        Player player = event.getPlayer();
+        if (!isMatchPlayer(player)) {
+            return;
+        }
+        int heldSlot = player.getInventory().getHeldItemSlot();
+        if (isGunHotbarSlot(heldSlot)) {
+            event.setCancelled(true);
+            weaponService.onPlayerShoot(player);
+        }
+    }
+
+    @EventHandler(priority = EventPriority.HIGH)
+    public void onPlayerInteractEntity(PlayerInteractEntityEvent event) {
+        if (event.isCancelled() || event instanceof PlayerInteractAtEntityEvent) {
+            return;
+        }
+        Player player = event.getPlayer();
+        if (!isMatchPlayer(player)) {
+            return;
+        }
+        int heldSlot = player.getInventory().getHeldItemSlot();
+        if (isGunHotbarSlot(heldSlot)) {
+            event.setCancelled(true);
+            weaponService.onPlayerShoot(player);
+        }
+    }
+
+    @EventHandler(priority = EventPriority.NORMAL)
     public void onEntityDamageByEntity(EntityDamageByEntityEvent event) {
         Entity damager = event.getDamager();
         if (!(damager instanceof Player)) {
@@ -95,8 +128,7 @@ public class WeaponListener implements Listener {
                     ? (LivingEntity) event.getEntity()
                     : null;
             weaponService.onPlayerMelee(player, target);
-        } else if (heldSlot >= WeaponServiceImpl.GUN_1_HOTBAR_SLOT
-                && heldSlot <= WeaponServiceImpl.GUN_3_HOTBAR_SLOT) {
+        } else if (isGunHotbarSlot(heldSlot)) {
             weaponService.onPlayerReload(player);
         }
     }
@@ -109,10 +141,13 @@ public class WeaponListener implements Listener {
         }
         event.setCancelled(true);
         int heldSlot = player.getInventory().getHeldItemSlot();
-        if (heldSlot >= WeaponServiceImpl.GUN_1_HOTBAR_SLOT
-                && heldSlot <= WeaponServiceImpl.GUN_3_HOTBAR_SLOT) {
+        if (isGunHotbarSlot(heldSlot)) {
             weaponService.onPlayerReload(player);
         }
+    }
+
+    private boolean isGunHotbarSlot(int slot) {
+        return slot >= WeaponServiceImpl.GUN_1_HOTBAR_SLOT && slot <= WeaponServiceImpl.GUN_MAX_HOTBAR_SLOT;
     }
 
     @EventHandler(priority = EventPriority.MONITOR, ignoreCancelled = true)

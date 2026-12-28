@@ -41,7 +41,7 @@ public class PerkMachineManager {
         for (PerkMachineDef def : mapData.getPerkMachines()) {
             ui.createHologram(
                     hologramId(def),
-                    def.getHologramPos().toLocation(world),
+                    def.getHologramPos().toLocation(world).add(0.0, com.zombies.ui.HologramManager.STATIC_HOLOGRAM_Y_OFFSET, 0.0),
                     buildLines(def, powerActive, false));
         }
     }

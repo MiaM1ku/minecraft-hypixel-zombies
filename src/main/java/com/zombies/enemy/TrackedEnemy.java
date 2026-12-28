@@ -13,6 +13,9 @@ import java.util.UUID;
  * Mutable runtime state for a single tracked Dead End game enemy.
  */
 public class TrackedEnemy {
+    /** Hypixel Zombies 5-minute (6000 ticks) max lifetime before automatic despawn. */
+    public static final int DEFAULT_MAX_LIFETIME_TICKS = 5 * 60 * 20;
+
     private final UUID entityId;
     private final LivingEntity entity;
     private final EnemyType type;
@@ -31,7 +34,7 @@ public class TrackedEnemy {
     private int ticksInChase;
     private int windowBreakTicks;
     private int abilityTicks;
-    private int maxLifetimeTicks = -1;
+    private int maxLifetimeTicks = DEFAULT_MAX_LIFETIME_TICKS;
 
     private Location lastProgressLocation;
     private int ticksWithoutProgress;

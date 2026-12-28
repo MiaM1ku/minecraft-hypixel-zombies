@@ -68,7 +68,10 @@ public class TeamMachineManager {
             return;
         }
         boolean powerActive = gameSession != null && gameSession.isPowerActive();
-        ui.createHologram(HOLOGRAM_ID, def.getHologramPos().toLocation(world), buildLines(def, powerActive));
+        ui.createHologram(
+                HOLOGRAM_ID,
+                def.getHologramPos().toLocation(world).add(0.0, com.zombies.ui.HologramManager.STATIC_HOLOGRAM_Y_OFFSET, 0.0),
+                buildLines(def, powerActive));
     }
 
     public void removeHologram() {

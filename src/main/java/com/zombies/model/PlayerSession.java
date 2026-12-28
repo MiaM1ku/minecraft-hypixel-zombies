@@ -12,7 +12,7 @@ import java.util.UUID;
 public class PlayerSession {
     public static final int MAX_PERKS = 3;
     public static final int BASE_GUN_SLOTS = 2;
-    public static final int MAX_GUN_SLOTS = 3;
+    public static final int MAX_GUN_SLOTS = 5;
 
     private final UUID playerId;
     private final String playerName;
@@ -23,6 +23,7 @@ public class PlayerSession {
     private ArmorTier upperArmor = ArmorTier.NONE;
     private ArmorTier lowerArmor = ArmorTier.NONE;
 
+    private int baseGunSlots = BASE_GUN_SLOTS;
     private WeaponSlotState meleeSlot;
     private final WeaponSlotState[] gunSlots = new WeaponSlotState[MAX_GUN_SLOTS];
     private final List<PerkId> activePerks = new ArrayList<PerkId>(MAX_PERKS);
@@ -120,8 +121,16 @@ public class PlayerSession {
         }
     }
 
+    public int getBaseGunSlots() {
+        return baseGunSlots;
+    }
+
+    public void setBaseGunSlots(int baseGunSlots) {
+        this.baseGunSlots = Math.max(1, Math.min(MAX_GUN_SLOTS, baseGunSlots));
+    }
+
     public int getAvailableGunSlotCount() {
-        return hasPerk(PerkId.EXTRA_WEAPON) ? MAX_GUN_SLOTS : BASE_GUN_SLOTS;
+        return Math.min(MAX_GUN_SLOTS, baseGunSlots + (hasPerk(PerkId.EXTRA_WEAPON) ? 1 : 0));
     }
 
     public WeaponSlotState getWeaponAtHotbarSlot(int hotbarSlot) {

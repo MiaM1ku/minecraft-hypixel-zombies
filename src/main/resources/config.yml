@@ -3,6 +3,7 @@ min-players-to-start: 4
 max-players: 4
 countdown-seconds: 20
 default-difficulty: NORMAL
+base-gun-slots: 2
 auto-create-world: true
 server-domain: play.zombies.local
 shop-domain: store.zombies.local

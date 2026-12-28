@@ -306,6 +306,14 @@ public class UiAndCommandTest {
         commandExecutor.onCommand(admin, mockCommand, "zombies", new String[]{"gold", "Elpro2012", "5000"});
         verify(economy).addGold(p1Id, 5000, GoldReason.ADMIN, false);
 
+        // Guns command validation & execution
+        commandExecutor.onCommand(admin, mockCommand, "zombies", new String[]{"guns", "0"});
+        commandExecutor.onCommand(admin, mockCommand, "zombies", new String[]{"guns", "6"});
+        verify(session, never()).setBaseGunSlots(anyInt());
+
+        commandExecutor.onCommand(admin, mockCommand, "zombies", new String[]{"guns", "4"});
+        verify(session).setBaseGunSlots(4);
+
         // Stop, reset, setup, status
         commandExecutor.onCommand(admin, mockCommand, "zombies", new String[]{"stop"});
         commandExecutor.onCommand(admin, mockCommand, "zombies", new String[]{"reset"});

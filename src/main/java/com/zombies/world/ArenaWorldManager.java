@@ -76,9 +76,9 @@ public class ArenaWorldManager {
 
         configureWorld(created);
         preloadChunks(created);
-        if (isFreshCreation) {
-            tileEntityPopulator.populate(created, mapData);
-        }
+        // Always populate signs, skulls, banners, paintings, and static decorative props
+        // because autoSave=false means persisted chunks may not have tile entity/entity edits saved.
+        tileEntityPopulator.populate(created, mapData);
         this.arenaWorld = created;
         logger.info("Loaded Dead End arena world '" + worldName + "' (" + zmapData.getChunkCount() + " chunks).");
         return created;

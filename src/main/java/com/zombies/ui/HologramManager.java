@@ -20,6 +20,11 @@ import java.util.UUID;
 public class HologramManager {
 
     public static final double LINE_SPACING = 0.25;
+    /**
+     * Exact MC 1.8 vertical offset between Hypixel's non-marker normal ArmorStand holograms
+     * (flags 0x02, height 1.975) and Bukkit marker ArmorStands (height 0.0).
+     */
+    public static final double STATIC_HOLOGRAM_Y_OFFSET = 1.975;
 
     private static final class HologramEntry {
         final Location topPos;

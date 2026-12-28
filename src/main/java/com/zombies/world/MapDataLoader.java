@@ -309,12 +309,16 @@ public final class MapDataLoader {
     }
 
     private static UltimateMachineDef parseUltimateMachine(JsonObject obj) {
+        BlockPos buttonPos = obj.has("button_pos") && !obj.get("button_pos").isJsonNull()
+                ? parseBlockPos(obj.getAsJsonArray("button_pos"))
+                : null;
         return new UltimateMachineDef(
                 obj.get("name").getAsString(),
                 requireArea(obj.get("area").getAsString()),
                 obj.get("cost").getAsInt(),
                 getBoolean(obj, "requires_power", true),
                 parseVec3(obj.getAsJsonArray("hologram_pos")),
+                buttonPos,
                 parseStringList(obj.getAsJsonArray("lines_raw")));
     }
 

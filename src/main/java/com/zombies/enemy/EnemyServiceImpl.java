@@ -525,6 +525,10 @@ public class EnemyServiceImpl implements EnemyService {
             enemy.getEntity().remove();
         } catch (Throwable ignored) {
         }
+        UiService ui = context.getUi();
+        if (ui != null) {
+            ui.updateAllScoreboards();
+        }
         checkRoundCleared();
     }
 

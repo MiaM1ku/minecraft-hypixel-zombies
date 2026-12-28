@@ -50,7 +50,10 @@ public class ArmorShopManager {
         }
         for (ArmorShopDef def : mapData.getArmorShops()) {
             if (ui != null) {
-                ui.createHologram(hologramId(def), def.getHologramPos().toLocation(world), def.getLinesRaw());
+                ui.createHologram(
+                        hologramId(def),
+                        def.getHologramPos().toLocation(world).add(0.0, com.zombies.ui.HologramManager.STATIC_HOLOGRAM_Y_OFFSET, 0.0),
+                        def.getLinesRaw());
             }
             spawnDisplayStand(world, def);
         }
@@ -202,8 +205,9 @@ public class ArmorShopManager {
         stand.setGravity(false);
         stand.setBasePlate(false);
         stand.setArms(false);
-        stand.setVisible(true);
-        stand.setSmall(false);
+        stand.setVisible(false);
+        stand.setSmall(true);
+        stand.setCanPickupItems(false);
 
         if (def.getSlotGroup() == ArmorSlotGroup.UPPER) {
             if (def.getTier() == ArmorTier.LEATHER) {

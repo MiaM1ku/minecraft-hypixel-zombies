@@ -51,7 +51,10 @@ public class PowerSwitchManagerImpl {
             }
             UiService ui = context.getUi();
             if (ui != null) {
-                ui.createHologram(HOLOGRAM_ID, def.getHologramPos().toLocation(world), def.getLinesRaw());
+                ui.createHologram(
+                        HOLOGRAM_ID,
+                        def.getHologramPos().toLocation(world).add(0.0, com.zombies.ui.HologramManager.STATIC_HOLOGRAM_Y_OFFSET, 0.0),
+                        def.getLinesRaw());
             }
         }
     }
@@ -74,6 +77,12 @@ public class PowerSwitchManagerImpl {
                 return true;
             }
             if (def.getHologramPos().distanceSquared(clickLoc) <= INTERACT_RADIUS_SQUARED) {
+                return true;
+            }
+            com.zombies.model.Vec3 hp = def.getHologramPos();
+            com.zombies.model.Vec3 visualHp = new com.zombies.model.Vec3(
+                    hp.getX(), hp.getY() + com.zombies.ui.HologramManager.STATIC_HOLOGRAM_Y_OFFSET, hp.getZ());
+            if (visualHp.distanceSquared(clickLoc) <= INTERACT_RADIUS_SQUARED) {
                 return true;
             }
         }

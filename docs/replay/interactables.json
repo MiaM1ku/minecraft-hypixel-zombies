@@ -4066,7 +4066,7 @@
         76.5,
         46.5
       ],
-      "display_stand_yaw": -64,
+      "display_stand_yaw": -90.0,
       "lines_raw": [
         "§aLeather Leggings & Boots",
         "§675 Gold"
@@ -4091,7 +4091,7 @@
         76.5,
         -1.5
       ],
-      "display_stand_yaw": -64,
+      "display_stand_yaw": -90.0,
       "lines_raw": [
         "§aLeather Helmet & Chestplate",
         "§650 Gold"
@@ -4116,7 +4116,7 @@
         76.5,
         73.5
       ],
-      "display_stand_yaw": -128,
+      "display_stand_yaw": -180.0,
       "lines_raw": [
         "§aGold Helmet & Chestplate",
         "§6500 Gold"
@@ -4142,7 +4142,7 @@
         76.5,
         58.5
       ],
-      "display_stand_yaw": -128,
+      "display_stand_yaw": -180.0,
       "lines_raw": [
         "§aIron Leggings & Boots",
         "§6700 Gold"
@@ -4167,7 +4167,7 @@
         83.5,
         44.5
       ],
-      "display_stand_yaw": -64,
+      "display_stand_yaw": -90.0,
       "lines_raw": [
         "§aIron Helmet & Chestplate",
         "§6800 Gold"
@@ -4218,7 +4218,12 @@
         "§9§lExtra Weapon",
         "§61,500 Gold"
       ],
-      "unpowered_line_raw": "§7§oRequires Power!"
+      "unpowered_line_raw": "§7§oRequires Power!",
+      "button_pos": [
+        41,
+        76,
+        45
+      ]
     },
     {
       "id": "perk_speed",
@@ -4236,7 +4241,12 @@
         "§9§lSpeed",
         "§6500 Gold"
       ],
-      "unpowered_line_raw": "§7§oRequires Power!"
+      "unpowered_line_raw": "§7§oRequires Power!",
+      "button_pos": [
+        15,
+        76,
+        48
+      ]
     },
     {
       "id": "perk_quick_fire",
@@ -4300,7 +4310,12 @@
         "§9§lFrozen Bullets",
         "§61,000 Gold"
       ],
-      "unpowered_line_raw": "§7§oRequires Power!"
+      "unpowered_line_raw": "§7§oRequires Power!",
+      "button_pos": [
+        16,
+        76,
+        -12
+      ]
     },
     {
       "id": "perk_extra_health",
@@ -4362,6 +4377,11 @@
       "lines_raw": [
         "§a§lUltimate Machine",
         "§61,500 Gold"
+      ],
+      "button_pos": [
+        16,
+        68,
+        -32
       ]
     },
     "team_machine": {

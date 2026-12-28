@@ -134,7 +134,14 @@ public class HitscanRaycaster {
         double dy = direction.getY();
         double dz = direction.getZ();
 
-        for (int step = 2; step <= maxSteps; step++) {
+        // Hypixel Zombies vanilla wallbang mechanic:
+        // If the FIRST non-air/non-barrier block along the ray is an incomplete (non-full-cube) block
+        // (slab, stair, fence, bars, pane, sign, button, carpet, chest, etc.), the ray penetrates
+        // completely through all subsequent blocks along the entire path.
+        boolean firstNonAirBlockSeen = false;
+        boolean fullWallbangPenetration = false;
+
+        for (int step = 1; step <= maxSteps; step++) {
             double dist = step * STEP_SIZE;
             double px = ox + dx * dist;
             double py = oy + dy * dist;
@@ -142,14 +149,26 @@ public class HitscanRaycaster {
             Location point = new Location(world, px, py, pz);
             impactLocation = point;
 
-            if (ui != null && stats.getTrailParticle() != null && (step % PARTICLE_STEP_INTERVAL == 0)) {
+            if (ui != null && stats.getTrailParticle() != null && step >= 2 && (step % PARTICLE_STEP_INTERVAL == 0)) {
                 ui.spawnParticle(point, stats.getTrailParticle(), 0.0F, 0.0F, 0.0F, 0.0F, 1);
             }
 
-            if (world != null) {
+            if (world != null && !fullWallbangPenetration) {
                 Block block = world.getBlockAt((int) Math.floor(px), (int) Math.floor(py), (int) Math.floor(pz));
-                if (isBlockBlocking(block, py)) {
-                    break;
+                if (block != null) {
+                    Material type = block.getType();
+                    if (type != null && type != Material.AIR && type != Material.BARRIER) {
+                        if (!firstNonAirBlockSeen) {
+                            firstNonAirBlockSeen = true;
+                            if (isIncompleteBlock(block)) {
+                                fullWallbangPenetration = true;
+                            } else {
+                                break;
+                            }
+                        } else {
+                            break;
+                        }
+                    }
                 }
             }
 
@@ -204,7 +223,11 @@ public class HitscanRaycaster {
                 if (ui != null) {
                     float pitch = result.isPracticeDummyHeadshot() ? 2.0F : 1.492F;
                     ui.playSoundForPlayer(shooter, "random.successful_hit", 1.0F, pitch);
-                    ui.spawnParticle(result.getImpactLocation(), "CRIT", 0.1F, 0.1F, 0.1F, 0.1F, 5);
+                    ui.playSound(result.getImpactLocation(), "mob.zombie.hurt", 1.0F, 1.0F);
+                    ui.spawnParticle(result.getImpactLocation(), "CRIT", 0.2F, 0.2F, 0.2F, 0.1F, 8);
+                    ui.sendActionBar(shooter, result.isPracticeDummyHeadshot()
+                            ? "\u00a7cPractice Dummy \u00a77- \u00a7e\u00a7lHEADSHOT!"
+                            : "\u00a7cPractice Dummy \u00a77- \u00a7aHit!");
                 }
                 return 1;
             }
@@ -446,6 +469,7 @@ public class HitscanRaycaster {
     }
 
     private PracticeHit checkPracticeDummyHit(World world, double px, double py, double pz) {
+        double dummyHalfWidth = 0.55;
         UiService ui = context.getUi();
         if (world != null && ui != null) {
             Collection<Entity> entities = world.getEntities();
@@ -454,7 +478,7 @@ public class HitscanRaycaster {
                     if (entity != null && ui.isPracticeDummy(entity) && entity.getLocation() != null) {
                         Location loc = entity.getLocation();
                         if (isPointInHitbox(px, py, pz, loc.getX(), loc.getY(), loc.getZ(),
-                                HITBOX_HALF_WIDTH, ADULT_HEIGHT)) {
+                                dummyHalfWidth, ADULT_HEIGHT)) {
                             boolean headshot = isHeadshot(py, loc.getY(), false, false);
                             return new PracticeHit(headshot);
                         }
@@ -466,7 +490,7 @@ public class HitscanRaycaster {
         if (mapData != null && mapData.getPracticeDummyPos() != null) {
             Vec3 pos = mapData.getPracticeDummyPos();
             if (isPointInHitbox(px, py, pz, pos.getX(), pos.getY(), pos.getZ(),
-                    HITBOX_HALF_WIDTH, ADULT_HEIGHT)) {
+                    dummyHalfWidth, ADULT_HEIGHT)) {
                 boolean headshot = isHeadshot(py, pos.getY(), false, false);
                 return new PracticeHit(headshot);
             }
@@ -475,11 +499,11 @@ public class HitscanRaycaster {
     }
 
     /**
-     * Determines whether a block at the given ray Y stops a bullet.
-     * Passes through AIR, BARRIER, non-solid blocks, and the upper half of bottom WOOD_STEP/STEP slabs.
+     * Returns true if the block is an incomplete (non-full-cube) 1.8 block.
+     * In Hypixel Zombies, hitting any incomplete block as the first non-air block on the ray
+     * enables full penetration through all subsequent blocks along the entire ray.
      */
-    @SuppressWarnings("deprecation")
-    public static boolean isBlockBlocking(Block block, double rayY) {
+    public static boolean isIncompleteBlock(Block block) {
         if (block == null) {
             return false;
         }
@@ -488,32 +512,55 @@ public class HitscanRaycaster {
             return false;
         }
         if (!type.isSolid()) {
-            return false;
-        }
-        if (type == Material.WOOD_STEP || type == Material.STEP) {
-            byte data = block.getData();
-            boolean isTopSlab = (data & 0x8) != 0;
-            double localY = rayY - Math.floor(rayY);
-            if (!isTopSlab && localY >= 0.5) {
-                return false;
-            }
-            if (isTopSlab && localY < 0.5) {
-                return false;
-            }
             return true;
         }
-        if (type == Material.IRON_FENCE
-                || type == Material.THIN_GLASS
-                || type == Material.STAINED_GLASS_PANE
-                || type == Material.SIGN_POST
-                || type == Material.WALL_SIGN
-                || type == Material.CARPET
-                || type == Material.LADDER
-                || type == Material.FENCE
-                || type == Material.FENCE_GATE) {
+        // Full 1x1x1 transparent/non-occluding cubes are still complete blocks
+        switch (type) {
+            case GLASS:
+            case STAINED_GLASS:
+            case ICE:
+            case PACKED_ICE:
+            case LEAVES:
+            case LEAVES_2:
+            case GLOWSTONE:
+            case SEA_LANTERN:
+            case TNT:
+            case SLIME_BLOCK:
+            case BEACON:
+            case MOB_SPAWNER:
+            case PISTON_BASE:
+            case PISTON_STICKY_BASE:
+            case REDSTONE_BLOCK:
+            case REDSTONE_LAMP_OFF:
+            case REDSTONE_LAMP_ON:
+            case DOUBLE_STEP:
+            case WOOD_DOUBLE_STEP:
+            case DOUBLE_STONE_SLAB2:
+                return false;
+            case SOUL_SAND:
+            case SOIL:
+                return true;
+            default:
+                break;
+        }
+        // Any remaining non-occluding solid block in MC 1.8 is an incomplete block
+        // (slabs, stairs, fences, gates, cobble walls, iron bars, glass panes, chests, anvils,
+        // hoppers, enchanting tables, skulls, doors, trapdoors, signs, carpets, beds, daylight sensors, etc.)
+        return !type.isOccluding();
+    }
+
+    /**
+     * Determines whether a single block would block a ray when it is the first non-air block encountered.
+     */
+    public static boolean isBlockBlocking(Block block, double rayY) {
+        if (block == null) {
             return false;
         }
-        return type.isOccluding() || type.isSolid();
+        Material type = block.getType();
+        if (type == null || type == Material.AIR || type == Material.BARRIER) {
+            return false;
+        }
+        return !isIncompleteBlock(block);
     }
 
     public static boolean isPointInHitbox(

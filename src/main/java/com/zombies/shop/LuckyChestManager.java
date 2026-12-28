@@ -205,7 +205,7 @@ public class LuckyChestManager {
         if (ambientTickCounter >= PARTICLE_INTERVAL_TICKS) {
             ambientTickCounter = 0;
             if (ui != null) {
-                Location particleLoc = activeSite.getHologramPos().toLocation(world);
+                Location particleLoc = activeSite.getHologramPos().toLocation(world).add(0.0, 1.2, 0.0);
                 ui.spawnParticle(particleLoc, "NOTE", 0.4F, 0.3F, 0.4F, 1.0F, 2);
             }
         }
@@ -376,7 +376,10 @@ public class LuckyChestManager {
         }
         setBeaconActive(world, site, true);
         if (ui != null) {
-            ui.createHologram(hologramId(site), site.getHologramPos().toLocation(world), config.getHologramLinesRaw());
+            ui.createHologram(
+                    hologramId(site),
+                    site.getHologramPos().toLocation(world).add(0.0, com.zombies.ui.HologramManager.STATIC_HOLOGRAM_Y_OFFSET, 0.0),
+                    config.getHologramLinesRaw());
         }
     }
 

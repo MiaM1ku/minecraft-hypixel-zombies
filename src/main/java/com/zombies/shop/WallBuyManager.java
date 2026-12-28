@@ -10,26 +10,38 @@ import com.zombies.model.map.DeadEndMapData;
 import com.zombies.model.map.WallBuyDef;
 import com.zombies.weapon.WeaponRegistry;
 import com.zombies.weapon.WeaponStats;
+import org.bukkit.Location;
+import org.bukkit.Material;
 import org.bukkit.World;
+import org.bukkit.entity.ArmorStand;
+import org.bukkit.entity.Entity;
+import org.bukkit.entity.EntityType;
+import org.bukkit.entity.Item;
 import org.bukkit.entity.Player;
+import org.bukkit.inventory.ItemStack;
+import org.bukkit.util.Vector;
 
 import java.text.NumberFormat;
+import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
 import java.util.Locale;
 
 /**
- * Handles the 4 Dead End weapon Wall-Buy shops (Shotgun, Rifle, Sniper, Rocket Launcher).
+ * Handles the 4 Dead End weapon Wall-Buy shops (Shotgun, Rifle, Sniper, Rocket Launcher),
+ * including their holograms and floating weapon display items.
  */
 public class WallBuyManager {
 
     private final GameContext context;
+    private final List<Entity> displayEntities = new ArrayList<Entity>();
 
     public WallBuyManager(GameContext context) {
         this.context = context;
     }
 
     public void initHolograms() {
+        removeHolograms();
         DeadEndMapData mapData = context.getMapData();
         UiService ui = context.getUi();
         World world = context.getArenaWorld();
@@ -37,11 +49,21 @@ public class WallBuyManager {
             return;
         }
         for (WallBuyDef def : mapData.getWallBuys()) {
-            ui.createHologram(hologramId(def), def.getHologramPos().toLocation(world), def.getLinesRaw());
+            ui.createHologram(
+                    hologramId(def),
+                    def.getHologramPos().toLocation(world).add(0.0, com.zombies.ui.HologramManager.STATIC_HOLOGRAM_Y_OFFSET, 0.0),
+                    def.getLinesRaw());
+            spawnDisplayWeapon(world, def);
         }
     }
 
     public void removeHolograms() {
+        for (Entity entity : displayEntities) {
+            if (entity != null && !entity.isDead()) {
+                entity.remove();
+            }
+        }
+        displayEntities.clear();
         DeadEndMapData mapData = context.getMapData();
         UiService ui = context.getUi();
         if (mapData == null || ui == null) {
@@ -49,6 +71,39 @@ public class WallBuyManager {
         }
         for (WallBuyDef def : mapData.getWallBuys()) {
             ui.removeHologram(hologramId(def));
+        }
+    }
+
+    @SuppressWarnings("deprecation")
+    private void spawnDisplayWeapon(World world, WallBuyDef def) {
+        if (world == null || def == null || def.getItemId() <= 0) {
+            return;
+        }
+        Material mat = Material.getMaterial(def.getItemId());
+        if (mat == null || mat == Material.AIR) {
+            return;
+        }
+        // Matches Hypixel replay: invisible non-marker ArmorStand at holo.y + 1.0 with Item passenger (~holo.y + 2.97)
+        Location standLoc = def.getHologramPos().toLocation(world).add(0.0, 1.0, 0.0);
+        Entity spawned = world.spawnEntity(standLoc, EntityType.ARMOR_STAND);
+        if (!(spawned instanceof ArmorStand)) {
+            return;
+        }
+        ArmorStand vehicle = (ArmorStand) spawned;
+        vehicle.setVisible(false);
+        vehicle.setGravity(false);
+        vehicle.setBasePlate(false);
+        vehicle.setSmall(false);
+        vehicle.setMarker(false);
+        vehicle.setCanPickupItems(false);
+        displayEntities.add(vehicle);
+
+        Item item = world.dropItem(standLoc.clone().add(0.0, 1.97, 0.0), new ItemStack(mat, 1));
+        if (item != null) {
+            item.setPickupDelay(Integer.MAX_VALUE);
+            item.setVelocity(new Vector(0.0, 0.0, 0.0));
+            vehicle.setPassenger(item);
+            displayEntities.add(item);
         }
     }
 

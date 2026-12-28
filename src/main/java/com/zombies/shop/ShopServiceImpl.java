@@ -169,6 +169,10 @@ public class ShopServiceImpl implements ShopService {
             if (teamMachine != null && clickedPos.equals(teamMachine.getButtonPos())) {
                 return teamMachineManager.handleInteract(player);
             }
+            UltimateMachineDef ultimateExact = mapData.getUltimateMachine();
+            if (ultimateExact != null && clickedPos.equals(ultimateExact.getButtonPos())) {
+                return ultimateMachineManager.handleInteract(player, playerSession, ultimateExact);
+            }
         }
 
         // 2. Proximity search within 2.5 blocks — pick closest interactable
@@ -178,7 +182,7 @@ public class ShopServiceImpl implements ShopService {
         // Lucky Chest sites
         if (chestConfig != null) {
             for (final LuckyChestSiteDef site : chestConfig.getLocations()) {
-                double dSq = minDistanceSq(refLoc, site.getHologramPos().distanceSquared(refLoc), site.getChestBlocks());
+                double dSq = minDistanceSq(refLoc, hologramDistanceSq(site.getHologramPos(), refLoc), site.getChestBlocks());
                 if (dSq <= bestDistSq) {
                     bestDistSq = dSq;
                     bestAction = new Runnable() {
@@ -193,7 +197,7 @@ public class ShopServiceImpl implements ShopService {
 
         // Wall-Buy shops
         for (final WallBuyDef wall : mapData.getWallBuys()) {
-            double dSq = wall.getHologramPos().distanceSquared(refLoc);
+            double dSq = hologramDistanceSq(wall.getHologramPos(), refLoc);
             if (dSq <= bestDistSq) {
                 bestDistSq = dSq;
                 bestAction = new Runnable() {
@@ -207,7 +211,7 @@ public class ShopServiceImpl implements ShopService {
 
         // Armor shops (hologram or display stand)
         for (final ArmorShopDef armor : mapData.getArmorShops()) {
-            double holoSq = armor.getHologramPos().distanceSquared(refLoc);
+            double holoSq = hologramDistanceSq(armor.getHologramPos(), refLoc);
             double standSq = armor.getDisplayStandPos().distanceSquared(refLoc);
             double dSq = Math.min(holoSq, standSq);
             if (dSq <= bestDistSq) {
@@ -223,7 +227,7 @@ public class ShopServiceImpl implements ShopService {
 
         // Perk machines (hologram or button)
         for (final PerkMachineDef perk : mapData.getPerkMachines()) {
-            double dSq = perk.getHologramPos().distanceSquared(refLoc);
+            double dSq = hologramDistanceSq(perk.getHologramPos(), refLoc);
             if (perk.getButtonPos() != null) {
                 dSq = Math.min(dSq, perk.getButtonPos().distanceSquared(refLoc));
             }
@@ -241,7 +245,10 @@ public class ShopServiceImpl implements ShopService {
         // Ultimate Machine
         final UltimateMachineDef ultimate = mapData.getUltimateMachine();
         if (ultimate != null) {
-            double dSq = ultimate.getHologramPos().distanceSquared(refLoc);
+            double dSq = hologramDistanceSq(ultimate.getHologramPos(), refLoc);
+            if (ultimate.getButtonPos() != null) {
+                dSq = Math.min(dSq, ultimate.getButtonPos().distanceSquared(refLoc));
+            }
             if (dSq <= bestDistSq) {
                 bestDistSq = dSq;
                 bestAction = new Runnable() {
@@ -256,7 +263,7 @@ public class ShopServiceImpl implements ShopService {
         // Team Machine
         TeamMachineDef teamMachine = mapData.getTeamMachine();
         if (teamMachine != null) {
-            double dSq = teamMachine.getHologramPos().distanceSquared(refLoc);
+            double dSq = hologramDistanceSq(teamMachine.getHologramPos(), refLoc);
             if (teamMachine.getButtonPos() != null) {
                 dSq = Math.min(dSq, teamMachine.getButtonPos().distanceSquared(refLoc));
             }
@@ -322,6 +329,15 @@ public class ShopServiceImpl implements ShopService {
     @Override
     public AreaId getActiveLuckyChestArea() {
         return luckyChestManager.getActiveArea();
+    }
+
+    private static double hologramDistanceSq(com.zombies.model.Vec3 holoPos, Location ref) {
+        double raw = holoPos.distanceSquared(ref);
+        com.zombies.model.Vec3 visual = new com.zombies.model.Vec3(
+                holoPos.getX(),
+                holoPos.getY() + com.zombies.ui.HologramManager.STATIC_HOLOGRAM_Y_OFFSET,
+                holoPos.getZ());
+        return Math.min(raw, visual.distanceSquared(ref));
     }
 
     private static double minDistanceSq(Location ref, double initialSq, java.util.List<BlockPos> blocks) {
